@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "BMS Convenience Fee Logger",
+  "version": "3.0",
+  "description": "Passively records BookMyShow convenience fee data while you browse normally, by reading it straight off the rendered page. No automation, no bot risk.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://in.bookmyshow.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://in.bookmyshow.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "BMS Fee Logger"
+  }
+}

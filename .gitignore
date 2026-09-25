@@ -1,0 +1,18 @@
+# Local Chrome profile (huge, machine-specific, contains session cookies)
+automation_profile/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Debug artifacts from local development
+*.png
+network_log.jsonl
+storage_state.json
+
+# OS
+Thumbs.db
+
+# Claude Code session state
+.claude/

@@ -1,0 +1,43 @@
+name: Daily Navratri convenience-fee scrape
+
+on:
+  schedule:
+    # 4:00 UTC = 9:30 AM IST
+    - cron: "0 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python deps
+        run: pip install -r requirements.txt
+
+      - name: Install Playwright browser + OS deps
+        run: python -m playwright install --with-deps chromium
+
+      - name: Install Xvfb (extension needs headed mode)
+        run: sudo apt-get update && sudo apt-get install -y xvfb
+
+      - name: Run scraper
+        env:
+          CI: "true"
+        run: xvfb-run --auto-servernum python automate_events.py
+
+      - name: Commit results back to repo
+        run: |
+          git config user.name "bms-fee-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add processed_events.json automation_log.jsonl convenience_fees.csv
+          git diff --cached --quiet || git commit -m "Daily scrape: $(date -u +%Y-%m-%d)"
+          git push
