@@ -34,7 +34,16 @@ jobs:
           CI: "true"
         run: xvfb-run --auto-servernum python automate_events.py
 
+      - name: Upload diagnostic screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-diagnostics
+          path: ci_diag_home.png
+          if-no-files-found: ignore
+
       - name: Commit results back to repo
+        if: always()
         run: |
           git config user.name "bms-fee-bot"
           git config user.email "actions@users.noreply.github.com"

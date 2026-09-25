@@ -638,9 +638,21 @@ def main():
                     f"--disable-extensions-except={EXTENSION_DIR}",
                     f"--load-extension={EXTENSION_DIR}",
                     "--no-first-run",
+                    # GitHub Actions runners restrict some namespace
+                    # permissions Chrome's sandbox needs; without these,
+                    # Chrome can silently crash/render blank pages instead
+                    # of erroring loudly.
+                    "--no-sandbox",
+                    "--disable-dev-shm-usage",
+                    "--disable-gpu",
                 ],
             )
             page = context.new_page()
+            print("[CI diag] launched context, service_workers at start:",
+                  [sw.url for sw in context.service_workers])
+            page.goto("https://in.bookmyshow.com", wait_until="load", timeout=30000)
+            print("[CI diag] bookmyshow.com title:", page.title())
+            page.screenshot(path=os.path.join(SCRIPT_DIR, "ci_diag_home.png"))
         else:
             browser = p.chromium.connect_over_cdp(CDP_URL)
             context = browser.contexts[0]
