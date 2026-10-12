@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Swiggy Scenes Fee Logger",
+  "version": "1.0",
+  "description": "Records the Booking (convenience) fee Swiggy Scenes shows at checkout, plus the event details, while you browse. Never pays or buys anything.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.swiggy.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.swiggy.com/*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.swiggy.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Swiggy Fee Logger"
+  }
+}

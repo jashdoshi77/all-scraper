@@ -16,3 +16,6 @@ Thumbs.db
 
 # Claude Code session state
 .claude/
+
+swiggy_profile/
+swiggy_scenes_cache.jsonl

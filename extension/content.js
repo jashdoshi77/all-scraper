@@ -71,6 +71,9 @@
       pageUrl: location.href,
       eventName: movieName,
       venueName: venuePart || "",
+      // Venue lines look like "21 Shots - Skybar & Brewery: Gurugram" - the
+      // text after the last colon is the real city of the venue.
+      venueCity: (venuePart && venuePart.includes(":")) ? venuePart.split(":").pop().trim() : "",
       showDateTime: [datePart, timePart].filter(Boolean).join(" "),
       selectedSeats,
       // Set by automate_events.py via page.evaluate right after it clicks a
@@ -87,6 +90,10 @@
       // Same mechanism as ticketCategory: which city's BMS Navratri listing
       // page automate_events.py discovered this event from.
       city: document.documentElement.dataset.bmsCityHint || "",
+      // Which listing (club-gigs / music-shows / navratri) the event was found through.
+      listing: document.documentElement.dataset.bmsListingHint || "",
+      // Event type label from the listing feed (Club Gigs / Concerts / Music Festivals / Open Mic...).
+      eventTag: document.documentElement.dataset.bmsTagHint || "",
       ticketsTotal,
       bookingFee,
       orderTotal,

@@ -1,0 +1,1151 @@
+{
+ "100126738": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "SUNDAY NIGHT LIVE ft. ADHEENA & AARON SHINOI"
+ },
+ "100109884": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok",
+   "Regular Pass": "ok"
+  },
+  "name": "Jam With Jeevan"
+ },
+ "100123957": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok",
+   "Dual Entry Pass": "ok"
+  },
+  "name": "Live Music With Prabhat"
+ },
+ "100125503": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Darbuka Night Live at Tantrum"
+ },
+ "100126922": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Sunday Ladies Night At Kiona Patio And Bar"
+ },
+ "100126858": {
+  "status": "skipped_cta",
+  "tickets": {},
+  "name": "Shaam E Qawwali At Roohani By Noiz",
+  "cta": "Sold out"
+ },
+ "100126963": {
+  "status": "error",
+  "name": "Live Music Evening (Sunday Edition) At Kurama",
+  "tickets": {}
+ },
+ "100126917": {
+  "status": "error",
+  "name": "Aquaara Melodies Saturday At Aquaara",
+  "cta": "Sold out",
+  "tickets": {}
+ },
+ "100126916": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Sufi Sessions At Aquaara"
+ },
+ "100126914": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "BollyTech Thursday at Aquaara"
+ },
+ "100126712": {
+  "status": "error",
+  "tickets": {}
+ },
+ "100125937": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Unplugged Monday"
+ },
+ "100126832": {
+  "status": "error",
+  "tickets": {},
+  "name": "Sunday Shenanigans at Aban by Thai High"
+ },
+ "100126018": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Lord of the Drinks Monday Vaibhav"
+ },
+ "100125960": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Unplugged Evening The Only Cure For Monday"
+ },
+ "100126217": {
+  "status": "error"
+ },
+ "100126715": {
+  "status": "error"
+ },
+ "100125896": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Acoustic Mellow Monday"
+ },
+ "100127513": {
+  "status": "skipped_not_tagged",
+  "tickets": {},
+  "name": "Filmy Garba Night Ft. DJ Mikie"
+ },
+ "100127550": {
+  "status": "skipped_not_tagged",
+  "tickets": {},
+  "name": "Karaoke Night Thursday Featuring Akanksha at Effingut Saket"
+ },
+ "100127551": {
+  "status": "skipped_not_tagged",
+  "tickets": {},
+  "name": "Rock N Roll Monday at Effingut Saket"
+ },
+ "100127547": {
+  "status": "skipped_not_tagged",
+  "tickets": {},
+  "name": "Sundaze Session Featuring DJ Manny At Effingut Saket"
+ },
+ "100127514": {
+  "status": "skipped_not_tagged",
+  "tickets": {},
+  "name": "Under Sound Session Ft Arctic Tern"
+ },
+ "100127510": {
+  "status": "skipped_not_tagged",
+  "tickets": {},
+  "name": "Bollywood Dandiya Takeover Ft DJ Mikie"
+ },
+ "100125971": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Unplugged Friday Featuring Rohit Live"
+ },
+ "100126017": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Tuesday Bandish"
+ },
+ "100126006": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Sufiyana Wednesday"
+ },
+ "100125934": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Soulset Thursday"
+ },
+ "100125899": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Unplugged Thursdays"
+ },
+ "100125996": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Afro House Featuring Saxophone Artist"
+ },
+ "100126013": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Sunday Aatir Duo"
+ },
+ "100127326": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Whimsical Wednesday at Themis House CP"
+ },
+ "100125926": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "The Saturday Rev Up"
+ },
+ "100125936": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Acoustic Tuesday"
+ },
+ "100126931": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "1F Friday Ft Eryoh Kid At 1F The First Floor"
+ },
+ "100125932": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Soul Soothing Sunday"
+ },
+ "100125925": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Lost Frequencies"
+ },
+ "100125894": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Saturday Line Up"
+ },
+ "100125732": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Sunday Strings"
+ },
+ "100125893": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Live Band Friday"
+ },
+ "100125895": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Openhouse Sessions"
+ },
+ "100122192": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Rang And Raas: Garba And Dandiya Night At No Filter"
+ },
+ "100125970": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Acoustic Band"
+ },
+ "100127328": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Monday Madness At Themis House CP"
+ },
+ "100125954": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "In The Mood For Music Sunday Serenity Supreme"
+ },
+ "100125735": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Soulful Strings"
+ },
+ "100125968": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Sufi Night"
+ },
+ "100120471": {
+  "status": "done",
+  "tickets": {
+   "Single Entry Early Bird Pass": "ok",
+   "Early Bird Couple Entry Pass": "ok"
+  },
+  "name": "Drama Dandiya Nights 2026"
+ },
+ "100126930": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Afro Saturday Featuring Percussionist Anshul"
+ },
+ "100125892": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Live at Openhouse"
+ },
+ "100125956": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "The Live Edit Akhil Bhardwaj's Friday Frenzy"
+ },
+ "100125480": {
+  "status": "done",
+  "tickets": {
+   "Audience Pass": "ok",
+   "Performer And Video Pass": "ok"
+  },
+  "name": "Qurated Open Mic Delhi"
+ },
+ "100126007": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Sukoonat At Ophelia"
+ },
+ "100126015": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Thursday Rahul"
+ },
+ "100125891": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Unplugged Evenings"
+ },
+ "100125410": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Ghazals In A 200 Year Old Haveli"
+ },
+ "100125938": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Mehfil-E-Samaa Ft Mayank Chhabra"
+ },
+ "100125727": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Thursday Tunes"
+ },
+ "100125969": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Sufiyana Shaam"
+ },
+ "100125958": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Midweek Musings Wednesday Mind Melt"
+ },
+ "100125197": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Sufiana Shaam Wednesday Special"
+ },
+ "100125935": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Qawwali Wednesday"
+ },
+ "100125898": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Midweek Acoustics"
+ },
+ "100124984": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok"
+  },
+  "name": "Midweek Mirage with Niranjan at Nofilter"
+ },
+ "100124983": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok"
+  },
+  "name": "Unfiltered Friday With Aatir At Nofilter"
+ },
+ "100124986": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok"
+  },
+  "name": "Rooftop Soiree Sunday With Vaibhav at Nofilter"
+ },
+ "100125746": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Throwback Thursday At Themis House CP"
+ },
+ "100125726": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Soulful Tuesdays"
+ },
+ "100123191": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok"
+  },
+  "name": "Bollytech Fridays at Ciel"
+ },
+ "100125725": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Unplugged Mondays"
+ },
+ "100125733": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Monday Melody"
+ },
+ "100125967": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Mehfil E Sufi Ft Kesari Band"
+ },
+ "100126009": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Indie Band Night"
+ },
+ "100126005": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Thrive Thursday"
+ },
+ "100126035": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Old Hollywood Night Tuesday at Dramz Delhi"
+ },
+ "100126032": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Tranquil Thursday Kundan And DJ Axe Arya"
+ },
+ "100126004": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Tuning Tuesday"
+ },
+ "100125964": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Acoustic Night Monday Featuring DJ Aakash"
+ },
+ "100126000": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Acoustic Friday"
+ },
+ "100125965": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Cosmic Club Night Featuring DJ Sik"
+ },
+ "100125955": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Sufi Experience The Saturday Soul Ascent"
+ },
+ "100126011": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Percussion Night"
+ },
+ "100126010": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Sufi Baithak"
+ },
+ "100126068": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Weekend Ka Waar Featuring Ruchir"
+ },
+ "100126069": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Bollywood Saturday Music By DJ Mikie"
+ },
+ "100126003": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Saturday Sessions"
+ },
+ "100125730": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Blockbuster Saturday"
+ },
+ "100125463": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Ladies Night At Nofilter"
+ },
+ "100125516": {
+  "status": "done",
+  "tickets": {
+   "Darbuka Pass": "ok"
+  },
+  "name": "Darbuka Night Live at Chapter Twelve Tantrum"
+ },
+ "100125488": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok"
+  },
+  "name": "Midweek Mirage Ft Abhishek At Nofilter"
+ },
+ "100125515": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Darbuka Night Live at Chapter Twelve Tantrum"
+ },
+ "100125628": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Shamrock 'N' Roll Karaoke at The Irish House Nehru Place Delhi"
+ },
+ "100125513": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Darbuka Night Live at Chapter Twelve Tantrum"
+ },
+ "100127305": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Thursday Rave Featuring DJ Keen At Kasso Terraza And Bar"
+ },
+ "100126016": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Wednesday Rhythm"
+ },
+ "100126012": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Saturday Bollywood Night"
+ },
+ "100126023": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Starlit Saturday"
+ },
+ "100126014": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Friday Ibdita"
+ },
+ "100126008": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Jalsa The Royal Jungle Debauchery"
+ },
+ "100125959": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Electro Bollywood The Tuesday Revolution"
+ },
+ "100125997": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "The Sunday Spill Toy Room Delhi"
+ },
+ "100125998": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Scandalous Saturday At Toy Room Club X Havana"
+ },
+ "100126024": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Liv Grooves Friday Night"
+ },
+ "100126025": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "The Weekend Windup"
+ },
+ "100125957": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass (Full Cover)": "ok"
+  },
+  "name": "Soulful Thursday The Sonic Cleansing"
+ },
+ "100121990": {
+  "status": "done",
+  "tickets": {
+   "Entry with Dandiya Sticks Pass": "ok"
+  },
+  "name": "Dandiya Night By Flaunt At Vegas"
+ },
+ "100125949": {
+  "hangs": 1,
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Cosy Weekends"
+ },
+ "100125933": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Afro Groove"
+ },
+ "100125542": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Dandiya Social at Breath Fine Lounge and Bar"
+ },
+ "100114016": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Ladies Night Out Free Unlimited Drinks for Women at Underdoggs Aerocity"
+ },
+ "100125950": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Cosy Wednesday"
+ },
+ "100126037": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Talli Tuesday Feat DJ Mikie"
+ },
+ "100125999": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Mid Week Magic"
+ },
+ "100126036": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Hawaiian Night Wednesday at Dramz Delhi"
+ },
+ "100126033": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Mid Week Wednesday Mayank And DJ Axe Arya"
+ },
+ "100126019": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Corporate Night"
+ },
+ "100125966": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Dance and Drama Bollywood Night Featuring DJ Anshul"
+ },
+ "100125317": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Commercial Bollytech Night"
+ },
+ "100125204": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Afro Arabic House - Friday Special"
+ },
+ "100117374": {
+  "status": "done",
+  "tickets": {
+   "Female Pass- Full Cover": "ok",
+   "Male Pass- Full Cover": "ok"
+  },
+  "name": "Bar Night at Opa Bar & Cafe"
+ },
+ "100117370": {
+  "status": "done",
+  "tickets": {
+   "Female Pass- Full Cover": "ok",
+   "Male Stag Pass- Full Cover": "ok"
+  },
+  "name": "Scotch and Cigar at Opa Bar & Cafe"
+ },
+ "100117381": {
+  "status": "done",
+  "tickets": {
+   "Female Pass- Full Cover": "ok",
+   "Male Stag Pass- Full Cover": "ok"
+  },
+  "name": "Game Night at Opa Bar & Cafe"
+ },
+ "100106179": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Male Pass (Full Cover)": "ok"
+  },
+  "name": "Stereo Sunday At Mitron Kandivali Featuring Sanat"
+ },
+ "100127004": {
+  "status": "done",
+  "tickets": {
+   "Pass For 1": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "Saturday Live Jamming at Jessiea's"
+ },
+ "100121038": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Karaoke Tuesday At The Little Easy Bandra"
+ },
+ "100125810": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Saturday Karaoke Night At Roxanne's"
+ },
+ "100113990": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Karaoke Night at Dobaraa"
+ },
+ "100127220": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "Saturday Live Jamming at Jessiea's"
+ },
+ "100127219": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "Friday Live Jamming at Jessiea's"
+ },
+ "100125620": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Shamrock 'N' Roll Karaoke at The Irish House Malad"
+ },
+ "100126680": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Blues Night Ft The Shreya Collective"
+ },
+ "100086781": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass (Full Cover)": "ok"
+  },
+  "name": "Karaoke Night at Whats Your Plan"
+ },
+ "100098697": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass (Full Cover)": "ok"
+  },
+  "name": "Candlelight Singalong At Lyla Bombay"
+ },
+ "100126676": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Sticks and Strings Ft The Shreya Collective"
+ },
+ "100125626": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Shamrock 'N' Roll Karaoke at The Irish House Fort"
+ },
+ "100119114": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Male Pass (Full Cover)": "ok"
+  },
+  "name": "Nocturne Nights At Waikiki"
+ },
+ "100125627": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Shamrock 'N' Roll Karaoke at The Irish House Phoenix Marketcity"
+ },
+ "100125617": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Shamrock 'N' Roll Karaoke at The Irish House Andheri"
+ },
+ "100125625": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Shamrock 'N' Roll Karaoke at The Irish House Powai"
+ },
+ "100126852": {
+  "status": "done",
+  "tickets": {
+   "Jam Pass": "ok"
+  },
+  "name": "Sundowner Jamming Session At The Mixsy Club"
+ },
+ "100096683": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For One (Full Cover)": "ok"
+  },
+  "name": "Toast Bistro And Bar Rooftop Karaoke Night"
+ },
+ "100118966": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Saints On The Mic Bollywood Special At All Saints"
+ },
+ "100117400": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Saturday Groove At Glocal Andheri"
+ },
+ "100121016": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Male Pass (Full Cover)": "ok"
+  },
+  "name": "Al Rafaelo Live At Epitome"
+ },
+ "100120974": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Karaoke Night At Blend Kitchen And Bar"
+ },
+ "100113966": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Karaoke Night at Glocal Andheri"
+ },
+ "100125434": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok",
+   "Entry Pass For 4": "ok"
+  },
+  "name": "Litjam Mumbai A Live Music Jamming Show"
+ },
+ "100123707": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Thursday Vinyl Nights - Tribute to Michael Jackson - Thriller"
+ },
+ "100123711": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Thursday Vinyl Nights Tribute to Linkin Park Hybrid Theory"
+ },
+ "100109430": {
+  "status": "done",
+  "tickets": {
+   "Female Pass": "ok",
+   "Male Cover Pass": "ok"
+  },
+  "name": "Karaoke Nights At Ammakai"
+ },
+ "100123709": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Thursday Vinyl Nights: Tribute to Nirvana (Nevermind)"
+ },
+ "100119073": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Goated Karaoke Nights At Goat Brew"
+ },
+ "100125621": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For 1": "ok"
+  },
+  "name": "Shamrock 'N' Roll Karaoke At The Irish House Nexus Seawoods"
+ },
+ "100118044": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Karaoke Nights At Common House Taproom"
+ },
+ "100107816": {
+  "status": "done",
+  "tickets": {
+   "Entry For One Pass": "ok"
+  },
+  "name": "Where Cocktails Meet Jazz at The Hedonist"
+ },
+ "100127404": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "The Music Edit at Aqua"
+ },
+ "100127401": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Spirited Saturday at Dusk - The Park"
+ },
+ "100127399": {
+  "status": "done",
+  "tickets": {
+   "Single Pass (Full Cover)": "ok"
+  },
+  "name": "Friday Fantasy Ft DJ Rebirth At Dusk - The Park"
+ },
+ "100127129": {
+  "status": "done",
+  "tickets": {
+   "Female Pass (Full Cover)": "ok",
+   "Couple Pass (Full Cover)": "ok"
+  },
+  "name": "Garba Meets Beats DJ Garry Live at TAP Marol"
+ },
+ "100121808": {
+  "status": "done",
+  "tickets": {
+   "Veg Pass (Full Cover)": "ok",
+   "Non-Veg Pass (Full Cover)": "ok"
+  },
+  "name": "Kitty Party At Blah Santacruz"
+ },
+ "100097362": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass For One (Full Cover)": "ok"
+  },
+  "name": "Thirsty Thursday At Yuhi Lounge"
+ }
+}

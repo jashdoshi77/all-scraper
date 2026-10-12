@@ -25,36 +25,69 @@ from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 CDP_URL = "http://localhost:9222"
-# Exact city list and priority order per explicit instruction - only these
-# 7 cities, in this order. No extra satellite cities.
-NAVRATRI_CITIES = [
-    "ahmedabad", "delhi", "mumbai", "bengaluru", "jaipur", "lucknow", "chandigarh",
+
+# Which scrape to run: BMS_JOB=navratri (default) or BMS_JOB=gigs. Each job
+# has its own city list, listing categories, and resume/log/CSV files so
+# they never collide. Order matters: listing pages are walked city-major
+# in the order given, and events are processed in the order discovered.
+JOBS = {
+    "navratri": {
+        "cities": ["ahmedabad", "delhi", "mumbai", "bengaluru", "jaipur", "lucknow", "chandigarh"],
+        "listings": ["navratri"],
+        "source": "dom",
+        "processed": "processed_events.json",
+        "log": "automation_log.jsonl",
+        "csv": "convenience_fees.csv",
+    },
+    "gigs": {
+        "cities": ["delhi", "mumbai", "bengaluru", "hyderabad", "goa"],
+        "listings": ["club-gigs", "music-shows"],
+        "source": "api",
+        "processed": "processed_gigs.json",
+        "log": "automation_log_gigs.jsonl",
+        "csv": "convenience_fees_gigs.csv",
+    },
+}
+JOB = os.environ.get("BMS_JOB", "navratri").lower()
+if JOB not in JOBS:
+    raise SystemExit(f"Unknown BMS_JOB={JOB!r}; expected one of {list(JOBS)}")
+_JOB = JOBS[JOB]
+LISTING_SOURCE = _JOB.get("source", "dom")
+TARGET_CITIES = _JOB["cities"]
+NAVRATRI_CITIES = TARGET_CITIES  # legacy name still used by helper scripts
+LISTING_TARGETS = [
+    (city, listing, f"https://in.bookmyshow.com/explore/{listing}-{city}")
+    for city in TARGET_CITIES
+    for listing in _JOB["listings"]
 ]
-LISTING_URLS = [f"https://in.bookmyshow.com/explore/navratri-{c}" for c in NAVRATRI_CITIES]
 # BMS listing pages recommend events from other cities too, so an event
 # found via one city's listing page can actually be venued elsewhere. Each
-# event's own page <title> reliably states its real city (e.g. "...Tickets
-# Pune - BookMyShow"), unlike the noisy footer that lists every city's link
-# regardless of the current event. Used to skip cross-city noise.
+# event's own page <title> states its real city (e.g. "...Tickets Pune -
+# BookMyShow"), unlike the noisy footer that lists every city's link
+# regardless of the current event. Used to skip events outside the targets.
 CITY_TITLE_ALIASES = {
     "ahmedabad": ["Ahmedabad"],
-    "delhi": ["Delhi", "Delhi-NCR", "New Delhi", "Gurugram", "Gurgaon", "Noida"],
+    "delhi": ["Delhi", "Delhi-NCR", "New Delhi", "Gurugram", "Gurgaon", "Noida",
+              "Greater Noida", "Ghaziabad", "Faridabad"],
     "mumbai": ["Mumbai", "Navi Mumbai", "Thane"],
     "bengaluru": ["Bengaluru", "Bangalore"],
     "jaipur": ["Jaipur"],
     "lucknow": ["Lucknow"],
     "chandigarh": ["Chandigarh"],
+    "hyderabad": ["Hyderabad", "Secunderabad"],
+    "goa": ["Goa", "Panaji", "Panjim", "Calangute", "Baga", "Anjuna", "Vagator",
+            "Candolim", "Assagao", "Morjim", "Arpora", "Siolim"],
 }
-MAX_EVENTS = 200         # headroom across 7 cities; dedup collapses repeats
+MAX_EVENTS = 5000        # safety cap only; must stay far above the real total so nothing is silently dropped
 MIN_DELAY, MAX_DELAY = 2.0, 4.0   # seconds between actions
 CONTACT_EMAIL = "jashdoshi279@gmail.com"
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-PROCESSED_FILE = os.path.join(SCRIPT_DIR, "processed_events.json")
-LOG_FILE = os.path.join(SCRIPT_DIR, "automation_log.jsonl")
+PROCESSED_FILE = os.path.join(SCRIPT_DIR, _JOB["processed"])
+LOG_FILE = os.path.join(SCRIPT_DIR, _JOB["log"])
 EXTENSION_DIR = os.path.join(SCRIPT_DIR, "extension")
 CI_PROFILE_DIR = os.path.join(SCRIPT_DIR, "ci_profile")
-RESULTS_CSV = os.path.join(SCRIPT_DIR, "convenience_fees.csv")
+RESULTS_CSV = os.path.join(SCRIPT_DIR, _JOB["csv"])
 
 # GitHub Actions (and most CI systems) set CI=true automatically. Locally,
 # this stays unset, so nothing changes for the existing interactive
@@ -64,7 +97,7 @@ RESULTS_CSV = os.path.join(SCRIPT_DIR, "convenience_fees.csv")
 IS_CI = os.environ.get("CI", "").lower() in ("1", "true", "yes")
 
 CSV_COLUMNS = [
-    "capturedAt", "eventName", "city", "venueName", "showDateTime",
+    "capturedAt", "eventName", "listing", "eventTag", "city", "venueCity", "venueName", "showDateTime",
     "selectedSeats", "ticketCategory", "ticketsTotal", "bookingFee",
     "orderTotal", "pageUrl",
 ]
@@ -97,7 +130,128 @@ def pace():
     time.sleep(random.uniform(MIN_DELAY, MAX_DELAY))
 
 
-def collect_event_links(page, listing_url, limit=15):
+CARD_META = {}  # event url -> {"name", "venue", "tag"} from the listing feed
+
+
+def _card_text(card, i):
+    try:
+        return card["text"][i]["components"][0]["text"]
+    except (KeyError, IndexError, TypeError):
+        return None
+
+
+def _cards_from_feed(payload):
+    cards = []
+    for widget in payload.get("listings", []):
+        for card in widget.get("cards", []):
+            url = card.get("ctaUrl")
+            if url and re.search(r"ET\w+$", url, re.IGNORECASE):
+                cards.append({
+                    "url": url,
+                    "name": _card_text(card, 0),
+                    "venue": _card_text(card, 1),
+                    "tag": _card_text(card, 2),
+                })
+    return cards
+
+
+def collect_listing_via_api(page, listing_url, limit, max_pages=80):
+    """Read a category listing straight from the explore feed the page itself
+    uses (/api/explore/v1/discover/<category>-<city>), instead of scraping
+    every event link in the page DOM. The DOM also contains recommendation
+    carousels full of unrelated events (circus festivals, exhibitions...),
+    and only renders the first chunk of the real list. The feed holds just
+    the real list, paged by a server-side cursor: each call carrying its
+    scrollId returns the next page, until it returns nothing new.
+    Returns None if the feed couldn't be read (caller falls back to DOM)."""
+    seen_req = {}
+
+    def on_request(r):
+        if "/api/explore/v1/discover/" in r.url and "url" not in seen_req:
+            seen_req["url"] = r.url
+            seen_req["headers"] = {
+                k: v for k, v in r.headers.items()
+                if k.lower() not in ("host", "content-length", "cookie", "connection")
+            }
+
+    page.on("request", on_request)
+    try:
+        for attempt in range(3):
+            try:
+                page.goto(listing_url, wait_until="load", timeout=30000)
+                break
+            except PWTimeout:
+                if attempt == 2:
+                    return None
+                page.wait_for_timeout(2000)
+        for _ in range(20):
+            if "url" in seen_req:
+                break
+            page.wait_for_timeout(500)
+        if "url" not in seen_req:
+            return None
+    finally:
+        page.remove_listener("request", on_request)
+
+    base, headers = seen_req["url"], seen_req["headers"]
+
+    def fetch_json(url):
+        res = page.evaluate(
+            """async ([u, h]) => {
+                const r = await fetch(u, {credentials: 'include', headers: h});
+                return {status: r.status, body: await r.text()};
+            }""",
+            [url, headers],
+        )
+        if res["status"] != 200:
+            return None
+        try:
+            return json.loads(res["body"])
+        except json.JSONDecodeError:
+            return None
+
+    first = fetch_json(base)
+    if first is None:
+        return None
+    urls, meta = [], {}
+
+    def absorb(payload):
+        added = 0
+        for c in _cards_from_feed(payload):
+            if c["url"] not in meta:
+                meta[c["url"]] = c
+                urls.append(c["url"])
+                added += 1
+        return added
+
+    absorb(first)
+    sid = first.get("scrollId")
+    empty_streak = 0
+    for _ in range(max_pages):
+        if not sid or len(urls) >= limit:
+            break
+        pace()
+        nxt = fetch_json(f"{base}&scrollId={sid}")
+        if nxt is None or absorb(nxt) == 0:
+            empty_streak += 1
+            if empty_streak >= 2:
+                break
+        else:
+            empty_streak = 0
+    CARD_META.update(meta)
+    return urls[:limit]
+
+
+def collect_event_links(page, listing_url, limit=15, source="dom"):
+    if source == "api":
+        links = collect_listing_via_api(page, listing_url, limit)
+        if links is not None:
+            return links
+        print(f"  (listing) feed unavailable for {listing_url}; falling back to page scraping")
+    return _collect_links_from_dom(page, listing_url, limit)
+
+
+def _collect_links_from_dom(page, listing_url, limit=15):
     # A single flaky page load here used to crash the whole run (an
     # uncaught Page.goto timeout on one city took down the entire script,
     # including cities already queued behind it). Retry a couple of times
@@ -112,22 +266,34 @@ def collect_event_links(page, listing_url, limit=15):
                 return []
             page.wait_for_timeout(2000)
     pace()
-    links = page.evaluate(
-        """(limit) => {
-            const as = Array.from(document.querySelectorAll('a[href*="/events/"], a[href*="/activities/"]'));
-            const seen = new Set();
-            const out = [];
-            for (const a of as) {
-                if (seen.has(a.href) || !/ET\\w+$/i.test(a.href)) continue;
-                seen.add(a.href);
-                out.push(a.href);
-                if (out.length >= limit) break;
-            }
-            return out;
-        }""",
-        limit,
-    )
-    return links
+
+    collect_js = """(limit) => {
+        const as = Array.from(document.querySelectorAll('a[href*="/events/"], a[href*="/activities/"]'));
+        const seen = new Set();
+        const out = [];
+        for (const a of as) {
+            if (seen.has(a.href) || !/ET\\w+$/i.test(a.href)) continue;
+            seen.add(a.href);
+            out.push(a.href);
+            if (out.length >= limit) break;
+        }
+        return out;
+    }"""
+    # Some listings (e.g. club-gigs) lazy-load more events as you scroll.
+    # Keep scrolling until the link count stops growing for 3 rounds in a row.
+    prev, stable = -1, 0
+    for _ in range(40):
+        count = len(page.evaluate(collect_js, limit))
+        if count == prev:
+            stable += 1
+            if stable >= 3:
+                break
+        else:
+            stable = 0
+        prev = count
+        page.mouse.wheel(0, 5000)
+        page.wait_for_timeout(1000)
+    return page.evaluate(collect_js, limit)
 
 
 def click_book_now(page):
@@ -163,14 +329,85 @@ def click_book_now(page):
         return False
 
 
+def classify_booking_page(page):
+    """After clicking Book Now, decide what kind of flow we landed in:
+    "queue"  - BMS's virtual waiting room (queueing.bookmyshow.com), which
+               exists specifically to stop automation on high-demand shows;
+               we never try to get past it.
+    "canvas" - a canvas seat map (URL path contains "...canvas", e.g.
+               seatscanvas / aerialcanvas, or a <canvas> element on page).
+    "other"  - ordinary ticket/date/pass pages (general admission)."""
+    # Book Now navigates client-side, so the URL can still be the event page
+    # for a second or two. Judging too early used to file seat-map events
+    # as "no date step". Poll until the URL shows a recognisable step.
+    for _ in range(20):
+        low = page.url.lower()
+        if "queueing.bookmyshow.com" in low:
+            return "queue"
+        if "canvas" in low:
+            return "canvas"
+        if any(m in low for m in ("/ticket/", "/date-time", "/multiday-pass",
+                                  "/venue", "/ticket-options", "/seat-layout")):
+            return "other"
+        page.wait_for_timeout(500)
+    if page.evaluate("document.querySelectorAll('canvas').length > 0"):
+        return "canvas"
+    return "other"
+
+
 def is_seated(page):
-    page.wait_for_timeout(1500)
-    if "seatscanvas" in page.url:
-        return True
-    return page.evaluate("document.querySelectorAll('canvas').length > 0")
+    return classify_booking_page(page) == "canvas"
+
+
+class NoTargetVenue(Exception):
+    """A multi-venue event whose every venue is in a non-target city."""
+
+
+def select_first_venue_if_present(page):
+    """Multi-venue events open on a "Venue" step: one card per venue
+    ("<venue>: <City>" / "Starting from <date>" / "Know more"). Click the
+    first venue in one of our target cities. Returns True if a venue was
+    clicked, False if this isn't a venue step. Raises NoTargetVenue if the
+    venues are all plainly in other cities."""
+    if not re.search(r"/venue(/|\?|$)", page.url.lower()):
+        return False
+    page.wait_for_timeout(800)
+    venues = page.evaluate(
+        """() => {
+            const leaves = [];
+            document.querySelectorAll('body *').forEach(el => {
+                if (el.children.length > 0) return;
+                const t = (el.textContent || '').trim();
+                if (t && t.length < 120) leaves.push(t);
+            });
+            const out = [];
+            for (let i = 0; i < leaves.length - 1; i++) {
+                const t = leaves[i], nxt = leaves.slice(i + 1, i + 3).join(' ');
+                if (t.includes(':') && !t.includes('|') && /starting from|\\d{1,2}\\s[A-Za-z]{3}\\s\\d{4}/i.test(nxt)) out.push(t);
+            }
+            return out;
+        }"""
+    )
+    if not venues:
+        return False
+    target = [v for v in venues if bucket_for_name(v)]
+    if target:
+        chosen = target[0]
+    elif all(card_is_other_city(v) for v in venues):
+        raise NoTargetVenue(", ".join(venues[:4]))
+    else:
+        chosen = venues[0]
+    try:
+        page.get_by_text(chosen, exact=True).first.click(timeout=5000)
+    except PWTimeout:
+        return False
+    page.wait_for_timeout(2000)
+    return True
 
 
 def select_first_date_and_proceed(page):
+    # Multi-venue events start on a Venue step; pick a venue first.
+    select_first_venue_if_present(page)
     # Some events skip the Date & Time step entirely (only one showtime) and
     # go straight to Ticket selection. Detect that and skip gracefully.
     page.wait_for_timeout(1200)
@@ -413,17 +650,12 @@ def set_category_hint(page, category):
         pass
 
 
-def add_category_and_proceed(page, index, category, max_steps=6):
-    if not add_category_by_index(page, index):
-        return False
-    set_category_hint(page, category)
-    pace()
-
-    # Keep clicking Proceed/Continue through however many intermediate
-    # steps this particular event has (Ticket -> [Ticket Mode] -> Review).
-    # Re-stamp the hint each loop: BMS's SPA route changes shouldn't clear
-    # `window`, but re-asserting it is cheap insurance against any full
-    # navigation happening mid-flow.
+def proceed_until_order_summary(page, category, max_steps=7):
+    """Keep clicking Proceed/Continue through however many intermediate
+    steps this particular event has (Ticket -> [Ticket Mode] -> Review).
+    Re-stamp the category hint each loop: BMS's SPA route changes shouldn't
+    clear the DOM attribute, but re-asserting it is cheap insurance against
+    any full navigation happening mid-flow."""
     for _ in range(max_steps):
         set_category_hint(page, category)
         if "order-summary" in page.url:
@@ -435,8 +667,186 @@ def add_category_and_proceed(page, index, category, max_steps=6):
         if not click_proceed_like(page):
             break
         pace()
-
     return "order-summary" in page.url
+
+
+def add_category_and_proceed(page, index, category, max_steps=6):
+    if not add_category_by_index(page, index):
+        return False
+    set_category_hint(page, category)
+    pace()
+    return proceed_until_order_summary(page, category, max_steps)
+
+
+# ---------------------------------------------------------------------------
+# Seat-map (canvas) events
+# ---------------------------------------------------------------------------
+# Flow: "How many people?" popup -> price-category list + WebGL seat map ->
+# click a category (its seats light up, all others grey out) -> click one lit
+# seat -> "Proceed" appears -> Ticket Mode -> order-summary. The map is WebGL,
+# so its pixels can't be read directly; instead a screenshot of the map is
+# decoded in-page and the densest coloured spot is clicked.
+
+_SEAT_QTY_JS = """(qty) => {
+    const h = Array.from(document.querySelectorAll('*')).find(e => e.children.length === 0 && /how many people/i.test(e.textContent || ''));
+    if (!h) return null;
+    let m = h;
+    for (let i = 0; i < 8 && m; i++) { m = m.parentElement; if (m && m.querySelectorAll('*').length > 15) break; }
+    const el = Array.from(m.querySelectorAll('*')).find(e => e.children.length === 0 && e.textContent.trim() === String(qty));
+    if (!el) return null;
+    const r = el.getBoundingClientRect();
+    return {x: r.x + r.width / 2, y: r.y + r.height / 2};
+}"""
+
+_SEAT_TIER_JS = """(label) => {
+    const els = Array.from(document.querySelectorAll('div, span')).filter(e => e.children.length === 0 && (e.textContent || '').trim() === label);
+    const pick = els.find(e => e.getBoundingClientRect().x < window.innerWidth * 0.5) || els[0];
+    if (!pick) return null;
+    const r = pick.getBoundingClientRect();
+    return {x: r.x + r.width / 2, y: r.y + r.height / 2};
+}"""
+
+_SEAT_FIND_JS = """async ([b64, cssW]) => {
+    const img = new Image(); img.src = 'data:image/png;base64,' + b64; await img.decode();
+    const c = document.createElement('canvas'); c.width = img.width; c.height = img.height;
+    const ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0);
+    const d = ctx.getImageData(0, 0, c.width, c.height).data;
+    const scale = img.width / cssW, W = c.width, H = c.height;
+    const lum = (i) => 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2];
+    const colored = new Uint8Array(W * H), dark = new Uint8Array(W * H);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+        const i = (y * W + x) * 4, r = d[i], g = d[i + 1], b = d[i + 2];
+        const mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+        if (lum(i) < 110) dark[y * W + x] = 1;
+        if (mx > 0 && (mx - mn) / mx > 0.22 && lum(i) > 90) colored[y * W + x] = 1;
+    }
+    // densest coloured windows, skipping any touching dark overlays
+    // (the zoom mini-map and its red frame)
+    const S = Math.max(8, Math.round(14 * scale)), cand = [];
+    for (let y = 0; y + S <= H; y += S >> 1) for (let x = 0; x + S <= W; x += S >> 1) {
+        let cc = 0, dd = 0, sx = 0, sy = 0;
+        for (let yy = y; yy < y + S; yy++) for (let xx = x; xx < x + S; xx++) {
+            if (colored[yy * W + xx]) { cc++; sx += xx; sy += yy; }
+            if (dark[yy * W + xx]) dd++;
+        }
+        if (cc > 6 && dd < 4) cand.push({score: cc, x: sx / cc / scale, y: sy / cc / scale});
+    }
+    cand.sort((a, b) => b.score - a.score);
+    return cand.slice(0, 40);
+}"""
+
+
+def seat_page_bounced(page):
+    """BookMyShow rate-limits its seat-layout endpoint (HTTP 429); when that
+    happens the seat page opens briefly and then sends the tab back to the
+    plain event page. Detect that so callers can back off and retry."""
+    try:
+        txt = page.evaluate("document.body.innerText")
+    except Exception:
+        return False
+    return "canvas" not in page.url.lower() and bool(re.search(r"About The Event", txt))
+
+
+def seat_wait_ready(page, timeout_ms=15000):
+    """The seat page renders late (it can be blank for several seconds).
+    Wait until the quantity popup, a tier list, or the seat prompt is there.
+    Returns False on timeout or if the page bounced back (rate limit)."""
+    waited = 0
+    while waited < timeout_ms:
+        txt = page.evaluate("document.body.innerText")
+        if re.search(r"how many people|more seat|\(₹\s?[\d,]+(?:\.\d+)?\)", txt, re.IGNORECASE):
+            return True
+        if seat_page_bounced(page):
+            return False
+        page.wait_for_timeout(500)
+        waited += 500
+    return False
+
+
+def seat_choose_quantity(page, qty=1):
+    """Pick the quantity in the "How many people?" popup if it is showing,
+    and confirm the popup actually closed. Returns True if it was handled."""
+    if not seat_wait_ready(page):
+        return False
+    handled = False
+    for _ in range(3):
+        if not re.search(r"how many people", page.evaluate("document.body.innerText"), re.IGNORECASE):
+            return handled
+        box = page.evaluate(_SEAT_QTY_JS, qty)
+        if not box:
+            page.wait_for_timeout(700)
+            continue
+        page.mouse.click(box["x"], box["y"])
+        handled = True
+        page.wait_for_timeout(1500)
+    return handled
+
+
+def seat_read_tiers(page):
+    """Price tiers on a seat page, cheapest first: [(price, [labels...])].
+    Read from lines like "Category 6 (₹499.00)" / "Row F to L (₹150.00)"."""
+    tiers = {}
+    for line in page.evaluate("document.body.innerText").split("\n"):
+        m = re.match(r"^(.*?)\s*\(₹\s?([\d,]+(?:\.\d+)?)\)\s*$", line.strip())
+        if m:
+            tiers.setdefault(float(m.group(2).replace(",", "")), []).append(m.group(1).strip() or "?")
+    return [(p, tiers[p]) for p in sorted(tiers)]
+
+
+def seat_select_tier(page, price):
+    """Click a tier's price header in the left panel; its seats light up."""
+    for _ in range(4):
+        for label in dict.fromkeys([f"{price:g}", str(int(price)), f"{price:.2f}"]):
+            box = page.evaluate(_SEAT_TIER_JS, label)
+            if box:
+                page.mouse.click(box["x"], box["y"])
+                page.wait_for_timeout(1500)
+                return True
+        page.wait_for_timeout(1000)  # tier list may still be rendering
+    return False
+
+
+def _seat_selection_complete(page):
+    """True only when seats are really chosen: the page no longer asks for
+    more, the quantity popup is gone, and the footer shows "<n> seats"."""
+    txt = page.evaluate("document.body.innerText")
+    if re.search(r"\bmore seat|how many people", txt, re.IGNORECASE):
+        return False
+    return bool(re.search(r"\b\d+\s+seats?\b", txt, re.IGNORECASE))
+
+
+def seat_pick_seats(page, max_clicks=14):
+    """Click lit seats on the map until the page stops asking for more.
+    Returns True once the seat requirement is satisfied."""
+    import base64
+    if _seat_selection_complete(page):
+        return True
+    clicked = []
+    for _ in range(3):  # re-scan: the map re-renders as seats get selected
+        rect = page.evaluate(
+            """() => {
+                const cs = Array.from(document.querySelectorAll('canvas')).map(c => c.getBoundingClientRect());
+                cs.sort((a, b) => b.width * b.height - a.width * a.height);
+                const r = cs[0];
+                return r ? {x: r.x, y: r.y, w: r.width, h: r.height} : null;
+            }"""
+        )
+        if not rect or rect["w"] < 50 or rect["h"] < 50:
+            return False
+        png = page.screenshot(clip={"x": rect["x"], "y": rect["y"], "width": rect["w"], "height": rect["h"]})
+        cands = page.evaluate(_SEAT_FIND_JS, [base64.b64encode(png).decode(), rect["w"]])
+        for c in cands:
+            cx, cy = rect["x"] + c["x"], rect["y"] + c["y"]
+            if any(abs(cx - px) < 9 and abs(cy - py) < 9 for px, py in clicked):
+                continue  # clicking a chosen seat again would deselect it
+            page.mouse.click(cx, cy)
+            clicked.append((cx, cy))
+            page.wait_for_timeout(800)
+            if _seat_selection_complete(page):
+                return True
+            if len(clicked) >= max_clicks:
+                return False
+    return _seat_selection_complete(page)
 
 
 def set_city_hint(page, city):
@@ -452,19 +862,295 @@ def set_city_hint(page, city):
         pass
 
 
+class BrowserGone(Exception):
+    """Chrome was closed or crashed mid-run."""
+
+
+def _browser_is_gone(exc):
+    msg = str(exc)
+    return any(s in msg for s in (
+        "has been closed", "Failed to open a new tab", "Target closed",
+        "Browser closed", "Connection closed",
+    ))
+
+
+def set_listing_hint(page, listing):
+    """Stamp which listing (e.g. "club-gigs", "music-shows", "navratri") the
+    event was discovered through, same mechanism as the city/category hints."""
+    try:
+        page.evaluate(
+            "(l) => { document.documentElement.dataset.bmsListingHint = l; }",
+            listing,
+        )
+    except Exception:
+        pass
+
+
+def _title_city_segment(title):
+    """BMS titles look like "<event> ... Tickets <City> - BookMyShow". Prefer
+    that segment so an event *named* after another city (e.g. "Anyma
+    presents Aeden Mumbai" listed under Delhi) is judged by where it is
+    actually venued; fall back to the whole title for older formats."""
+    m = re.search(r"Tickets\s+(.+?)\s+-\s+BookMyShow", title, re.IGNORECASE)
+    return m.group(1) if m else title
+
+
 def event_title_matches_city(page, city):
     """True only if this event's own page <title> explicitly names the
-    expected city (or one of its aliases, e.g. "Bangalore" for bengaluru).
-    BMS listing pages recommend events from other cities too - e.g. an
-    Ahmedabad listing page surfacing a Pune-venued event - so title text is
-    the reliable signal (unlike the page's noisy footer, which lists every
-    city's link regardless of the current event)."""
-    title = page.title()
+    given city (or one of its aliases, e.g. "Bangalore" for bengaluru)."""
+    segment = _title_city_segment(page.title())
     aliases = CITY_TITLE_ALIASES.get(city, [city])
-    return any(re.search(rf"\b{re.escape(a)}\b", title, re.IGNORECASE) for a in aliases)
+    return any(re.search(rf"\b{re.escape(a)}\b", segment, re.IGNORECASE) for a in aliases)
 
 
-def process_event(context, event_url, processed, city=""):
+def resolve_event_city(page, preferred_city):
+    """Which of our target cities this event is really in, or None if it
+    isn't in any of them. BMS listing pages cross-recommend events from
+    other cities, so the listing we found it on is only a hint: an event
+    that turns up on Delhi's page but is venued in Mumbai is still a valid
+    target (Mumbai is on the list) and gets labelled Mumbai, whereas one
+    venued in Pune matches nothing and is skipped."""
+    if preferred_city and event_title_matches_city(page, preferred_city):
+        return preferred_city
+    for c in TARGET_CITIES:
+        if event_title_matches_city(page, c):
+            return c
+    return None
+
+
+# Major cities that are NOT scrape targets. National tours (e.g. a concert
+# tour with one stop per city) show up in every city's feed; when the feed
+# card's venue line plainly names one of these, there's no need to open the
+# event at all. Anything not clearly one of these is still opened and judged
+# by the venue line on its booking page.
+OTHER_CITY_WORDS = [
+    "Pune", "Kolkata", "Chennai", "Ahmedabad", "Jaipur", "Lucknow", "Indore",
+    "Chandigarh", "Guwahati", "Bhubaneswar", "Kochi", "Coimbatore", "Nagpur",
+    "Surat", "Vadodara", "Bhopal", "Patna", "Ranchi", "Dehradun", "Shillong",
+    "Visakhapatnam", "Mysuru", "Mysore", "Mangaluru", "Thiruvananthapuram",
+    "Ludhiana", "Amritsar", "Kanpur", "Varanasi", "Raipur", "Nashik", "Rajkot",
+    "Udaipur", "Jodhpur", "Madurai", "Vijayawada", "Hubballi", "Gandhinagar",
+    "Siliguri", "Imphal", "Gangtok", "Mohali", "Panchkula", "Jamshedpur",
+]
+
+
+def card_is_other_city(venue_text):
+    if not venue_text or bucket_for_name(venue_text):
+        return False
+    return any(re.search(rf"\b{re.escape(w)}\b", venue_text, re.IGNORECASE)
+               for w in OTHER_CITY_WORDS)
+
+
+def bucket_for_name(name):
+    """Map a venue-city string (e.g. "Gurugram") to one of our target
+    market buckets (e.g. "delhi"), or None if it isn't in any of them."""
+    if not name:
+        return None
+    for c in TARGET_CITIES:
+        for a in CITY_TITLE_ALIASES.get(c, [c]):
+            if re.search(rf"\b{re.escape(a)}\b", name, re.IGNORECASE):
+                return c
+    return None
+
+
+def read_venue_city(page):
+    """The city of the venue actually being booked, read off the booking
+    page header, e.g. "21 Shots - Skybar & Brewery: Gurugram | Sat, 10 Oct,
+    2026 | 08:30 PM" -> "Gurugram". More reliable than the page <title>,
+    which for some events names a different city than the venue's.
+    Returns None if no venue line can be found."""
+    return page.evaluate(
+        """() => {
+            const leaves = [];
+            document.querySelectorAll('body *').forEach(el => {
+                if (el.children.length > 0) return;
+                const t = (el.textContent || '').trim();
+                if (t && t.length < 160) leaves.push(t);
+            });
+            const cityOf = (s) => {
+                const m = s.match(/:\\s*([^:|]+)$/);
+                return m ? m[1].trim() : null;
+            };
+            // 1) "<venue>: <City> | <date> | <time>" header line
+            for (const t of leaves) {
+                if ((t.match(/\\|/g) || []).length >= 1 && /\\d{1,2}:\\d{2}\\s?(AM|PM)/i.test(t)) {
+                    const c = cityOf(t.split('|')[0].trim());
+                    if (c) return c;
+                }
+            }
+            // 2) a bare "<venue>: <City>" line right after the step breadcrumb
+            const i = leaves.findIndex(t => /^review\\s*&\\s*proceed/i.test(t));
+            if (i >= 0) {
+                for (const t of leaves.slice(i + 1, i + 4)) {
+                    const c = cityOf(t);
+                    if (c) return c;
+                }
+            }
+            return null;
+        }"""
+    )
+
+
+def set_tag_hint(page, tag):
+    """Stamp the event's type label from the listing feed (e.g. "Club Gigs",
+    "Concerts", "Music Festivals", "Open Mic") for content.js to record."""
+    try:
+        page.evaluate(
+            "(t) => { document.documentElement.dataset.bmsTagHint = t; }",
+            tag,
+        )
+    except Exception:
+        pass
+
+
+def decide_city(venue_city_name, title, title_city, listing_city):
+    """Which target market an event belongs to, or None to skip it.
+    1) the venue line, if it names a target city (Gurugram -> delhi);
+    2) else the page title's city;
+    3) else it's an unfamiliar locality (Borivali, Chembur, Kalyan, ...):
+       trust the city listing it was discovered on, unless the venue or
+       title plainly names some other major city (e.g. Pune)."""
+    bucket = bucket_for_name(venue_city_name)
+    if bucket:
+        return bucket
+    if title_city:
+        return title_city
+    blob = f"{venue_city_name or ''} {title or ''}"
+    if any(re.search(rf"\b{re.escape(w)}\b", blob, re.IGNORECASE) for w in OTHER_CITY_WORDS):
+        return None
+    return listing_city or None
+
+
+SEAT_BACKOFF_SECONDS = ()   # no rapid in-event retries: retrying while rate-limited prolongs the block
+SEAT_MIN_GAP = 90           # min seconds between seat-page loads
+SEAT_QUIET_WAIT = 20 * 60   # when rate-limited: make no requests at all for this long
+SEAT_MAX_QUIET_WAITS = 3    # then give up for this run (progress is kept for the next run)
+SEAT_PHASE = [False]        # seat-map events are deferred until the final, slow phase
+_last_seat_load = [0.0]
+
+
+def seat_throttle():
+    """BookMyShow rate-limits its seat-layout endpoint, so space seat-page
+    loads out. Call before every navigation that can open a seat page."""
+    gap = time.time() - _last_seat_load[0]
+    if gap < SEAT_MIN_GAP:
+        time.sleep(SEAT_MIN_GAP - gap)
+    _last_seat_load[0] = time.time()
+
+
+def _open_seat_page(page, event_url, city, listing, tag):
+    """Fresh navigation event page -> Book Now -> seat page. Returns "ok" or
+    a failure reason string."""
+    seat_throttle()
+    page.goto(event_url, wait_until="load")
+    set_city_hint(page, city)
+    set_listing_hint(page, listing)
+    set_tag_hint(page, tag)
+    pace()
+    if not click_book_now(page):
+        return "fail_book_now"
+    pace()
+    kind = classify_booking_page(page)
+    if kind == "other":
+        # a venue/date step can sit in front of the seat map
+        try:
+            if select_first_date_and_proceed(page):
+                kind = classify_booking_page(page)
+        except NoTargetVenue:
+            return "fail_venue"
+    return "ok" if kind == "canvas" else "fail_not_canvas"
+
+
+def _seat_attempt(page, event_url, city, listing, tag, price, cat, reuse_page):
+    """One try at: open seat page (unless reusing) -> quantity 1 -> tier ->
+    seat -> Proceed ... -> order-summary. Returns (ok, reason)."""
+    if not reuse_page:
+        status = _open_seat_page(page, event_url, city, listing, tag)
+        if status != "ok":
+            return False, status
+    seat_choose_quantity(page, 1)
+    if seat_page_bounced(page):
+        return False, "rate_limited"
+    if not seat_select_tier(page, price):
+        return False, ("rate_limited" if seat_page_bounced(page) else "fail_tier")
+    if not seat_pick_seats(page):
+        return False, "fail_seat"
+    set_category_hint(page, cat)
+    if proceed_until_order_summary(page, cat):
+        return True, ""
+    return False, "fail_order_summary"
+
+
+def scrape_seated_event(page, event_url, entry, city, listing, tag, title_city):
+    """Seat-map event: scrape the cheapest and the priciest price tier, same
+    rule as general-admission events. `page` is already on the seat page.
+    Sets entry["status"]; never pays."""
+    tiers = []
+    for attempt in range(len(SEAT_BACKOFF_SECONDS) + 1):
+        seat_choose_quantity(page, 1)
+        tiers = seat_read_tiers(page)
+        if tiers or not seat_page_bounced(page):
+            break
+        if attempt == len(SEAT_BACKOFF_SECONDS):
+            break
+        wait = SEAT_BACKOFF_SECONDS[attempt]
+        print(f"  seat endpoint rate-limited (HTTP 429) - backing off {wait}s")
+        time.sleep(wait)
+        if _open_seat_page(page, event_url, city, listing, tag) != "ok":
+            break
+    if not tiers:
+        reason = "rate_limited" if seat_page_bounced(page) else "no_tiers"
+        print(f"  seat page shows no price tiers ({reason}) - skipping for now")
+        entry["status"] = "skipped_seat_" + reason
+        log_event({"event_url": event_url, "status": entry["status"]})
+        return
+
+    venue_city_name = read_venue_city(page)
+    final_city = decide_city(venue_city_name, page.title(), title_city, city)
+    entry["venue_city"] = venue_city_name
+    if final_city is None:
+        print(f"  venue city {venue_city_name!r} is not in any target city - skipping")
+        entry["status"] = "skipped_wrong_city"
+        log_event({"event_url": event_url, "status": "skipped_wrong_city",
+                   "venue_city": venue_city_name, "title": page.title()})
+        return
+    city = final_city
+    entry["city"] = city
+    print(f"  venue city: {venue_city_name!r} -> market: {city}")
+
+    chosen = [tiers[0]] if len(tiers) == 1 else [tiers[0], tiers[-1]]
+    print("  seat tiers:", [(p, l[:2]) for p, l in tiers])
+    print("  scraping only cheapest+priciest:", [(p, l[0]) for p, l in chosen])
+
+    set_city_hint(page, city)
+    all_ok = True
+    for n, (price, labels) in enumerate(chosen):
+        cat = f"{labels[0]} (₹{price:g})"
+        if entry["categories"].get(cat) == "ok":
+            print(f"  [{cat}] already captured, skipping")
+            continue
+        ok, reason = False, ""
+        for attempt in range(len(SEAT_BACKOFF_SECONDS) + 1):
+            # The first tier reuses the seat page we already have open (the
+            # seat endpoint is rate-limited, so every extra load counts).
+            ok, reason = _seat_attempt(page, event_url, city, listing, tag,
+                                       price, cat, reuse_page=(n == 0 and attempt == 0))
+            if reason != "rate_limited" or attempt == len(SEAT_BACKOFF_SECONDS):
+                break
+            wait = SEAT_BACKOFF_SECONDS[attempt]
+            print(f"  seat endpoint rate-limited (HTTP 429) - backing off {wait}s")
+            time.sleep(wait)
+        print(f"  [{cat}] reached order-summary: {ok}" + (f" ({reason})" if reason else ""))
+        entry["categories"][cat] = "ok" if ok else reason
+        all_ok = all_ok and ok
+        log_event({"event_url": event_url, "category": cat, "reached_order_summary": ok,
+                   **({"reason": reason} if reason else {})})
+        pace()
+    entry["status"] = "done" if all_ok else "partial"
+
+
+def process_event(context, event_url, processed, city="", listing="", tag="",
+                  check_category=False):
     entry = processed.setdefault(event_url, {"status": "in_progress", "categories": {}})
     page = context.new_page()
     try:
@@ -482,14 +1168,35 @@ def process_event(context, event_url, processed, city=""):
                 break
             prev_title = cur_title
 
-        if city and not event_title_matches_city(page, city):
-            print(f"  page title ({page.title()!r}) doesn't confirm this is a {city} event (BMS cross-recommended it) - skipping")
-            entry["status"] = "skipped_wrong_city"
-            log_event({"event_url": event_url, "status": "skipped_wrong_city", "expected_city": city, "title": page.title()})
-            return
+        # The page <title> is only a provisional guess at the market (BMS
+        # titles sometimes name a different city than the venue's), so it
+        # no longer causes skips by itself - the venue line read off the
+        # booking page, below, makes the real decision.
+        if check_category:
+            # Event titles carry BMS's own category, e.g. "<name> music-shows
+            # Event Tickets Delhi-NCR - BookMyShow". Recommendation widgets on
+            # a listing page also surface unrelated events (circus festivals,
+            # design shows...), which don't carry a music category.
+            low_title = page.title().lower()
+            if not any(k in low_title for k in ("music-shows", "club-gigs", "music-festivals", "concerts")):
+                print(f"  not a music-shows/club-gigs event (title {page.title()!r}) - skipping")
+                entry["status"] = "skipped_off_category"
+                log_event({"event_url": event_url, "status": "skipped_off_category", "title": page.title()})
+                return
+
+        title_city = resolve_event_city(page, city)
+        city = title_city or city
 
         set_city_hint(page, city)
+        set_listing_hint(page, listing)
+        set_tag_hint(page, tag)
         pace()
+
+        # Don't let a seat-map event's Book Now land too soon after the
+        # previous seat page load (the seat endpoint is rate-limited).
+        since_seat = time.time() - _last_seat_load[0]
+        if since_seat < SEAT_MIN_GAP:
+            time.sleep(SEAT_MIN_GAP - since_seat)
 
         if not click_book_now(page):
             print("  no Book Now button found, skipping")
@@ -499,17 +1206,52 @@ def process_event(context, event_url, processed, city=""):
 
         pace()
 
-        if is_seated(page):
-            print("  SEATED event (canvas seat map) - skipping, not safely automatable")
-            entry["status"] = "skipped_seated"
-            log_event({"event_url": event_url, "status": "skipped_seated"})
+        kind = classify_booking_page(page)
+        if kind == "queue":
+            print("  landed in BMS virtual queue (queueing.bookmyshow.com) - skipping, never automate past it")
+            entry["status"] = "skipped_queue"
+            log_event({"event_url": event_url, "status": "skipped_queue"})
+            return
+        if kind == "canvas":
+            _last_seat_load[0] = time.time()
+            if not SEAT_PHASE[0]:
+                print("  SEATED event (canvas seat map) - deferred to the slow seat phase")
+                entry["status"] = "deferred_seat"
+                log_event({"event_url": event_url, "status": "deferred_seat"})
+                return
+            print("  SEATED event (canvas seat map) - selecting seats")
+            scrape_seated_event(page, event_url, entry, city, listing, tag, title_city)
             return
 
-        if not select_first_date_and_proceed(page):
+        try:
+            date_ok = select_first_date_and_proceed(page)
+        except NoTargetVenue as e:
+            print(f"  every venue is in a non-target city ({e}) - skipping")
+            entry["status"] = "skipped_wrong_city"
+            log_event({"event_url": event_url, "status": "skipped_wrong_city", "venues": str(e)})
+            return
+        if not date_ok:
             print("  could not select date / proceed, skipping")
             entry["status"] = "skipped_no_date"
             log_event({"event_url": event_url, "status": "skipped_no_date"})
             return
+
+        # Decide the real market from the venue line on the booking page.
+        # Venue wins when it names a target city; otherwise fall back to
+        # the title's guess; skip only if neither places it in a target.
+        venue_city_name = read_venue_city(page)
+        final_city = decide_city(venue_city_name, page.title(), title_city, city)
+        entry["venue_city"] = venue_city_name
+        if final_city is None:
+            print(f"  venue city {venue_city_name!r} is not in any target city - skipping (BMS cross-recommended it)")
+            entry["status"] = "skipped_wrong_city"
+            log_event({"event_url": event_url, "status": "skipped_wrong_city",
+                       "venue_city": venue_city_name, "title": page.title()})
+            return
+        city = final_city
+        entry["city"] = city
+        set_city_hint(page, city)
+        print(f"  venue city: {venue_city_name!r} -> market: {city}")
 
         categories = get_ticket_categories(page)
         if not categories:
@@ -533,6 +1275,8 @@ def process_event(context, event_url, processed, city=""):
             # fresh navigation per category to avoid compounding selection state
             page.goto(event_url, wait_until="load")
             set_city_hint(page, city)
+            set_listing_hint(page, listing)
+            set_tag_hint(page, tag)
             pace()
             if not click_book_now(page):
                 entry["categories"][cat] = "fail_book_now"
@@ -540,12 +1284,16 @@ def process_event(context, event_url, processed, city=""):
                 log_event({"event_url": event_url, "category": cat, "reached_order_summary": False, "reason": "fail_book_now"})
                 continue
             pace()
-            if is_seated(page):
+            if classify_booking_page(page) != "other":
                 entry["categories"][cat] = "fail_seated"
                 all_ok = False
-                log_event({"event_url": event_url, "category": cat, "reached_order_summary": False, "reason": "fail_seated"})
+                log_event({"event_url": event_url, "category": cat, "reached_order_summary": False, "reason": "fail_seated_or_queue"})
                 continue
-            if not select_first_date_and_proceed(page):
+            try:
+                date_ok = select_first_date_and_proceed(page)
+            except NoTargetVenue:
+                date_ok = False
+            if not date_ok:
                 entry["categories"][cat] = "fail_date"
                 all_ok = False
                 log_event({"event_url": event_url, "category": cat, "reached_order_summary": False, "reason": "fail_date"})
@@ -563,11 +1311,19 @@ def process_event(context, event_url, processed, city=""):
 
         entry["status"] = "done" if all_ok else "partial"
     except Exception as e:
+        if _browser_is_gone(e):
+            # Chrome was closed/crashed: don't mark this event as failed, and
+            # stop the whole run (main() catches this) instead of poisoning
+            # every remaining event with a bogus "error".
+            raise BrowserGone(str(e))
         print("  ERROR:", e)
         entry["status"] = "error"
         log_event({"event_url": event_url, "status": "error", "error": str(e)})
     finally:
-        page.close()
+        try:
+            page.close()
+        except Exception:
+            pass
         save_processed(processed)
 
 
@@ -660,35 +1416,176 @@ def main():
 
         all_links = []
         url_to_city = {}
-        for city, listing_url in zip(NAVRATRI_CITIES, LISTING_URLS):
+        url_to_listing = {}
+        api_links = set()
+        dom_candidates = set()
+        for city, listing, listing_url in LISTING_TARGETS:
             try:
-                links = collect_event_links(page, listing_url, limit=MAX_EVENTS)
+                links = collect_event_links(page, listing_url, limit=MAX_EVENTS, source=LISTING_SOURCE)
             except Exception as e:
-                print(f"  (listing) error on {listing_url}: {e}, skipping city")
+                print(f"  (listing) error on {listing_url}: {e}, skipping")
                 links = []
+            from collections import Counter as _Counter
+            tags = _Counter((CARD_META.get(l, {}).get("tag") or "?") for l in links)
+            print(f"  (listing) {listing}/{city}: {len(links)} event link(s)"
+                  + (f"  tags={dict(tags)}" if LISTING_SOURCE == "api" else ""))
+            if LISTING_SOURCE == "api":
+                api_links.update(links)
+                # Events visible on the page but absent from the feed: keep
+                # only if their own page title confirms a music category
+                # (checked in process_event via check_category).
+                try:
+                    dom_links = _collect_links_from_dom(page, listing_url, limit=MAX_EVENTS)
+                except Exception as e:
+                    print(f"  (listing) DOM supplement failed for {listing_url}: {e}")
+                    dom_links = []
+                extra = [l for l in dom_links if l not in api_links]
+                dom_candidates.update(extra)
+                links = links + extra
+                print(f"    + {len(extra)} page-only event(s) to category-check")
             for link in links:
-                url_to_city.setdefault(link, city)  # first-seen city wins
+                url_to_city.setdefault(link, city)  # first-seen listing wins as the hint
+                url_to_listing.setdefault(link, listing)
             all_links.extend(links)
         all_links = list(dict.fromkeys(all_links))[:MAX_EVENTS]
-        print("Events found on listing page:", len(all_links))
+        print("Events found across all listings:", len(all_links))
 
         to_process = [
             link for link in all_links
-            if processed.get(link, {}).get("status") not in ("done",)
+            if processed.get(link, {}).get("status") not in ("done", "skipped_off_category")
         ]
         skipped_already_done = len(all_links) - len(to_process)
         if skipped_already_done:
             print(f"Already fully captured earlier, skipping: {skipped_already_done}")
+
+        if LISTING_SOURCE == "api":
+            kept, pre_skipped = [], 0
+            for l in to_process:
+                venue = CARD_META.get(l, {}).get("venue")
+                if card_is_other_city(venue):
+                    processed[l] = {"status": "skipped_wrong_city", "categories": {},
+                                    "venue_city": venue}
+                    log_event({"event_url": l, "status": "skipped_wrong_city",
+                               "venue_city": venue, "reason": "feed card venue in non-target city"})
+                    pre_skipped += 1
+                else:
+                    kept.append(l)
+            to_process = kept
+            save_processed(processed)
+            if pre_skipped:
+                print(f"Skipped without opening (venue plainly in a non-target city): {pre_skipped}")
         print("Events to process this run:", len(to_process))
 
-        for link in to_process:
-            process_event(context, link, processed, city=url_to_city.get(link, ""))
+        def run_one(link, label):
+            print(f"\n[{label}]", end="")
+            try:
+                process_event(
+                    context, link, processed,
+                    city=url_to_city.get(link, ""),
+                    listing=url_to_listing.get(link, ""),
+                    tag=CARD_META.get(link, {}).get("tag") or "",
+                    check_category=(link in dom_candidates and link not in api_links),
+                )
+            except Exception as e:
+                if isinstance(e, BrowserGone) or _browser_is_gone(e):
+                    print("\n!! Chrome was closed or crashed - stopping. "
+                          "Progress is saved; just rerun to resume.")
+                    save_processed(processed)
+                    return False
+                raise
+            return True
 
-        if IS_CI:
-            export_records_to_csv(context)
-            context.close()
-        else:
-            browser.close()
+        def run_pass(links, label):
+            for i, link in enumerate(links, 1):
+                if not run_one(link, f"{label} {i}/{len(links)}"):
+                    return False
+            return True
+
+        def run_seat_phase(queue):
+            """Seat-map events last, slowly. BookMyShow rate-limits its seat
+            endpoint (HTTP 429), and retrying while limited only prolongs the
+            block, so when limited: go completely quiet, then try again."""
+            pending, quiet_waits, n = list(queue), 0, 0
+            while pending:
+                link = pending.pop(0)
+                n += 1
+                if not run_one(link, f"seat {n}/{n + len(pending)}"):
+                    return False
+                if processed.get(link, {}).get("status") == "skipped_seat_rate_limited":
+                    quiet_waits += 1
+                    if quiet_waits > SEAT_MAX_QUIET_WAITS:
+                        print(f"\nSeat endpoint still rate-limited after {SEAT_MAX_QUIET_WAITS} quiet waits - "
+                              f"leaving {len(pending) + 1} seat-map event(s) for the next run.")
+                        break
+                    print(f"\nSeat endpoint rate-limited - going completely quiet for {SEAT_QUIET_WAIT // 60} min")
+                    time.sleep(SEAT_QUIET_WAIT)
+                    pending.insert(0, link)
+                    n -= 1
+                else:
+                    quiet_waits = 0
+            return True
+
+        # Seat-map events are known from earlier runs (or get deferred as they
+        # are discovered); do everything else first.
+        SEAT_STATUSES = {"deferred_seat", "skipped_seated", "skipped_seat_rate_limited",
+                         "skipped_seat_no_tiers"}
+        general = [l for l in to_process if processed.get(l, {}).get("status") not in SEAT_STATUSES]
+        print(f"General events: {len(general)} | known seat-map events held for the seat phase: "
+              f"{len(to_process) - len(general)}")
+
+        SEAT_PHASE[0] = False
+        completed = run_pass(general, "pass1")
+
+        # One automatic retry pass over anything that failed for a reason
+        # that can be transient (page load hiccups, timing), so a flaky
+        # moment doesn't leave an event uncollected.
+        RETRYABLE = {"error", "partial", "in_progress", "skipped_no_date",
+                     "skipped_no_categories", "skipped_no_book_now"}
+        if completed:
+            retry = [l for l in general if processed.get(l, {}).get("status") in RETRYABLE]
+            if retry:
+                print(f"\n--- retry pass over {len(retry)} event(s) that did not complete ---")
+                completed = run_pass(retry, "retry")
+
+        if completed:
+            seat_queue = [l for l in to_process if processed.get(l, {}).get("status") in SEAT_STATUSES]
+            if seat_queue:
+                print(f"\n--- seat phase: {len(seat_queue)} seat-map event(s), paced slowly ---")
+                SEAT_PHASE[0] = True
+                completed = run_seat_phase(seat_queue)
+
+        print_coverage_summary(processed, all_links)
+
+        if completed:
+            if IS_CI:
+                export_records_to_csv(context)
+                context.close()
+            else:
+                browser.close()
+    if not completed:
+        raise SystemExit(2)
+
+
+def print_coverage_summary(processed, all_links):
+    """Which of the discovered events reached the cart, and exactly which
+    did not (with the reason), so nothing is silently missed."""
+    from collections import Counter
+    statuses = {l: processed.get(l, {}).get("status", "not_attempted") for l in all_links}
+    print("\n================ COVERAGE SUMMARY ================")
+    print(f"Discovered events: {len(all_links)}")
+    for status, n in Counter(statuses.values()).most_common():
+        print(f"  {status:24s} {n}")
+    not_done = [(l, s) for l, s in statuses.items() if s != "done"]
+    if not_done:
+        print("\nEvents that did NOT reach the cart page:")
+        for l, s in not_done:
+            extra = ""
+            cats = processed.get(l, {}).get("categories", {})
+            bad = {k: v for k, v in cats.items() if v != "ok"}
+            if bad:
+                extra = f"  {bad}"
+            print(f"  [{s}] {l}{extra}")
+    print("==================================================")
 
 
 if __name__ == "__main__":

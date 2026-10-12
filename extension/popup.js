@@ -1,7 +1,10 @@
 const COLUMNS = [
   "capturedAt",
   "eventName",
+  "listing",
+  "eventTag",
   "city",
+  "venueCity",
   "venueName",
   "showDateTime",
   "selectedSeats",
@@ -34,7 +37,7 @@ function render(records) {
   rows.innerHTML = "";
   for (const r of records) {
     const tr = document.createElement("tr");
-    tr.innerHTML = `<td>${r.eventName || ""}</td><td>${r.city || ""}</td><td>${r.selectedSeats || ""}</td><td>${r.ticketCategory || ""}</td><td>${r.ticketsTotal || ""}</td><td>${r.bookingFee || ""}</td><td>${r.orderTotal || ""}</td>`;
+    tr.innerHTML = `<td>${r.eventName || ""}</td><td>${r.listing || ""}</td><td>${r.eventTag || ""}</td><td>${r.city || ""}</td><td>${r.venueCity || ""}</td><td>${r.selectedSeats || ""}</td><td>${r.ticketCategory || ""}</td><td>${r.ticketsTotal || ""}</td><td>${r.bookingFee || ""}</td><td>${r.orderTotal || ""}</td>`;
     rows.appendChild(tr);
   }
 }
