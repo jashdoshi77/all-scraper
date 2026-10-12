@@ -17,7 +17,7 @@ try {
 
 if (-not $running) {
     & $python "$here\prepare_swiggy_profile.py"
-    $chromeArgs = "--remote-debugging-port=9223 --enable-unsafe-extension-debugging --user-data-dir=`"$profileDir`" --no-first-run --no-default-browser-check https://www.swiggy.com/scenes/music/dhvani-bhanushali-live-in-bengaluru/bangalore/100116066"
+    $chromeArgs = "--remote-debugging-port=9223 --enable-unsafe-extension-debugging --user-data-dir=`"$profileDir`" --no-first-run --no-default-browser-check --restore-last-session https://www.swiggy.com/scenes/music/dhvani-bhanushali-live-in-bengaluru/bangalore/100116066"
     Start-Process -FilePath $chrome -ArgumentList $chromeArgs
     for ($i = 0; $i -lt 30; $i++) {
         Start-Sleep -Seconds 1

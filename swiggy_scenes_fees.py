@@ -28,7 +28,7 @@ import sys
 import time
 from datetime import datetime, timezone
 
-from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
+from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout, Error as PWError
 
 import swiggy_scenes_events as ev_lib
 
@@ -119,6 +119,12 @@ def write_csv():
                 rows[(r["event_id"], r["ticket_name"])] = r
             except (json.JSONDecodeError, KeyError):
                 pass
+    # Rows captured before the tags column existed: fill from the tag scan.
+    if any(not r.get("tags") for r in rows.values()):
+        scanned = ev_lib.load_cache()
+        for r in rows.values():
+            if not r.get("tags"):
+                r["tags"] = (scanned.get(str(r["event_id"])) or {}).get("tags") or ""
     ordered = sorted(rows.values(), key=lambda r: (CITY_ORDER.index(r["city"]) if r["city"] in CITY_ORDER else 99,
                                                   r.get("event_name") or "", r.get("ticket_price_each") or 0))
     with open(OUT_CSV, "w", newline="", encoding="utf-8-sig") as f:
@@ -142,6 +148,7 @@ _BUTTON_JS = """([i, kind]) => {
     // visible one is the one level with the "-" button.
     const c = document.querySelectorAll('[data-testid="ticket-card"]')[i];
     if (!c) return null;
+    c.scrollIntoView({block: 'center'});   // long ticket lists: a card below the fold can't be clicked
     const btns = Array.from(c.querySelectorAll('button'));
     const minus = btns.find(b => b.innerText.trim() === '\\u2212');
     if (!minus) return null;
@@ -187,13 +194,19 @@ def selection_bar_present(page):
 def clear_selection(page):
     """Selections persist across page loads (cart is stored server-side), so
     always start from an empty cart or bills would stack."""
-    n = page.evaluate("document.querySelectorAll('[data-testid=\"ticket-card\"]').length")
-    for i in range(n):
-        for _ in range(8):
+    for _pass in range(3):
+        if not selection_bar_present(page):
+            return True
+        # A card with a selection shows a single "ADD" in its stepper; untouched
+        # cards show two. Try the selected ones first so a long ticket list
+        # (15+ tiers) doesn't mean dozens of pointless clicks.
+        adds = page.evaluate("""Array.from(document.querySelectorAll('[data-testid="ticket-card"]'))
+            .map(c => c.innerText.split('\\n').filter(l => l.trim().toUpperCase() === 'ADD').length)""")
+        order = sorted(range(len(adds)), key=lambda i: (adds[i] != 1, i))
+        for i in order:
             if not selection_bar_present(page):
                 return True
-            if not click_ticket_button(page, i, "minus"):
-                break
+            click_ticket_button(page, i, "minus")
     return not selection_bar_present(page)
 
 
@@ -208,13 +221,18 @@ def open_ticket_selection(page):
     slot_clicked = False
     for _ in range(30):
         beat()
-        if _ticket_cards(page) > 0:
-            return True
-        if not slot_clicked and ("venueSelection" in page.url or "When are you visiting" in page.evaluate("document.body.innerText")):
-            slot = page.get_by_text(re.compile(r"^\s*\d{1,2}:\d{2}\s?(AM|PM)\s*$", re.I))
-            if slot.count() > 0:
-                slot.first.click(timeout=8000)
-                slot_clicked = True
+        try:
+            if _ticket_cards(page) > 0:
+                return True
+            if not slot_clicked and ("venueSelection" in page.url or "When are you visiting" in page.evaluate("document.body.innerText")):
+                slot = page.get_by_text(re.compile(r"^\s*\d{1,2}:\d{2}\s?(AM|PM)\s*$", re.I))
+                if slot.count() > 0:
+                    slot.first.click(timeout=8000)
+                    slot_clicked = True
+        except PWError as e:
+            # the page is navigating under us ("Execution context was destroyed"): just look again
+            if "closed" in str(e):
+                raise
         page.wait_for_timeout(500)
     return False
 
@@ -456,8 +474,14 @@ def main():
                   f"sign in to Swiggy in that window, then rerun.")
             return
         ctx = browser.contexts[0]
+        # Keep one permanent tab open for the whole run: each event uses its own
+        # tab and closes it, and closing the browser's LAST tab quits Chrome.
+        # (Opened BEFORE any cleanup below so the browser can never be left tabless.)
+        keepalive = ctx.new_page()
         # Tabs left over from a run that hung: close them (ticket pages only).
         for old in list(ctx.pages):
+            if old == keepalive:
+                continue
             if "swiggy.com/scenes/ticketSelection" in old.url or "swiggy.com/scenes/" in old.url and "payment" in old.url:
                 try:
                     old.close()
@@ -465,9 +489,6 @@ def main():
                     pass
         beat()
         _watchdog()
-        # Keep one permanent tab open for the whole run: each event uses its own
-        # tab and closes it, and closing the browser's LAST tab quits Chrome.
-        keepalive = ctx.new_page()
         if not args.no_extension_load:
             ensure_extension(browser)
         for i, (url, category, slug, city, event_id) in enumerate(todo, 1):
@@ -512,8 +533,7 @@ def main():
                     save_status(status)
                     break
             save_status(status)
-            if i % 20 == 0:
-                write_csv()
+            write_csv()   # cheap, and the CSV is always current
             pace(5, 9)
         try:
             keepalive.close()
