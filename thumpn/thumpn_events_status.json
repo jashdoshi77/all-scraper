@@ -1,0 +1,2383 @@
+{
+ "evt-EV3FAX": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T13:30:00Z|Day 8 | Early Bird | Pink Circle|": "ok",
+   "2026-10-17T13:30:00Z|Day 7 | Phase 1 | White Circle|": "ok"
+  },
+  "name": "SHANKUS SHERI CIRCLE FEAT ISHANI DAVE ALL 9 DAYS",
+  "city": "Ahmedabad"
+ },
+ "evt-PMK4FQ": {
+  "status": "done",
+  "tickets": {
+   "2026-12-06T12:30:00Z|Silver|Early Bird": "ok",
+   "2026-12-06T12:30:00Z|VVIP - A Table|Early Bird": "ok"
+  },
+  "name": "Faheem Abdullah: The Unbecoming India Tour - Ahmedabad",
+  "city": "Ahmedabad"
+ },
+ "evt-NDYGDK": {
+  "status": "done",
+  "tickets": {
+   "2027-01-09T12:30:00Z|Block A - Bay 1|Phase 2": "ok",
+   "2027-01-09T12:30:00Z|The Penthouse|Phase 1": "ok"
+  },
+  "name": "Arijit Singh India Tour - Ahmedabad",
+  "city": "Ahmedabad"
+ },
+ "evt-3KZBFH": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T05:30:00Z|Entry Ticket|": "ok",
+   "2026-12-31T05:30:00Z|Therapy Ticket|": "ok"
+  },
+  "name": "Rage Room Bengaluru",
+  "city": "Bengaluru"
+ },
+ "evt-CK29V8": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T10:30:00Z|KIDS ENTRY UPTO 10YEARS|": "ok",
+   "2026-10-20T10:30:00Z|EARLY BIRD GROUP OF 10|": "ok"
+  },
+  "name": "The Grand Palace Dandiya",
+  "city": "Bengaluru"
+ },
+ "evt-QF9X4A": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T12:30:00Z|Early Bird - Kids|": "ok",
+   "2026-10-19T12:30:00Z|Single Entry|": "ok"
+  },
+  "name": "AnyBody Can Dandiya 6.0 - Palace Grounds",
+  "city": "Bengaluru"
+ },
+ "evt-L6FB8Y": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T12:30:00Z|KIDS|Entry": "ok",
+   "2026-10-18T12:30:00Z|TABLE OF 4|Entry": "ok"
+  },
+  "name": "BTM - Dandiya Nights",
+  "city": "Bengaluru"
+ },
+ "evt-6MACJN": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T12:30:00Z|KIDS|Entry": "ok",
+   "2026-10-18T12:30:00Z|TABLE OF 4|Entry": "ok"
+  },
+  "name": "HSR - Dandiya Nights",
+  "city": "Bengaluru"
+ },
+ "evt-779PWN": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Female Full Cover - 16 October|": "ok",
+   "2026-10-18T13:30:00Z|Male Full Cover - 18 October|": "ok"
+  },
+  "name": "The Great Indian Dandiya Weekend",
+  "city": "Bengaluru"
+ },
+ "evt-EWCTN3": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T15:30:00Z|Regular Entry|Early Bird": "ok",
+   "2026-10-16T15:30:00Z|Dual Entry|": "ok"
+  },
+  "name": "Shubhumm Liv",
+  "city": "Bengaluru"
+ },
+ "evt-NF55NE": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Acrylic Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-V8HN23": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Block Printing Date",
+  "city": "Bengaluru"
+ },
+ "evt-HUXRHP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Boho Texture Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-HZZE3J": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Making Date",
+  "city": "Bengaluru"
+ },
+ "evt-ACCPTN": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Canvas Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-67VFVK": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Miniature Magnet Date",
+  "city": "Bengaluru"
+ },
+ "evt-4C9TAQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Trinket Tray Date",
+  "city": "Bengaluru"
+ },
+ "evt-J4QVX6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Coil Pottery Date",
+  "city": "Bengaluru"
+ },
+ "evt-BFPJ3U": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Fluid Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-7NCD82": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Glass Painting Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-TLEEA5": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Hand Built Pottery Date",
+  "city": "Bengaluru"
+ },
+ "evt-CPZN6Q": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Bowl Kintsugi",
+  "city": "Bengaluru"
+ },
+ "evt-B3QSXN": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Kintsugi Plate",
+  "city": "Bengaluru"
+ },
+ "evt-YNUPYB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Kintsugi Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-4WUEVS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Mug Kintsugi Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-JKNMXQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Shibori Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-X6LGXP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Kids Art Party",
+  "city": "Bengaluru"
+ },
+ "evt-62ER32": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Knife Painting Art",
+  "city": "Bengaluru"
+ },
+ "evt-ZDSFMB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Madhubani Painting Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-KPJ4GV": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Mandala Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-B7KJQW": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Neon Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-UBKNK2": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Oil Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-QFHFT5": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Paint Your Tote Bag",
+  "city": "Bengaluru"
+ },
+ "evt-GH9X8B": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pichwai Art Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-PWZP43": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Play Date With Parents",
+  "city": "Bengaluru"
+ },
+ "evt-LEB4D5": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pottery Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-B6WDWA": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pottery With Kids",
+  "city": "Bengaluru"
+ },
+ "evt-ZCMJCT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-PHDHJU": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T11:30:00Z|KIDS|Phase 1": "ok",
+   "2026-10-18T11:30:00Z|VIP GROUP OF 10|Phase 1": "ok"
+  },
+  "name": "Whitefield Dandiya Maha Utsav - Season 6",
+  "city": "Bengaluru"
+ },
+ "evt-R75JAQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T12:30:00Z|Early Bird - Kids|": "ok",
+   "2026-10-18T12:30:00Z|Single  Entry|": "ok"
+  },
+  "name": "AnyBody Can Dandiya 6.0 - Whitefield",
+  "city": "Bengaluru"
+ },
+ "evt-QKKC3Q": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Acrylic Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-EW6FMY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Block Printing Date",
+  "city": "Bengaluru"
+ },
+ "evt-LBFZLB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Boho Texture Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-NRW9L8": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Making Date",
+  "city": "Bengaluru"
+ },
+ "evt-4XZTUM": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Canvas Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-TFXRTM": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Miniature Magnet Date",
+  "city": "Bengaluru"
+ },
+ "evt-BAQXXR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Trinket Tray Date",
+  "city": "Bengaluru"
+ },
+ "evt-ZYMLRR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Coil Pottery Date",
+  "city": "Bengaluru"
+ },
+ "evt-5C7CT5": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Fluid Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-TNSNGQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Glass Painting Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-QDM6V4": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Hand Built Pottery Date",
+  "city": "Bengaluru"
+ },
+ "evt-H7WP3C": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Bowl Kintsugi",
+  "city": "Bengaluru"
+ },
+ "evt-GBQVFT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Kintsugi Plate",
+  "city": "Bengaluru"
+ },
+ "evt-MEDTV6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Kintsugi Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-NT84WG": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Mug Kintsugi Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-8ZY7YU": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Shibori Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-JPEWB5": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Kids Art Party",
+  "city": "Bengaluru"
+ },
+ "evt-8UPJHY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Knife Painting Art",
+  "city": "Bengaluru"
+ },
+ "evt-5V8NDD": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Madhubani Painting Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-B36CXM": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Mandala Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-VATADL": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Neon Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-YP252W": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Oil Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-M9JJXS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Paint Your Tote Bag",
+  "city": "Bengaluru"
+ },
+ "evt-WWBRRL": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pichwai Art Workshop",
+  "city": "Bengaluru"
+ },
+ "evt-W7BW4G": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Play Date With Parents",
+  "city": "Bengaluru"
+ },
+ "evt-PKQGKU": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pottery Painting Date",
+  "city": "Bengaluru"
+ },
+ "evt-58VWYK": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pottery with Kids",
+  "city": "Bengaluru"
+ },
+ "evt-H8KQPS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T08:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Art Date",
+  "city": "Bengaluru"
+ },
+ "evt-TQVFWK": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T14:00:00Z|Early Bird|": "ok",
+   "2026-10-18T14:00:00Z|Dual Entry|": "ok"
+  },
+  "name": "Live Music with Mohit",
+  "city": "Bengaluru"
+ },
+ "evt-CZNN88": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T15:30:00Z|Regular Entry|Early Bird": "ok",
+   "2026-10-18T15:30:00Z|Dual Entry|": "ok"
+  },
+  "name": "Junoon Live Band",
+  "city": "Bengaluru"
+ },
+ "evt-RUPBYA": {
+  "status": "done",
+  "tickets": {
+   "2026-10-23T13:30:00Z|Fanpit Female|": "ok",
+   "2026-10-23T13:30:00Z|GA Stag|": "ok",
+   "2026-10-23T13:30:00Z|Fanpit Stag|": "ok"
+  },
+  "name": "AFTERALL LIVE ",
+  "city": "Bengaluru"
+ },
+ "evt-JCXEUT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-23T15:30:00Z|Regular Entry|Early Bird": "ok",
+   "2026-10-23T15:30:00Z|Dual Entry|": "ok"
+  },
+  "name": "Live Music with Prateek",
+  "city": "Bengaluru"
+ },
+ "evt-9W2UGT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-24T13:30:00Z|FAN PIT - FEMALE|": "ok",
+   "2026-10-24T13:30:00Z|FAN PIT - MALE|": "ok"
+  },
+  "name": "Sajanka Live",
+  "city": "Bengaluru"
+ },
+ "evt-HTQ8NE": {
+  "status": "done",
+  "tickets": {
+   "2026-10-25T15:30:00Z|Regular Entry|Early Bird": "ok",
+   "2026-10-25T15:30:00Z|Dual Entry|": "ok"
+  },
+  "name": "Jam with Jeevan",
+  "city": "Bengaluru"
+ },
+ "evt-6B98VD": {
+  "status": "done",
+  "tickets": {
+   "2026-10-30T13:30:00Z|Fanpit Female|": "ok",
+   "2026-10-30T13:30:00Z|GA Stag|": "ok",
+   "2026-10-30T13:30:00Z|Fanpit Stag|": "ok"
+  },
+  "name": "Halloween with Aerreo",
+  "city": "Bengaluru"
+ },
+ "evt-37WCFA": {
+  "status": "done",
+  "tickets": {
+   "2026-10-31T13:30:00Z|Early Bird VIP - Female|": "ok",
+   "2026-10-31T13:30:00Z|Fanpit Access - Couple|": "ok"
+  },
+  "name": "Korolova Halloween Night",
+  "city": "Bengaluru"
+ },
+ "evt-5BQNKL": {
+  "status": "done",
+  "tickets": {
+   "2027-03-13T12:30:00Z|Silver|Phase 3": "ok",
+   "2027-03-13T12:30:00Z|The Residence|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Bengaluru",
+  "city": "Bengaluru"
+ },
+ "evt-9969PB": {
+  "status": "done",
+  "tickets": {
+   "2026-11-28T12:00:00Z|Student General Access|Phase 2": "ok",
+   "2026-11-28T12:00:00Z|Meet & Greet Access|Phase 2": "ok"
+  },
+  "name": "Casa Bacardí On Tour | Bhubaneswar",
+  "city": "Bhubaneswar"
+ },
+ "evt-ZV3P85": {
+  "status": "done",
+  "tickets": {
+   "2027-01-23T12:30:00Z|Silver|Early Bird": "ok",
+   "2027-01-23T12:30:00Z|The Penthouse|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Chandigarh",
+  "city": "Chandigarh"
+ },
+ "evt-AGS9SL": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "Six Yards Strong Saree Run - Chennai 2026",
+  "city": "Chennai"
+ },
+ "evt-TUTPVU": {
+  "status": "done",
+  "tickets": {
+   "2026-11-15T00:30:00Z|1.5 KM Fun Run|": "ok",
+   "2026-11-15T00:30:00Z|3 KM Celebration Run|": "ok"
+  },
+  "name": "Six Yards Strong Saree Run - Coimbatore 2026",
+  "city": "Coimbatore"
+ },
+ "evt-Y487GP": {
+  "status": "skipped_not_live",
+  "tickets": {},
+  "name": "Majlis 6.0",
+  "city": "Dehradun"
+ },
+ "evt-HCNNBY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T07:30:00Z|PS5 Gaming Pass 60 Mins|": "ok",
+   "2026-10-22T14:30:00Z|Eat, Sip & Play Pass 60 Mins|": "ok"
+  },
+  "name": "Lazer Crazer: BattleZone Delhi",
+  "city": "Delhi"
+ },
+ "evt-X3HF3J": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T05:30:00Z|Entry Ticket|": "ok",
+   "2026-12-31T05:30:00Z|Therapy Ticket|": "ok"
+  },
+  "name": "Rage Room Delhi",
+  "city": "Delhi"
+ },
+ "evt-V7ATJP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-22T15:30:00Z|Early Bird | 1st Balcony Seats|Early Bird": "ok",
+   "2026-10-22T15:30:00Z|Platinum | Ground Floor Table Seating|": "ok"
+  },
+  "name": "Champak's A1 Since Day 1 Tour | Delhi ",
+  "city": "Delhi"
+ },
+ "evt-UJSRHX": {
+  "status": "done",
+  "tickets": {
+   "2026-11-20T12:30:00Z|Balcony|Early Bird": "ok",
+   "2026-11-20T12:30:00Z|VIP Left|Early Bird": "ok"
+  },
+  "name": "Faheem Abdullah: The Unbecoming India Tour - Delhi",
+  "city": "Delhi"
+ },
+ "evt-FATR33": {
+  "status": "done",
+  "tickets": {
+   "2026-11-21T12:30:00Z|General Access|General Access": "ok"
+  },
+  "name": "Charlie Jeer Live in Delhi - Debut India Tour",
+  "city": "Delhi"
+ },
+ "evt-VYNA9J": {
+  "status": "done",
+  "tickets": {
+   "2026-12-05T05:30:00Z|Single Day Pass | Day 1|Phase 1": "ok",
+   "2026-12-06T05:30:00Z|Superfan Pass|Phase 1": "ok"
+  },
+  "name": "Delhi Comic Con",
+  "city": "Delhi"
+ },
+ "evt-YYHB8E": {
+  "status": "done",
+  "tickets": {
+   "2027-03-27T12:30:00Z|Block B10|Phase 1": "ok",
+   "2027-03-27T12:30:00Z|The Penthouse|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Delhi",
+  "city": "Delhi"
+ },
+ "evt-KMNW4J": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T16:30:00Z|Female | Entry Only | 16th Oct|": "ok",
+   "2026-10-25T16:30:00Z|Couple | Redeemable Cover | 25th Oct|": "ok"
+  },
+  "name": "DJ Ganesh Live at UNVRS Vagator",
+  "city": "Goa"
+ },
+ "evt-EBD7KH": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T16:30:00Z|Female | Entry Only | 17th Oct|": "ok",
+   "2026-11-14T16:30:00Z|Couple | Redeemable Cover | 14th Nov|": "ok"
+  },
+  "name": "DJ Chetas Live at UNVRS GOA",
+  "city": "Goa"
+ },
+ "evt-4XJ28J": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T16:30:00Z|Female | Entry Only|": "ok",
+   "2026-10-18T16:30:00Z|Couple | Redeemable Cover|": "ok"
+  },
+  "name": "Pro Bros Live at UNVRS Goa",
+  "city": "Goa"
+ },
+ "evt-N84HJC": {
+  "status": "done",
+  "tickets": {
+   "2026-10-22T16:30:00Z|Female | Entry Only | 22nd Oct|": "ok",
+   "2026-10-29T16:30:00Z|Couple | Redeemable Cover | 29th Oct|": "ok"
+  },
+  "name": "Dj. Aerreo Live At Unvrs Goa",
+  "city": "Goa"
+ },
+ "evt-XUE79H": {
+  "status": "done",
+  "tickets": {
+   "2026-10-30T16:30:00Z|Female | Entry Only | 30th Oct|": "ok",
+   "2026-10-30T16:30:00Z|Couple | Redeemable Cover | 30th Oct|": "ok"
+  },
+  "name": "DJ Yogii Live at UNVRS CLUB GOA",
+  "city": "Goa"
+ },
+ "evt-NP44SC": {
+  "status": "done",
+  "tickets": {
+   "2026-10-31T16:30:00Z|Female | Entry Only|": "ok",
+   "2026-10-31T16:30:00Z|Couple | Redeemable Cover|": "ok"
+  },
+  "name": "Madhur Sharma Live at UNVRS Goa",
+  "city": "Goa"
+ },
+ "evt-E6DET4": {
+  "status": "done",
+  "tickets": {
+   "2026-10-24T08:30:00Z|Day 1 - Single Entry|Early Bird": "ok",
+   "2026-10-25T08:30:00Z|Day 2 - Group of 4|Phase 1": "ok"
+  },
+  "name": "ICW - Gurugram",
+  "city": "Gurugram"
+ },
+ "evt-MV9AHM": {
+  "status": "done",
+  "tickets": {
+   "2026-12-31T09:30:00Z|GA|Early Bird": "ok",
+   "2026-12-31T09:30:00Z|3BHK Presidential Suite Club Villa | 3 Nights|Early Bird": "ok"
+  },
+  "name": "Eden Of Sounds - Into The New Dawn",
+  "city": "Gurugram"
+ },
+ "evt-PHEKFR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T11:30:00Z|Early Bird Entry|": "ok"
+  },
+  "name": "Oneness Season 5 @ Kompally",
+  "city": "Hyderabad"
+ },
+ "evt-3THCUR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "Band Kammani Live at Grease Monkey",
+  "city": "Hyderabad"
+ },
+ "evt-RE3AWS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "Band Shakthi Live at Amnesia Skybar",
+  "city": "Hyderabad"
+ },
+ "evt-9QNJYP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Kids Entry (Day 6)|": "ok",
+   "2026-10-20T13:30:00Z|Group of 5 Entry + Veg Meal (Day 10)|": "ok"
+  },
+  "name": "Dandiya Nights 2026 | Police Hockey Stadium Begumpet",
+  "city": "Hyderabad"
+ },
+ "evt-7WPPQ4": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Day 7 | Kids Entry|": "ok",
+   "2026-10-20T13:30:00Z|Early Bird | Season Pass|": "ok"
+  },
+  "name": "Dandiya Utsav ",
+  "city": "Hyderabad"
+ },
+ "evt-V7X3DQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "FRIDAY NIGHT DISCO DANDIYA FT. DJ HISSTORY",
+  "city": "Hyderabad"
+ },
+ "evt-NHDSP3": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Early Bird | Kid|Early Bird": "ok",
+   "2026-10-20T13:30:00Z|Group of 10 Pax | Entry Pass|Early Bird": "ok"
+  },
+  "name": "Hyderabad’s Biggest Navratri Utsav 2026",
+  "city": "Hyderabad"
+ },
+ "evt-7RBD6S": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T13:30:00Z|Female Entry|": "ok",
+   "2026-10-16T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "KULTURE BLOCK PARTY AT BIG BULL",
+  "city": "Hyderabad"
+ },
+ "evt-LBVM2D": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T14:30:00Z|Female Full Cover|": "ok",
+   "2026-10-16T14:30:00Z|Male Full Cover|": "ok"
+  },
+  "name": "THE HAUS OF WHAT",
+  "city": "Hyderabad"
+ },
+ "evt-LYMLU7": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T10:30:00Z|KID (8 TO 12 YRS)|Entry": "ok",
+   "2026-10-17T10:30:00Z|ENTRY FOR 4|Entry": "ok"
+  },
+  "name": "Dussehra Utsav",
+  "city": "Hyderabad"
+ },
+ "evt-6R49J8": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T13:30:00Z|Female Entry|": "ok",
+   "2026-10-17T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "BOX OFFICE SATURDAYS FT. PRO BROS",
+  "city": "Hyderabad"
+ },
+ "evt-7QD3VK": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "Band Aura Live at Grease Monkey",
+  "city": "Hyderabad"
+ },
+ "evt-QRT5B6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "Band Hridayam Live at Amnesia Skybar",
+  "city": "Hyderabad"
+ },
+ "evt-8G6ZLV": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "DISCO DANDIYA FT. DJ UMESH",
+  "city": "Hyderabad"
+ },
+ "evt-P85NJR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T18:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "SUNDAY NIGHT DISCO DANDIYA FT. KRISH",
+  "city": "Hyderabad"
+ },
+ "evt-8UNY5P": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T13:30:00Z|Couple Entry|": "ok"
+  },
+  "name": "Band Octavez Live at Grease Monkey",
+  "city": "Hyderabad"
+ },
+ "evt-GGTBTW": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T13:30:00Z|Female Entry + Full Cover|": "ok",
+   "2026-10-18T13:30:00Z|Male Entry + Full Cover|": "ok"
+  },
+  "name": "Inner Circle at Babylon Superclub",
+  "city": "Hyderabad"
+ },
+ "evt-D4ZUAN": {
+  "status": "done",
+  "tickets": {
+   "2026-10-24T12:30:00Z|Festival Pass - Silver|": "ok",
+   "2026-10-24T12:30:00Z|Festival Pass - MIP|": "ok"
+  },
+  "name": "Bhajan Jamming",
+  "city": "Hyderabad"
+ },
+ "evt-Q8KX65": {
+  "status": "done",
+  "tickets": {
+   "2026-11-21T13:00:00Z|Silver|Phase 1": "ok",
+   "2026-11-21T13:00:00Z|Group of 2 - MIP|": "ok"
+  },
+  "name": "Chithramrutham 3.0 – An Evening with K.S. Chithra | Hyderabad",
+  "city": "Hyderabad"
+ },
+ "evt-J2RL7U": {
+  "status": "done",
+  "tickets": {
+   "2026-12-11T05:30:00Z|Single Day Pass | Day 1|Phase 1": "ok",
+   "2026-12-13T05:30:00Z|Superfan Pass|Phase 1": "ok"
+  },
+  "name": "Hyderabad Comic Con",
+  "city": "Hyderabad"
+ },
+ "evt-BPFCQF": {
+  "status": "done",
+  "tickets": {
+   "2026-12-18T12:30:00Z|Mezzanine - Second Floor|Early Bird": "ok",
+   "2026-12-18T12:30:00Z|MIP Table|Early Bird": "ok"
+  },
+  "name": "Faheem Abdullah: The Unbecoming India Tour - Hyderabad",
+  "city": "Hyderabad"
+ },
+ "evt-SMEXPR": {
+  "status": "done",
+  "tickets": {
+   "2027-05-15T12:30:00Z|Silver - Center|Phase 2": "ok",
+   "2027-05-15T12:30:00Z|The Penthouse|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Hyderabad",
+  "city": "Hyderabad"
+ },
+ "evt-ZWR5SQ": {
+  "status": "done",
+  "tickets": {
+   "2027-01-16T12:00:00Z|Student General Access|Early Bird": "ok",
+   "2027-01-16T12:00:00Z|Meet & Greet Access|Phase 1": "ok"
+  },
+  "name": "Casa Bacardí On Tour | Indore",
+  "city": "Indore"
+ },
+ "evt-5R98YK": {
+  "status": "done",
+  "tickets": {
+   "2027-05-01T12:30:00Z|Silver|Phase 1": "ok",
+   "2027-05-01T12:30:00Z|The Penthouse|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Indore",
+  "city": "Indore"
+ },
+ "evt-WJYNVR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-24T12:00:00Z|General Access|Phase 1": "ok",
+   "2026-10-24T12:00:00Z|Premium Access|Phase 2": "ok"
+  },
+  "name": "Casa Bacardí On Tour | Jaipur",
+  "city": "Jaipur"
+ },
+ "evt-SKKRB7": {
+  "status": "done",
+  "tickets": {
+   "2027-02-07T12:30:00Z|Silver|Phase 1": "ok",
+   "2027-02-07T12:30:00Z|The Residence|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Jaipur",
+  "city": "Jaipur"
+ },
+ "evt-UKZYLW": {
+  "status": "skipped_not_live",
+  "tickets": {},
+  "name": "Jalandhar Comic Con",
+  "city": "Jalandhar"
+ },
+ "evt-HX4KKT": {
+  "status": "skipped_not_live",
+  "tickets": {},
+  "name": "Casa Bacardí On Tour | Kochi",
+  "city": "Kochi"
+ },
+ "evt-T9GQAR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T12:30:00Z|Day 2 - Single Entry|": "ok",
+   "2026-10-19T12:30:00Z|Day 5 - Group of 5 Entry|": "ok"
+  },
+  "name": "Pankhida Raas Garba 2026",
+  "city": "Kolkata"
+ },
+ "evt-X2UFU9": {
+  "status": "done",
+  "tickets": {
+   "2026-10-23T15:00:00Z|GA|Early bird": "ok"
+  },
+  "name": "Champak's A1 Since Day 1 Tour | Kolkata",
+  "city": "Kolkata"
+ },
+ "evt-9AJYXY": {
+  "status": "done",
+  "tickets": {
+   "2026-11-22T12:30:00Z|Silver|Early Bird": "ok",
+   "2026-11-22T12:30:00Z|VVIP - A Table|Early Bird": "ok"
+  },
+  "name": "Faheem Abdullah: The Unbecoming India Tour - Kolkata",
+  "city": "Kolkata"
+ },
+ "evt-TYB9R8": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T12:30:00Z|Early Bird Tickets|": "ok",
+   "2026-10-20T12:30:00Z|Group of 10 People|": "ok"
+  },
+  "name": "Dandiya Mahakumbh 2026",
+  "city": "Lucknow"
+ },
+ "evt-37LWNS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-19T11:30:00Z|19 Oct | Early Bird Single Entry|": "ok",
+   "2026-10-20T11:30:00Z|20th Oct | Group of 5|": "ok"
+  },
+  "name": "Lucknow Dandiya Celebration Season 3",
+  "city": "Lucknow"
+ },
+ "evt-WVGB3Y": {
+  "status": "done",
+  "tickets": {
+   "2026-11-29T00:30:00Z|1.5 KM Fun Run|": "ok",
+   "2026-11-29T00:30:00Z|3 KM Celebration Run|": "ok"
+  },
+  "name": "Six Yards Strong Saree Run - Madurai 2026",
+  "city": "Madurai"
+ },
+ "evt-HR97Y4": {
+  "status": "done",
+  "tickets": {
+   "2026-10-16T05:30:00Z|Entry Ticket|": "ok",
+   "2026-12-31T05:30:00Z|Therapy Ticket|": "ok"
+  },
+  "name": "Rage Room Mumbai",
+  "city": "Mumbai"
+ },
+ "evt-XJU7JZ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T13:30:00Z|Day 8 | 18th October|Phase 2": "ok",
+   "2026-10-17T13:30:00Z|Day 7 | 17th October|Phase 3": "ok"
+  },
+  "name": "Rangilo Re - Featuring Parthiv Gohil 2026",
+  "city": "Mumbai"
+ },
+ "evt-VNDUHR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T08:30:00Z|General Access|": "ok"
+  },
+  "name": "One Quiet Practice, A Watercolour Art Experience",
+  "city": "Mumbai"
+ },
+ "evt-Y2D2FB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Acrylic Painting",
+  "city": "Mumbai"
+ },
+ "evt-YUN36X": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "African Clay Coil",
+  "city": "Mumbai"
+ },
+ "evt-RB3KHD": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Bad Drawing Party",
+  "city": "Mumbai"
+ },
+ "evt-DLWFQ8": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Tickets for 2|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Blindfold Art Date",
+  "city": "Mumbai"
+ },
+ "evt-WNLNU4": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Block Printing",
+  "city": "Mumbai"
+ },
+ "evt-6KZ974": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Boho Texture Art",
+  "city": "Mumbai"
+ },
+ "evt-FSYQSQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Making",
+  "city": "Mumbai"
+ },
+ "evt-HPKF5L": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Painting",
+  "city": "Mumbai"
+ },
+ "evt-EMJ2TX": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Wax Flower Tree",
+  "city": "Mumbai"
+ },
+ "evt-SV9BE2": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Canvas Painting",
+  "city": "Mumbai"
+ },
+ "evt-C5TPV4": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Chinese Shan Shui Art",
+  "city": "Mumbai"
+ },
+ "evt-VEK3YS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Charm Clock",
+  "city": "Mumbai"
+ },
+ "evt-9JRG8Z": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Date",
+  "city": "Mumbai"
+ },
+ "evt-538QR3": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Miniature",
+  "city": "Mumbai"
+ },
+ "evt-M6WPYD": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Miniature Magnet",
+  "city": "Mumbai"
+ },
+ "evt-HH27YX": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Sculpting",
+  "city": "Mumbai"
+ },
+ "evt-PPG3NY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Trinket Tray",
+  "city": "Mumbai"
+ },
+ "evt-4LYCK8": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Coffee Painting",
+  "city": "Mumbai"
+ },
+ "evt-JSP6JX": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Tickets for 2|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Couple Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-DBDRQ6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "DIY Shell Mirror",
+  "city": "Mumbai"
+ },
+ "evt-A83AEM": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Finger Painting",
+  "city": "Mumbai"
+ },
+ "evt-Q6FF7A": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Floral Resin Art Date",
+  "city": "Mumbai"
+ },
+ "evt-2GED7D": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Fluid Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-XSU2DZ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Foil Art Date",
+  "city": "Mumbai"
+ },
+ "evt-2FT9KE": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Glass Painting Art Date",
+  "city": "Mumbai"
+ },
+ "evt-DPDZVX": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Glow Pottery",
+  "city": "Mumbai"
+ },
+ "evt-S2CATY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Gold Foil Art Date",
+  "city": "Mumbai"
+ },
+ "evt-GST6FR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Hand Built Pottery",
+  "city": "Mumbai"
+ },
+ "evt-R568W5": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Hirameki",
+  "city": "Mumbai"
+ },
+ "evt-YYLZHU": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Ikebana",
+  "city": "Mumbai"
+ },
+ "evt-LSVZKT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Pottery",
+  "city": "Mumbai"
+ },
+ "evt-TRN3Q3": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Shibori Workshop",
+  "city": "Mumbai"
+ },
+ "evt-JF84WZ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Sumi e Art",
+  "city": "Mumbai"
+ },
+ "evt-K5J9QW": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Kids Art Party",
+  "city": "Mumbai"
+ },
+ "evt-MG6WPB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Knife Painting",
+  "city": "Mumbai"
+ },
+ "evt-Q3B34N": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Madhubani Painting",
+  "city": "Mumbai"
+ },
+ "evt-CZRSQW": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Miniature Cheriyal Mask",
+  "city": "Mumbai"
+ },
+ "evt-TN9RM7": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Moon Texture Art",
+  "city": "Mumbai"
+ },
+ "evt-TUQ6ZH": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Mug Kintsugi Workshop",
+  "city": "Mumbai"
+ },
+ "evt-K4JCFG": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Oil Painting Workshop",
+  "city": "Mumbai"
+ },
+ "evt-67A2KE": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Paint Your Tote Bag",
+  "city": "Mumbai"
+ },
+ "evt-WDFYDR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Phone Case Painting",
+  "city": "Mumbai"
+ },
+ "evt-PMU6H3": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pichwai Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-3D69B3": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Playdate with Parents",
+  "city": "Mumbai"
+ },
+ "evt-NCB3ZC": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pottery Painting",
+  "city": "Mumbai"
+ },
+ "evt-CCH6PQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Art",
+  "city": "Mumbai"
+ },
+ "evt-U2972Y": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Galaxy Art",
+  "city": "Mumbai"
+ },
+ "evt-FK4WDD": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Geode Art",
+  "city": "Mumbai"
+ },
+ "evt-QCGKDB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Koi Pond Art Date",
+  "city": "Mumbai"
+ },
+ "evt-9AZH4G": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Trinket Tray Date",
+  "city": "Mumbai"
+ },
+ "evt-T6JAYT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Scented Candle Making",
+  "city": "Mumbai"
+ },
+ "evt-YFYSPU": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Talking to the Moon",
+  "city": "Mumbai"
+ },
+ "evt-QWCPAS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Terrarium Workshop",
+  "city": "Mumbai"
+ },
+ "evt-XTGEE6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Texture Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-ECG8JS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Tibetan Thangka Painting",
+  "city": "Mumbai"
+ },
+ "evt-D22U4L": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Tie Dye Art",
+  "city": "Mumbai"
+ },
+ "evt-YBTREA": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T09:30:00Z|Ticket for 1|": "ok",
+   "2026-12-26T11:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Trippy Art Date",
+  "city": "Mumbai"
+ },
+ "evt-UBSDKL": {
+  "status": "done",
+  "tickets": {
+   "2026-10-17T13:00:00Z|Fan Pass|Fan Pass": "ok",
+   "2026-10-17T13:00:00Z|Superfan Pass|Superfan Pass": "ok"
+  },
+  "name": "Mika Häkkinen 161 India Tour by FanCode",
+  "city": "Mumbai"
+ },
+ "evt-7BDLUD": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Acrylic Painting",
+  "city": "Mumbai"
+ },
+ "evt-GMU6KY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "African Clay Coil",
+  "city": "Mumbai"
+ },
+ "evt-2YA3DY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Blindfold Art Date",
+  "city": "Mumbai"
+ },
+ "evt-792J69": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Block Printing",
+  "city": "Mumbai"
+ },
+ "evt-YG54VT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Boho Texture Art",
+  "city": "Mumbai"
+ },
+ "evt-8KPNDD": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Making",
+  "city": "Mumbai"
+ },
+ "evt-T9MVA7": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Painting",
+  "city": "Mumbai"
+ },
+ "evt-BLDRXG": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Candle Wax Flower Tree",
+  "city": "Mumbai"
+ },
+ "evt-DWLKJT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Canvas Painting",
+  "city": "Mumbai"
+ },
+ "evt-ZHKU3J": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Chinese Shan Shui Art",
+  "city": "Mumbai"
+ },
+ "evt-VPSHDR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Charm Clock",
+  "city": "Mumbai"
+ },
+ "evt-SCQ93A": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Date",
+  "city": "Mumbai"
+ },
+ "evt-3TDBLS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Miniature",
+  "city": "Mumbai"
+ },
+ "evt-5RZPM9": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Miniature Magnet",
+  "city": "Mumbai"
+ },
+ "evt-MYN7RA": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Sculpting",
+  "city": "Mumbai"
+ },
+ "evt-NE3EWY": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Clay Trinket Tray",
+  "city": "Mumbai"
+ },
+ "evt-SEYVWR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Coffee Painting",
+  "city": "Mumbai"
+ },
+ "evt-PQD5Z6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Tickets for 2|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Couple Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-E2DL8K": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "DIY Shell Mirror",
+  "city": "Mumbai"
+ },
+ "evt-2N26PZ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Finger Painting",
+  "city": "Mumbai"
+ },
+ "evt-WXB67A": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Floral Resin Art Date",
+  "city": "Mumbai"
+ },
+ "evt-3K33B2": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Fluid Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-GHQP4N": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Foil Art Date",
+  "city": "Mumbai"
+ },
+ "evt-59CCVQ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Glass Painting Art Date",
+  "city": "Mumbai"
+ },
+ "evt-C3MVA5": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Glow Pottery",
+  "city": "Mumbai"
+ },
+ "evt-J99SQP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Gold Foil Art Date",
+  "city": "Mumbai"
+ },
+ "evt-7Y5S4R": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Hand Built Pottery",
+  "city": "Mumbai"
+ },
+ "evt-C3EH4H": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Hirameki",
+  "city": "Mumbai"
+ },
+ "evt-UF5L53": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Ikebana",
+  "city": "Mumbai"
+ },
+ "evt-KKDMCH": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Pottery",
+  "city": "Mumbai"
+ },
+ "evt-K5ZA7E": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Shibori Workshop",
+  "city": "Mumbai"
+ },
+ "evt-NJLCNC": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Japanese Sumi e Art",
+  "city": "Mumbai"
+ },
+ "evt-PFRJBP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Kids Art Party",
+  "city": "Mumbai"
+ },
+ "evt-PMTFJM": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Knife Painting",
+  "city": "Mumbai"
+ },
+ "evt-5VLYJS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Madhubani Painting",
+  "city": "Mumbai"
+ },
+ "evt-DPFE49": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Miniature Cheriyal Mask",
+  "city": "Mumbai"
+ },
+ "evt-7TM659": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Moon Texture Art",
+  "city": "Mumbai"
+ },
+ "evt-HH2ET9": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Mug Kintsugi Workshop",
+  "city": "Mumbai"
+ },
+ "evt-Y3ASBP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Oil Painting Workshop",
+  "city": "Mumbai"
+ },
+ "evt-AQLMYH": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Paint Your Tote Bag",
+  "city": "Mumbai"
+ },
+ "evt-GM5DCB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Phone Case Painting",
+  "city": "Mumbai"
+ },
+ "evt-5A65UB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pichwai Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-AGXYCP": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Tickets for 2|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Playdate with Parents",
+  "city": "Mumbai"
+ },
+ "evt-96HJQM": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Pottery Painting",
+  "city": "Mumbai"
+ },
+ "evt-JE8S4Y": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Rage Therapy",
+  "city": "Mumbai"
+ },
+ "evt-GP8SXJ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Art",
+  "city": "Mumbai"
+ },
+ "evt-WZKEQV": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Galaxy Art",
+  "city": "Mumbai"
+ },
+ "evt-BQG7R3": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Geode Art",
+  "city": "Mumbai"
+ },
+ "evt-KSC5SU": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Koi Pond Art Date",
+  "city": "Mumbai"
+ },
+ "evt-T2PQSS": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Mirror Workshop",
+  "city": "Mumbai"
+ },
+ "evt-ZYQ7DL": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Resin Trinket Tray Date",
+  "city": "Mumbai"
+ },
+ "evt-8MSUSJ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Scented Candle Making",
+  "city": "Mumbai"
+ },
+ "evt-UFC7P4": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Talking to the Moon",
+  "city": "Mumbai"
+ },
+ "evt-A8ZD99": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Terrarium Workshop",
+  "city": "Mumbai"
+ },
+ "evt-HVWHJV": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Texture Art Workshop",
+  "city": "Mumbai"
+ },
+ "evt-QD5VNB": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Tibetan Thangka Painting",
+  "city": "Mumbai"
+ },
+ "evt-JDDUQ6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Tie Dye Art",
+  "city": "Mumbai"
+ },
+ "evt-9NYVLR": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T10:30:00Z|Ticket for 1|": "ok",
+   "2026-12-27T10:30:00Z|Tickets for 4|": "ok"
+  },
+  "name": "Trippy Art Date",
+  "city": "Mumbai"
+ },
+ "evt-MA7YD9": {
+  "status": "done",
+  "tickets": {
+   "2026-10-24T05:30:00Z|Student Pass|Phase 3": "fail:cart_add_422:{'details': {'code': 'purchase_input_invalid'}, 'error': 'VALIDATION', 'message': 'Check y",
+   "2026-10-24T05:30:00Z|Buddy Pass|Phase 3": "fail:cart_add_422:{'details': {'code': 'purchase_input_invalid'}, 'error': 'VALIDATION', 'message': 'Check y",
+   "2026-10-24T05:30:00Z|Introduction to Mumbai - A Heritage & Photo Walk with Raunak Ramteke|": "ok"
+  },
+  "name": "IFP Festival Season 16",
+  "city": "Mumbai",
+  "unavailable": {
+   "2026-10-24T05:30:00Z|Student Pass|Phase 3": "cart_add_422:{'details': {'code': 'purchase_input_invalid'}, 'error': 'VALIDATIO",
+   "2026-10-24T05:30:00Z|Buddy Pass|Phase 3": "cart_add_422:{'details': {'code': 'purchase_input_invalid'}, 'error': 'VALIDATIO",
+   "2026-10-24T05:30:00Z|Festival Citizen Pass|Phase 3": "cart_add_422:{'details': {'code': 'purchase_input_invalid'}, 'error': 'VALIDATIO"
+  }
+ },
+ "evt-85JCXJ": {
+  "status": "done",
+  "tickets": {
+   "2026-10-25T05:30:00Z|Student|": "ok",
+   "2026-10-25T05:30:00Z|Regular|": "ok"
+  },
+  "name": "Landscape Oil Painting Workshop",
+  "city": "Mumbai"
+ },
+ "evt-LBCNYT": {
+  "status": "done",
+  "tickets": {
+   "2026-10-25T15:30:00Z|Regular Entry|Early Bird": "ok",
+   "2026-10-25T15:30:00Z|Dual Entry|": "ok"
+  },
+  "name": "Live Music with Mohit",
+  "city": "Mumbai"
+ },
+ "evt-9NAVH4": {
+  "status": "done",
+  "tickets": {
+   "2026-11-20T12:30:00Z|General Access|": "ok"
+  },
+  "name": "Charlie Jeer Live in Mumbai - Debut India Tour",
+  "city": "Mumbai"
+ },
+ "evt-53JZTU": {
+  "status": "done",
+  "tickets": {
+   "2026-12-27T12:30:00Z|Silver|Early Bird": "ok",
+   "2026-12-27T12:30:00Z|VVIP - A Table|Early Bird": "ok"
+  },
+  "name": "Faheem Abdullah: The Unbecoming India Tour - Mumbai",
+  "city": "Mumbai"
+ },
+ "evt-HSUNUU": {
+  "status": "done",
+  "tickets": {
+   "2027-02-20T12:30:00Z|Silver|Phase 3": "ok",
+   "2027-02-20T12:30:00Z|The Penthouse|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Mumbai",
+  "city": "Mumbai"
+ },
+ "evt-BHNKDK": {
+  "status": "done",
+  "tickets": {
+   "2026-11-28T05:30:00Z|Single Day Pass | Day 1|Phase 1": "ok",
+   "2026-11-29T05:30:00Z|Superfan Pass|Superfan Pass": "ok"
+  },
+  "name": "Navi Mumbai Comic Con",
+  "city": "Navi Mumbai"
+ },
+ "evt-6QA2W3": {
+  "status": "done",
+  "tickets": {
+   "2026-12-12T12:00:00Z|Student General Access|Phase 1": "ok",
+   "2026-12-12T12:00:00Z|Lounge Access|Phase 1": "ok"
+  },
+  "name": "Casa Bacardí On Tour | Noida",
+  "city": "Noida"
+ },
+ "evt-CDKCQV": {
+  "status": "done",
+  "tickets": {
+   "2026-10-30T14:00:00Z|General Access|": "ok"
+  },
+  "name": "TAMIL JAZZ COLLECTIVE",
+  "city": "Puducherry"
+ },
+ "evt-36P735": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T13:30:00Z|Early Bird | General Ticket|": "ok",
+   "2026-10-18T13:30:00Z|Meet & Greet + FANPIT Entry|": "ok"
+  },
+  "name": "Sky Entertainment Presents Bollywood Dandiya ft. DJ Chetas",
+  "city": "Pune"
+ },
+ "evt-5N58P6": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T15:30:00Z|GA|Early Bird": "ok"
+  },
+  "name": "Champak's A1 Since Day 1 Tour | Pune",
+  "city": "Pune"
+ },
+ "evt-VM69WP": {
+  "status": "done",
+  "tickets": {
+   "2026-12-04T12:30:00Z|Silver|Early Bird": "ok",
+   "2026-12-04T12:30:00Z|VVIP - A Table|Early Bird": "ok"
+  },
+  "name": "Faheem Abdullah: The Unbecoming India Tour - Pune",
+  "city": "Pune"
+ },
+ "evt-RCZ3PD": {
+  "status": "done",
+  "tickets": {
+   "2027-04-10T12:30:00Z|Silver|Phase 2": "ok",
+   "2027-04-10T12:30:00Z|The Penthouse|Early Bird": "ok"
+  },
+  "name": "Arijit Singh India Tour - Pune",
+  "city": "Pune"
+ },
+ "evt-JFWZ9L": {
+  "status": "done",
+  "tickets": {
+   "2027-01-09T12:00:00Z|Student General Access|Early Bird": "ok",
+   "2027-01-09T12:00:00Z|Lounge Access|Early Bird": "ok"
+  },
+  "name": "Casa Bacardí On Tour | Ranchi",
+  "city": "Ranchi"
+ },
+ "evt-SBVX6R": {
+  "status": "done",
+  "tickets": {
+   "2026-11-22T00:30:00Z|1.5 KM Fun Run|": "ok",
+   "2026-11-22T00:30:00Z|3 KM Celebration Run|": "ok"
+  },
+  "name": "Six Yards Strong Saree Run - Trichy 2026",
+  "city": "Tiruchirappalli"
+ },
+ "evt-LLWY4M": {
+  "status": "skipped_not_live",
+  "tickets": {},
+  "name": "Karthik Live In Tirupati",
+  "city": "Tirupati"
+ },
+ "evt-TBTEZ2": {
+  "status": "done",
+  "tickets": {
+   "2026-10-18T11:00:00Z|ENTRY FOR ONE|Entry": "ok",
+   "2026-10-18T11:00:00Z|ENTRY FOR 4|Entry": "ok"
+  },
+  "name": "Dussehra Utsav",
+  "city": "Vijayawada"
+ }
+}

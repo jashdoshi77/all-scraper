@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "SortMyScene Fee Logger",
+  "version": "1.0",
+  "description": "Records the Booking Fees SortMyScene shows at the Payment step for music / nightlife events in Delhi, Mumbai, Bengaluru, Hyderabad, Goa, Gurugram, Noida and Faridabad, with the event's tags and city. Never pays or buys anything.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.sortmyscene.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.sortmyscene.com/*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.sortmyscene.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SortMyScene Fee Logger"
+  }
+}

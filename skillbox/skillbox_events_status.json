@@ -1,0 +1,1599 @@
+{
+ "40527": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Jai Hind – Sound & Light Show",
+  "city": "Delhi"
+ },
+ "40933": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "Raksha Navratri Garba Dandiya Mahotsav 3.0",
+  "city": "Delhi"
+ },
+ "41666": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok",
+   "Group of 4 Pass": "ok"
+  },
+  "name": "DHOLIDA",
+  "city": "Delhi"
+ },
+ "41716": {
+  "status": "done",
+  "tickets": {
+   "Kids Pass (Age 5-12 years) || 16th October": "ok",
+   "Male || Season Pass": "ok"
+  },
+  "name": "SURBHI DANDIYA MAHOTSAV",
+  "city": "Delhi"
+ },
+ "41171": {
+  "status": "done",
+  "tickets": {
+   "Day 1 - 16th October": "ok",
+   "Group of 8 || Day 3 ft Rahul Vaidya - 18th October": "ok"
+  },
+  "name": "Raas Navratri Festival | Rahul Vaidya & Backstage Siblings",
+  "city": "Delhi"
+ },
+ "40995": {
+  "status": "done",
+  "tickets": {
+   "Single Pass | 16th Oct": "ok",
+   "Couple Pass | 18th Oct": "ok"
+  },
+  "name": "Pacific Dandiya Nights, Dwarka",
+  "city": "Delhi"
+ },
+ "42032": {
+  "status": "done",
+  "tickets": {
+   "female Pass": "ok",
+   "Family Pass With Veg Dinner": "ok"
+  },
+  "name": "Rangat 2026-Delhi Chapter",
+  "city": "Delhi"
+ },
+ "42082": {
+  "status": "done",
+  "tickets": {
+   "Female pass": "ok",
+   "VIP family pass for 5 with dinner": "ok"
+  },
+  "name": "Rangat 2026-Delhi chapter",
+  "city": "Delhi"
+ },
+ "42198": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 | Day Pass | General": "ok",
+   "Phase 1 | Festival Pass | VVIP": "ok"
+  },
+  "name": "Ghoomar – India’s New-Age Dandiya Festival",
+  "city": "Delhi"
+ },
+ "41402": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Navragini: A Curated Garba Night by Delhi.rabbits",
+  "city": "Delhi"
+ },
+ "41976": {
+  "status": "done",
+  "tickets": {
+   "Audience": "ok",
+   "Performer + Audience": "ok"
+  },
+  "name": "Qurated Open Mic Delhi",
+  "city": "Delhi"
+ },
+ "41675": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass || 17th October": "ok",
+   "Phase 1 Group of 8 Pass || 18th October": "ok"
+  },
+  "name": "Fittur Bollywood Dandiya Night",
+  "city": "Delhi"
+ },
+ "42069": {
+  "status": "done",
+  "tickets": {
+   "Student Pass (Student ID mandatory)": "ok",
+   "Group of 5 Pass": "ok"
+  },
+  "name": "Jhoomo Re 2026 A Grand Dandiya Celebration",
+  "city": "Delhi"
+ },
+ "41514": {
+  "status": "done",
+  "tickets": {
+   "General Ticket": "ok"
+  },
+  "name": "Backdoor Parade x Trap Culture Presents WHINEY & more | 17th October | New Delhi",
+  "city": "Delhi"
+ },
+ "41972": {
+  "status": "done",
+  "tickets": {
+   "Early Buds": "ok"
+  },
+  "name": "Vaango Jango ft. AARAA",
+  "city": "Delhi"
+ },
+ "42223": {
+  "status": "done",
+  "tickets": {
+   "Contribution Fee": "ok"
+  },
+  "name": "Pandal Hopping with Queer Fam",
+  "city": "Delhi"
+ },
+ "41851": {
+  "status": "done",
+  "tickets": {
+   "Female Pass": "ok",
+   "VIP Lounge Couple Pass": "ok"
+  },
+  "name": "Rangratri",
+  "city": "Delhi"
+ },
+ "40689": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok",
+   "Group of 5": "ok"
+  },
+  "name": "FUSSIE NIGHTS",
+  "city": "Delhi"
+ },
+ "42255": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Alliance Française de Delhi x Social presents MAYA KAMATY",
+  "city": "Delhi"
+ },
+ "42037": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Revol India Tour 2026 || Delhi",
+  "city": "Delhi"
+ },
+ "41961": {
+  "status": "done",
+  "tickets": {
+   "GreyPass": "ok"
+  },
+  "name": "GreyHour",
+  "city": "Delhi"
+ },
+ "41848": {
+  "status": "done",
+  "tickets": {
+   "Phase 2 GA Pass": "ok",
+   "Phase 2 || Group of 8 Pass": "ok"
+  },
+  "name": "House & Beyond Open Air Ft. TECH PANDA x KENZANI (LIVE) in Delhi",
+  "city": "Delhi"
+ },
+ "41478": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD STAG": "ok",
+   "EARLY BIRD COUPLE": "ok"
+  },
+  "name": "RHYTHM & RAAS",
+  "city": "Delhi"
+ },
+ "37145": {
+  "status": "done",
+  "tickets": {
+   "EB GA": "ok",
+   "VIP TABLE": "ok"
+  },
+  "name": "Those Who Know They Know | Delhi | Halloween Edition 2026",
+  "city": "Delhi"
+ },
+ "41153": {
+  "status": "done",
+  "tickets": {
+   "Early Bird || GA Pass": "ok",
+   "Early Bird || Backstage Pass": "ok"
+  },
+  "name": "BASSWELL × 88 VULTURES — HALLOWEEN, DELHI",
+  "city": "Delhi"
+ },
+ "40399": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Fan Pass (31st October)": "ok",
+   "Phase 1 Group of 4 Super Fan Season Pass": "ok"
+  },
+  "name": "HorrorCon India - India’s Biggest Halloween Party and Festival",
+  "city": "Delhi"
+ },
+ "41392": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Privilege Presents World #22 Reinier Zonneveld || Delhi",
+  "city": "Delhi"
+ },
+ "42049": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok"
+  },
+  "name": "HALLOWEEN WITH HIPPIES FT. DIRTY CLASS",
+  "city": "Delhi"
+ },
+ "42258": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok",
+   "Group Ticket": "ok"
+  },
+  "name": "Halloween Costume Party | Delhi",
+  "city": "Delhi"
+ },
+ "42018": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "SWAYAM - LIVE IN DELHI",
+  "city": "Delhi"
+ },
+ "42213": {
+  "status": "done",
+  "tickets": {
+   "RSVP/ Free Pass": "ok"
+  },
+  "name": "Fataaka: A Diwali Party That Doesn't Behave Like One",
+  "city": "Delhi"
+ },
+ "42148": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok"
+  },
+  "name": "Gauley Bhai LIVE '26 || Delhi",
+  "city": "Delhi"
+ },
+ "42061": {
+  "status": "done",
+  "tickets": {
+   "GA - Single Pass": "ok",
+   "Exclusive - D8 Table - Upto 18/20 Pax": "ok"
+  },
+  "name": "Danza in the city vol. 121",
+  "city": "Delhi"
+ },
+ "39095": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 GA Pass": "ok",
+   "Phase 1 Fanpit Group of 3 Pass": "ok"
+  },
+  "name": "VENDEX – INDIA TOUR 2026 || DELHI",
+  "city": "Delhi"
+ },
+ "38850": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 | Single Pass": "ok"
+  },
+  "name": "DOMi & JD Beck WHO ASKED? TOUR | New Delhi",
+  "city": "Delhi"
+ },
+ "38157": {
+  "status": "done",
+  "tickets": {
+   "Early Entry GA Pass": "ok",
+   "Backstage Room Pass": "ok"
+  },
+  "name": "OLYMPE INDIA X SIDEJOU INVITES",
+  "city": "Delhi"
+ },
+ "42261": {
+  "status": "done",
+  "tickets": {
+   "Student Pass": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "Kommune Delhi NCR's Artsemble",
+  "city": "Delhi"
+ },
+ "41769": {
+  "status": "done",
+  "tickets": {
+   "RSVP": "ok"
+  },
+  "name": "Last Minute India on Tour | Delhi",
+  "city": "Delhi"
+ },
+ "41860": {
+  "status": "done",
+  "tickets": {
+   "UTOPIA GA - EARLY ACCESS": "ok",
+   "THE UTOPIAVERSE LOUNGE": "ok"
+  },
+  "name": "THE GRAND UTOPIA",
+  "city": "Delhi"
+ },
+ "42238": {
+  "status": "done",
+  "tickets": {
+   "Day 1 Pass || 19th December": "ok",
+   "Any One Day Pass || Group of 4": "ok"
+  },
+  "name": "Boho Bazaar Christmas Market 2026",
+  "city": "Delhi"
+ },
+ "41134": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket - 12th October 2026": "ok"
+  },
+  "name": "Rangilo Navratri 2026 – 9 Nights of Garba & Dandiya",
+  "city": "Mumbai"
+ },
+ "42075": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "BLCK",
+  "city": "Mumbai"
+ },
+ "42173": {
+  "status": "done",
+  "tickets": {
+   "Guest Ticket": "ok"
+  },
+  "name": "Live@Raasta",
+  "city": "Mumbai"
+ },
+ "41954": {
+  "status": "done",
+  "tickets": {
+   "Audience Pass": "ok"
+  },
+  "name": "Kommune Mumbai Storytelling Open Mic",
+  "city": "Mumbai"
+ },
+ "41803": {
+  "status": "done",
+  "tickets": {
+   "RSVP/ Free Pass": "ok"
+  },
+  "name": "Common Ground #29 | Aditee B2B Kibo | Raya | Mogra",
+  "city": "Mumbai"
+ },
+ "41773": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok",
+   "Group Passes": "ok"
+  },
+  "name": "Last Minute India on Tour | Mumbai",
+  "city": "Mumbai"
+ },
+ "41296": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok"
+  },
+  "name": "Masters and The Next Generation- A Live Music Concert",
+  "city": "Mumbai"
+ },
+ "41332": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok",
+   "Phase 1 Couple Pass": "ok"
+  },
+  "name": "Sajanka India Tour 2026 || Mumbai",
+  "city": "Mumbai"
+ },
+ "40333": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Assembly 008",
+  "city": "Mumbai"
+ },
+ "42212": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Sorted Intimate Sessions (Sundowner)",
+  "city": "Mumbai"
+ },
+ "42174": {
+  "status": "done",
+  "tickets": {
+   "Guest Ticket": "ok"
+  },
+  "name": "Celebrating The Legacy - A Grunge Night Feat. Bicklenack",
+  "city": "Mumbai"
+ },
+ "41249": {
+  "status": "done",
+  "tickets": {
+   "General Admission": "ok",
+   "Group of 4": "ok"
+  },
+  "name": "Indieverse",
+  "city": "Mumbai"
+ },
+ "41804": {
+  "status": "done",
+  "tickets": {
+   "RSVP/ Free Pass": "ok"
+  },
+  "name": "Common Ground #30 | Think Twice | Cruz | Zoish",
+  "city": "Mumbai"
+ },
+ "41933": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok"
+  },
+  "name": "New World Order 26 ft. CKraft, Bhayanak Maut, Tarqeeb",
+  "city": "Mumbai"
+ },
+ "40793": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "Backstage Pass": "ok"
+  },
+  "name": "Lestrange at antiSOCIAL MUMBAI",
+  "city": "Mumbai"
+ },
+ "42208": {
+  "status": "done",
+  "tickets": {
+   "Community Tickets [Entry Before 9pm]": "ok",
+   "Couple [Early Birds]": "ok"
+  },
+  "name": "DnBIndia & Friends at Raasta Bombay (Main Room)",
+  "city": "Mumbai"
+ },
+ "41536": {
+  "status": "done",
+  "tickets": {
+   "Performers Pass": "ok"
+  },
+  "name": "Kommune Mumbai Open Mic",
+  "city": "Mumbai"
+ },
+ "42114": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok"
+  },
+  "name": "Saturday Night Live - Bryan Adams Tribute Ft. LiveWire Band",
+  "city": "Mumbai"
+ },
+ "41908": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Music and the City",
+  "city": "Mumbai"
+ },
+ "42241": {
+  "status": "done",
+  "tickets": {
+   "Guest Ticket": "ok"
+  },
+  "name": "A Tribute to Black Sabbath Feat. The Band Zedd",
+  "city": "Mumbai"
+ },
+ "40332": {
+  "status": "done",
+  "tickets": {
+   "Students Pass": "ok",
+   "Group of 8 Pass": "ok"
+  },
+  "name": "Kerala Rocks India Feat Thakara - Evergreen - Charlie Now | Mumbai",
+  "city": "Mumbai"
+ },
+ "42262": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Rap-A-Razzi",
+  "city": "Mumbai"
+ },
+ "42151": {
+  "status": "done",
+  "tickets": {
+   "RSVP/ Free Pass": "ok"
+  },
+  "name": "Gauley Bhai LIVE '26 || Mumbai",
+  "city": "Mumbai"
+ },
+ "42253": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok"
+  },
+  "name": "Vamp and Amp Halloween Live Music Night",
+  "city": "Mumbai"
+ },
+ "41952": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok"
+  },
+  "name": "Dark Circle Factory | Live Electronic Dance Funk",
+  "city": "Mumbai"
+ },
+ "42300": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok"
+  },
+  "name": "Haloween Special Yara Live in Mumbai",
+  "city": "Mumbai"
+ },
+ "42302": {
+  "status": "done",
+  "tickets": {
+   "Single Entry (Allows One Individual)": "ok"
+  },
+  "name": "TOWN BAILE (DIA DE LOS MUERTOS) | HALLOWEEN | RAASTA BOMBAY | 30TH OCTOBER",
+  "city": "Mumbai"
+ },
+ "42116": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok"
+  },
+  "name": "Pancham Unplugged Ft. Vox & Baaja – A Tribute to the Genius R. D. Burman",
+  "city": "Mumbai"
+ },
+ "42305": {
+  "status": "done",
+  "tickets": {
+   "Female Pass": "ok",
+   "Male Pass": "ok"
+  },
+  "name": "Fiyah Fridays (Pre Halloween)",
+  "city": "Mumbai"
+ },
+ "42117": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok"
+  },
+  "name": "Saturday Night Live | Pink Floyd Experience - Halloween Special Ft. RLA - Retro",
+  "city": "Mumbai"
+ },
+ "41194": {
+  "status": "done",
+  "tickets": {
+   "Early Bird || GA Pass": "ok",
+   "Early Bird || Backstage Pass": "ok"
+  },
+  "name": "BASSWELL × 88 VULTURES — HALLOWEEN, MUMBAI",
+  "city": "Mumbai"
+ },
+ "41113": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok",
+   "Group of 3 Pass": "ok"
+  },
+  "name": "RIOT OF THE LIVING DEAD 2: Halloween Edition",
+  "city": "Mumbai"
+ },
+ "41115": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 | Single Pass": "ok"
+  },
+  "name": "SikTh - Live in Mumbai",
+  "city": "Mumbai"
+ },
+ "41692": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 GA Pass": "ok",
+   "Early Bird Backstage Pass": "ok"
+  },
+  "name": "Damru live at Waves- Sonic Diwali",
+  "city": "Mumbai"
+ },
+ "39106": {
+  "status": "done",
+  "tickets": {
+   "Early Entry Before 4 PM | General Access": "ok",
+   "General Access + After Party + Backstage": "ok"
+  },
+  "name": "DGTL Mumbai 2026",
+  "city": "Mumbai"
+ },
+ "31384": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Bar Night with Moonstone Hammock",
+  "city": "Mumbai"
+ },
+ "40490": {
+  "status": "done",
+  "tickets": {
+   "Exclusive Super Early Birds Pass": "ok"
+  },
+  "name": "RVE x OMAKS x Nektra || Mumbai",
+  "city": "Mumbai"
+ },
+ "38853": {
+  "status": "done",
+  "tickets": {
+   "Phase 2 | Single Pass": "ok"
+  },
+  "name": "DOMi & JD Beck WHO ASKED? TOUR | Mumbai",
+  "city": "Mumbai"
+ },
+ "39097": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 GA Pass": "ok",
+   "Phase 1 VIP Group of 3 Pass": "ok"
+  },
+  "name": "VENDEX – INDIA TOUR 2026 || Mumbai",
+  "city": "Mumbai"
+ },
+ "42033": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "SWAYAM - LIVE IN MUMBAI",
+  "city": "Mumbai"
+ },
+ "40632": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 GA | Single Pass": "ok",
+   "Phase 1 Fan Pit | Single Pass": "ok"
+  },
+  "name": "KHALID LIVE IN MUMBAI",
+  "city": "Mumbai"
+ },
+ "39143": {
+  "status": "done",
+  "tickets": {
+   "Early Bird GA Pass": "ok",
+   "Early Bird VIP Pass": "ok"
+  },
+  "name": "Killatk Live at antiSOCIAL",
+  "city": "Mumbai"
+ },
+ "41267": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "NAVRANG NAVRATRI SEASON 3 At DND HSR",
+  "city": "Bengaluru"
+ },
+ "41586": {
+  "status": "done",
+  "tickets": {
+   "RSVP": "ok"
+  },
+  "name": "Verse and Worse Karaoke with Aashish Paul",
+  "city": "Bengaluru"
+ },
+ "41746": {
+  "status": "done",
+  "tickets": {
+   "General Zone": "ok"
+  },
+  "name": "Champak presents A1 Since Day 1 Tour with Arjun C",
+  "city": "Bengaluru"
+ },
+ "41910": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "Rainbow In The Dark ft. Goosebumps",
+  "city": "Bengaluru"
+ },
+ "39138": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "The Grand Palace Dandiya at Palace Grounds",
+  "city": "Bengaluru"
+ },
+ "41698": {
+  "status": "done",
+  "tickets": {
+   "Kids Pass (16th October)": "ok",
+   "Group of 6 Pass (18th October)": "ok"
+  },
+  "name": "RANGILO 2026 – The Grand Dandiya & Garba Festival",
+  "city": "Bengaluru"
+ },
+ "41823": {
+  "status": "done",
+  "tickets": {
+   "Kids Pass || 16th October 2026": "ok",
+   "Table of 4 Pass || 18th October 2026": "ok"
+  },
+  "name": "BTM - Dandiya Nights",
+  "city": "Bengaluru"
+ },
+ "41824": {
+  "status": "done",
+  "tickets": {
+   "Kids Pass || 16th October 2026": "ok",
+   "Table of 4 Pass || 18th October 2026": "ok"
+  },
+  "name": "HSR - Dandiya Nights",
+  "city": "Bengaluru"
+ },
+ "42289": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD FEMALE": "ok",
+   "EARLY BIRD COUPLE": "ok"
+  },
+  "name": "Redroom Ft. BAHAAR",
+  "city": "Bengaluru"
+ },
+ "41822": {
+  "status": "done",
+  "tickets": {
+   "Kids Pass || 17th October 2026": "ok",
+   "Early Bird Group of 10 GA Pass || 18th October 2026": "ok"
+  },
+  "name": "WHITEFIELD DANDIYA MAHA UTSAV - SEASON 6",
+  "city": "Bengaluru"
+ },
+ "42109": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok"
+  },
+  "name": "Kaali Pathram Live At Prism",
+  "city": "Bengaluru"
+ },
+ "41988": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Underdoggs Disco Dandiya || Bangalore",
+  "city": "Bengaluru"
+ },
+ "40622": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok"
+  },
+  "name": "Aarzu India Tour Bengaluru",
+  "city": "Bengaluru"
+ },
+ "41912": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 499": "ok"
+  },
+  "name": "British Rock Invasion Ft. Squirrels in the Attic",
+  "city": "Bengaluru"
+ },
+ "41936": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok"
+  },
+  "name": "One Night At bFLAT: Oktoberzest Celebrating Strange Brew",
+  "city": "Bengaluru"
+ },
+ "41919": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "Tribute to Arijit Singh Ft. South Side Nirvana",
+  "city": "Bengaluru"
+ },
+ "41588": {
+  "status": "done",
+  "tickets": {
+   "RSVP": "ok"
+  },
+  "name": "Verse and Worse Karaoke with Aashish Paul || 20th October 2026",
+  "city": "Bengaluru"
+ },
+ "42045": {
+  "status": "done",
+  "tickets": {
+   "Standing - Redeemable Cover": "ok",
+   "Tables of 6": "ok"
+  },
+  "name": "Arvid Jullander Trio (Sweden)",
+  "city": "Bengaluru"
+ },
+ "41914": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "Bryan Adams Night ft. Ankur Mohan Experience",
+  "city": "Bengaluru"
+ },
+ "38452": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Single Ticket": "ok"
+  },
+  "name": "Mary Ann - The Neighbourhood Show",
+  "city": "Bengaluru"
+ },
+ "41509": {
+  "status": "done",
+  "tickets": {
+   "STUDENT PASS (TMSB)": "ok",
+   "RIOT DISTRICT PASS": "ok"
+  },
+  "name": "IMAGINARIUM: THE RECKONING featuring RIOT DISTRICT",
+  "city": "Bengaluru"
+ },
+ "42040": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok"
+  },
+  "name": "Ruko Zara- A Baithak by Twinkle Ann",
+  "city": "Bengaluru"
+ },
+ "42252": {
+  "status": "done",
+  "tickets": {
+   "Female Pass": "ok",
+   "Male Pass": "ok"
+  },
+  "name": "Sajanka || Bangalore",
+  "city": "Bengaluru"
+ },
+ "42041": {
+  "status": "done",
+  "tickets": {
+   "General Ticket": "ok"
+  },
+  "name": "Gatecrash presents CKRAFT and ManeatingOrchid",
+  "city": "Bengaluru"
+ },
+ "41920": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 499": "ok"
+  },
+  "name": "Tribute to Pink Floyd Ft. Dark Light",
+  "city": "Bengaluru"
+ },
+ "42314": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Single": "ok"
+  },
+  "name": "Indie Fest - COHOP",
+  "city": "Bengaluru"
+ },
+ "42201": {
+  "status": "done",
+  "tickets": {
+   "LIMITED PRE-SALE": "ok"
+  },
+  "name": "B2N",
+  "city": "Bengaluru"
+ },
+ "42197": {
+  "status": "done",
+  "tickets": {
+   "Entry Ticket": "ok"
+  },
+  "name": "LITJAM: The Sufi Jam - Bengaluru",
+  "city": "Bengaluru"
+ },
+ "40932": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Female": "ok",
+   "Early Bird Couple": "ok"
+  },
+  "name": "Rage Room with Lestrange",
+  "city": "Bengaluru"
+ },
+ "41949": {
+  "status": "done",
+  "tickets": {
+   "Phase 2 Pass": "ok"
+  },
+  "name": "FREAKSHOW",
+  "city": "Bengaluru"
+ },
+ "41591": {
+  "status": "done",
+  "tickets": {
+   "RSVP": "ok"
+  },
+  "name": "Verse and Worse Karaoke with Aashish Paul || 27th October 2026",
+  "city": "Bengaluru"
+ },
+ "42186": {
+  "status": "done",
+  "tickets": {
+   "GA": "ok"
+  },
+  "name": "Grassroots Wednesdays with Swaradhya + Mosaïek",
+  "city": "Bengaluru"
+ },
+ "41915": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "The Eagles Experience ft. Muddy Marmalade",
+  "city": "Bengaluru"
+ },
+ "42046": {
+  "status": "done",
+  "tickets": {
+   "General Ticket": "ok"
+  },
+  "name": "The Humming Tree presents Bawari Basanti",
+  "city": "Bengaluru"
+ },
+ "42267": {
+  "status": "done",
+  "tickets": {
+   "Early Weirds": "ok"
+  },
+  "name": "HALLOWEEN 2026 : A Sonic Exorcism for Bangalore",
+  "city": "Bengaluru"
+ },
+ "42273": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok"
+  },
+  "name": "SONIC RITUALS",
+  "city": "Bengaluru"
+ },
+ "42145": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok"
+  },
+  "name": "Parvaaz X Gauley Bhai Live || Bangalore",
+  "city": "Bengaluru"
+ },
+ "41510": {
+  "status": "done",
+  "tickets": {
+   "WITNESS THE BATTLE OF BANDS": "ok",
+   "WITNESS VAL- VICTORS AXE LORDS LIVE": "ok"
+  },
+  "name": "RIZE TO DOMINION: BATTLE OF BANDS   (headlining act) VAL -Victors AXE Lords",
+  "city": "Bengaluru"
+ },
+ "37152": {
+  "status": "done",
+  "tickets": {
+   "EB GA": "ok",
+   "VIP TABLE": "ok"
+  },
+  "name": "Those Who Know They Know | Bangalore | Halloween Edition 2026",
+  "city": "Bengaluru"
+ },
+ "42136": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok",
+   "Group of 4 Pass": "ok"
+  },
+  "name": "Western Express Highway",
+  "city": "Bengaluru"
+ },
+ "41916": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 499": "ok"
+  },
+  "name": "Halloween Edition with Qurated",
+  "city": "Bengaluru"
+ },
+ "41921": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "Halloween Night Ft. Holy Thrills",
+  "city": "Bengaluru"
+ },
+ "42182": {
+  "status": "done",
+  "tickets": {
+   "Standing Tickets": "ok",
+   "Seating Ticket": "ok"
+  },
+  "name": "Puuluup",
+  "city": "Bengaluru"
+ },
+ "41393": {
+  "status": "done",
+  "tickets": {
+   "Early Bird GA Pass": "ok",
+   "Early Bird Backstage Pass": "ok"
+  },
+  "name": "Privilege Presents World #21 Reinier Zonneveld || Bengaluru",
+  "city": "Bengaluru"
+ },
+ "42284": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok"
+  },
+  "name": "HURBY LA LEGENDE Live in Concert!",
+  "city": "Bengaluru"
+ },
+ "42184": {
+  "status": "done",
+  "tickets": {
+   "Standing Ticket": "ok",
+   "Seating Ticket": "ok"
+  },
+  "name": "Puuluup",
+  "city": "Bengaluru"
+ },
+ "42163": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Male": "ok"
+  },
+  "name": "Tabish Pasha Live at Bastian Garden City",
+  "city": "Bengaluru"
+ },
+ "42154": {
+  "status": "done",
+  "tickets": {
+   "General Zone": "ok"
+  },
+  "name": "The Humming Tree x Indian Music Experience x Jodhpur RIFF present Killabeatmaker (colombia)",
+  "city": "Bengaluru"
+ },
+ "41114": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 | Single Pass": "ok"
+  },
+  "name": "SikTh - Live in Bengaluru",
+  "city": "Bengaluru"
+ },
+ "42218": {
+  "status": "done",
+  "tickets": {
+   "Phase-1": "ok"
+  },
+  "name": "Nocturne",
+  "city": "Bengaluru"
+ },
+ "39105": {
+  "status": "done",
+  "tickets": {
+   "Early Entry Before 4 PM | General Access": "ok",
+   "General Access + After Party + Backstage": "ok"
+  },
+  "name": "DGTL Bengaluru 2026",
+  "city": "Bengaluru"
+ },
+ "42023": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok"
+  },
+  "name": "SWAYAM - LIVE IN BENGALURU",
+  "city": "Bengaluru"
+ },
+ "41940": {
+  "status": "done",
+  "tickets": {
+   "Student Pass": "ok",
+   "Buddy Pass": "ok"
+  },
+  "name": "REINCAROCK 2026",
+  "city": "Bengaluru"
+ },
+ "38851": {
+  "status": "done",
+  "tickets": {
+   "Phase 2 | Single Pass": "ok"
+  },
+  "name": "DOMi & JD Beck WHO ASKED? TOUR | Bengaluru",
+  "city": "Bengaluru"
+ },
+ "42272": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok"
+  },
+  "name": "KURUKSHETRA By Aditya & Prerna",
+  "city": "Bengaluru"
+ },
+ "38787": {
+  "status": "done",
+  "tickets": {
+   "Phase 2 GA | Single Pass": "ok",
+   "Phase 1 Fan Club Arena | Group of 5 Pass": "ok"
+  },
+  "name": "Red FM South Side Story – Bengaluru Chapter",
+  "city": "Bengaluru"
+ },
+ "42288": {
+  "status": "done",
+  "tickets": {
+   "MUDRARAKSHAS PASS": "ok"
+  },
+  "name": "IMAGINARIUM: THE DOMINION featuring MUDRARAKSHAS",
+  "city": "Bengaluru"
+ },
+ "42044": {
+  "status": "done",
+  "tickets": {
+   "Early Bird : VIP": "ok",
+   "Early Bird : FANPIT": "ok"
+  },
+  "name": "BENNY DAYAL Live in BENGALURU",
+  "city": "Bengaluru"
+ },
+ "41771": {
+  "status": "done",
+  "tickets": {
+   "RSVP": "ok"
+  },
+  "name": "Last Minute India on Tour | Bangalore",
+  "city": "Bengaluru"
+ },
+ "40631": {
+  "status": "done",
+  "tickets": {
+   "Phase 2 GA | Single Pass": "ok",
+   "Phase 1 Fan Pit | Single Pass": "ok"
+  },
+  "name": "KHALID LIVE IN BENGALURU",
+  "city": "Bengaluru"
+ },
+ "30796": {
+  "status": "done",
+  "tickets": {
+   "Ladies - Unlimited Fnb": "ok",
+   "Couples - Unlimited Fnb": "ok"
+  },
+  "name": "New Year Eve's Gala 2026",
+  "city": "Bengaluru"
+ },
+ "41997": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "CELEBRITY DANDIYA NIGHTS – SEASON 10",
+  "city": "Hyderabad"
+ },
+ "41991": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Kid Pass || 15th October 2026": "ok",
+   "Early Bird Group of 10 Pass || 20th October 2026": "ok"
+  },
+  "name": "Hyderabads Biggest Navratri Utsav 2026",
+  "city": "Hyderabad"
+ },
+ "42229": {
+  "status": "done",
+  "tickets": {
+   "Sundowner Guestlist": "ok",
+   "Female Pass (Full Cover)": "ok",
+   "Male Pass (Full Cover)": "ok"
+  },
+  "name": "MOREØLESS",
+  "city": "Hyderabad"
+ },
+ "42185": {
+  "status": "done",
+  "tickets": {
+   "Early Bird (Single Entry)": "ok",
+   "Early Bird (Group Entry for 4)": "ok"
+  },
+  "name": "SRAVANA BHARGAVI LIVE AT EXT",
+  "city": "Hyderabad"
+ },
+ "41745": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok"
+  },
+  "name": "Aggressive Tendencies v45.0",
+  "city": "Hyderabad"
+ },
+ "41980": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "Bryan Adams Tribute Ft. The 3 of Us & Her",
+  "city": "Hyderabad"
+ },
+ "41924": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "PinkFloyd & Linkin Park Tribute ft. String on Fire",
+  "city": "Hyderabad"
+ },
+ "42187": {
+  "status": "done",
+  "tickets": {
+   "Blue Seating": "ok",
+   "Purple Seating": "ok"
+  },
+  "name": "Puuluup",
+  "city": "Hyderabad"
+ },
+ "40532": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Female Pass": "ok",
+   "Early Bird Couple Pass": "ok"
+  },
+  "name": "Reble Live In Hyderabad",
+  "city": "Hyderabad"
+ },
+ "41925": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 499": "ok"
+  },
+  "name": "Halloween Special Ft. Root Three Five",
+  "city": "Hyderabad"
+ },
+ "41923": {
+  "status": "done",
+  "tickets": {
+   "Regular Entry 249": "ok"
+  },
+  "name": "The Iron Maiden Experience Ft. Maiden Voyage",
+  "city": "Hyderabad"
+ },
+ "42025": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 - Single Entry": "ok"
+  },
+  "name": "SWAYAM - LIVE IN HYDERABAD",
+  "city": "Hyderabad"
+ },
+ "42192": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok"
+  },
+  "name": "Danza in the city vol.122 ft. STIMMING live + more TBA",
+  "city": "Hyderabad"
+ },
+ "42081": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "GTA 5 Halloween Rewards Worth Your Time with U4GM",
+  "city": "Goa"
+ },
+ "42247": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "FULL SPECTRUM 115.0",
+  "city": "Goa"
+ },
+ "42239": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "NORTH EAST BEACH FESTIVAL",
+  "city": "Goa"
+ },
+ "42265": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "TUES-TECH 52",
+  "city": "Goa"
+ },
+ "42257": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Chapora Dance Rituals 57.0",
+  "city": "Goa"
+ },
+ "42301": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Armina x Dynamo",
+  "city": "Goa"
+ },
+ "42285": {
+  "status": "done",
+  "tickets": {
+   "Day 1 Pass": "ok",
+   "Both Days Pass": "ok"
+  },
+  "name": "Digital Dialogue x Pandora Underground Music",
+  "city": "Goa"
+ },
+ "42311": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "8 of Space: Chhabb (Extended Set)",
+  "city": "Goa"
+ },
+ "42221": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "HARMONIC DECIBELS 13.0",
+  "city": "Goa"
+ },
+ "42220": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok",
+   "EARLY BIRD Group OF 3": "ok"
+  },
+  "name": "Mob Mind Presents GROUNDED ft. Anabel Arroyo +More At The Loft, Goa",
+  "city": "Goa"
+ },
+ "41892": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Day 2 Pass || 23rd October": "ok",
+   "Phase 1 Festival Pass": "ok"
+  },
+  "name": "Sajanka India Tour 2026 || Goa",
+  "city": "Goa"
+ },
+ "42276": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "BHOOT BIZARRE: SHANTAM, CALM CHOR, LIFE ENJOYERS CLUB, VISUALS: YOGI X CURSORAMA",
+  "city": "Goa"
+ },
+ "42266": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Harmonic Decibels 14.0",
+  "city": "Goa"
+ },
+ "41984": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "Freak Opera X Qrave - Halloween Edition",
+  "city": "Goa"
+ },
+ "38323": {
+  "status": "done",
+  "tickets": {
+   "PHASE 1 TICKET – INDIVIDUAL": "ok",
+   "PHASE 1 - GROUP OF 10": "ok"
+  },
+  "name": "Royal Enfield Motoverse 2026",
+  "city": "Goa"
+ },
+ "42080": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "Drum Circle - Motoverse 2026",
+  "city": "Goa"
+ },
+ "42035": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "SWAYAM - LIVE IN GOA",
+  "city": "Goa"
+ },
+ "35536": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "Vanaghotra || The Decade Ritual",
+  "city": "Goa"
+ },
+ "42248": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok"
+  },
+  "name": "UNTAMED ANJUNA",
+  "city": "Goa"
+ },
+ "42297": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok"
+  },
+  "name": "Halloween Special Ft. Yara - Deviant Force Label Showcase Goa",
+  "city": "Goa"
+ },
+ "42139": {
+  "status": "done",
+  "tickets": {
+   "RSVP/ Free Pass": "ok"
+  },
+  "name": "NXTWAV & AlphaTheta Presents Skipster",
+  "city": "Gurugram"
+ },
+ "41886": {
+  "status": "done",
+  "tickets": {
+   "Early Bird | Single Entry | 16th October 2026": "ok",
+   "Early Bird | General Entry – Group of 4 (All 3 Days)": "ok"
+  },
+  "name": "Navraas Dandiya 2026 – Garba & Raas Night",
+  "city": "Gurugram"
+ },
+ "42271": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "Urbana Dandiya Nights",
+  "city": "Gurugram"
+ },
+ "41987": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Underdoggs Disco Dandiya || Gurgoan",
+  "city": "Gurugram"
+ },
+ "42306": {
+  "status": "done",
+  "tickets": {
+   "GA Female Pass": "ok",
+   "VIP Couple Pass": "ok"
+  },
+  "name": "34 Emotions & MORE",
+  "city": "Gurugram"
+ },
+ "41101": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Pass": "ok"
+  },
+  "name": "Space session presents Donn Bhat || 24th October 2026",
+  "city": "Gurugram"
+ },
+ "42234": {
+  "status": "done",
+  "tickets": {
+   "Performers Pass": "ok"
+  },
+  "name": "Kommune Gurugram Open Mic",
+  "city": "Gurugram"
+ },
+ "42138": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Pass": "ok",
+   "Early Bird Backstage Pass": "ok"
+  },
+  "name": "Giorgia Angiuli",
+  "city": "Gurugram"
+ },
+ "42189": {
+  "status": "done",
+  "tickets": {
+   "Early Bird GA Pass": "ok",
+   "Early Bird Backstage Pass": "ok"
+  },
+  "name": "STEELWORKS HALLOWEEN",
+  "city": "Gurugram"
+ },
+ "41995": {
+  "status": "done",
+  "tickets": {
+   "Single Entry (Allows 1 Individual)": "ok"
+  },
+  "name": "CASA BACARDI HALLOWEEN | BELLAVINO | GURUGRAM | 31ST OCTOBER",
+  "city": "Gurugram"
+ },
+ "40629": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 GA | Single Pass": "ok",
+   "Phase 1 Fan Pit | Single Pass": "ok"
+  },
+  "name": "KHALID LIVE IN DELHI NCR",
+  "city": "Gurugram"
+ },
+ "41110": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "Rcube Dandiya Nights",
+  "city": "Noida"
+ },
+ "42233": {
+  "status": "done",
+  "tickets": {
+   "Performers Pass": "ok"
+  },
+  "name": "Kommune Noida Open Mic",
+  "city": "Noida"
+ },
+ "40567": {
+  "status": "done",
+  "tickets": {
+   "General Single Pass": "ok",
+   "General Couple Pass": "ok"
+  },
+  "name": "Halloween Fest",
+  "city": "Noida"
+ },
+ "41098": {
+  "status": "done",
+  "tickets": {
+   "Guest Ticket": "ok"
+  },
+  "name": "ZIMA - Zee Institute of Media Arts",
+  "city": "Noida"
+ },
+ "41826": {
+  "status": "done",
+  "tickets": {
+   "STAGE72 KIDS CREATIVE CHALLENGE": "ok",
+   "STAGE72 KIDS TALENT SHOWCASE": "ok"
+  },
+  "name": "STAGE72 KIDS EDITION — SEASON -1 | CHILDREN'S DAY SPECIAL",
+  "city": "Noida"
+ },
+ "41960": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok",
+   "Double Pass": "ok"
+  },
+  "name": "FBD DANDIYA NIGHT",
+  "city": "Faridabad"
+ },
+ "41297": {
+  "status": "done",
+  "tickets": {
+   "Stags Pass": "ok",
+   "Group of 20 Pass": "ok"
+  },
+  "name": "DHOL DANDIYA ft. Khushi Baliyan || Feel the beat Live the Tradition",
+  "city": "Faridabad"
+ }
+}

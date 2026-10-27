@@ -2,7 +2,7 @@
 # Progress is saved per event, so every restart resumes where it left off.
 # Never touches the browser itself.
 $here = $PSScriptRoot
-$python = "$here\.venv\Scripts\python.exe"
+$python = "$(Split-Path $here -Parent)\.venv\Scripts\python.exe"
 $env:PYTHONIOENCODING = 'utf-8'
 Set-Location $here
 for ($run = 1; $run -le 60; $run++) {

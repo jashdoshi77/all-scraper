@@ -9,8 +9,10 @@ import time
 from playwright.sync_api import sync_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-EXT_DIR = os.path.join(HERE, "extension_swiggy")
-EXT_ID = "kcgglpmdoddabhaficglnkcnlebegdlk"
+EXT_DIR = os.path.join(HERE, "extension")
+# Chrome derives an unpacked extension's id from its folder path (sha256 of the UTF-16 path -> a-p)
+import hashlib
+EXT_ID = "".join(chr(ord("a") + int(c, 16)) for c in hashlib.sha256(os.path.abspath(EXT_DIR).encode("utf-16-le")).hexdigest()[:32])
 
 with sync_playwright() as p:
     browser = p.chromium.connect_over_cdp("http://localhost:9223")

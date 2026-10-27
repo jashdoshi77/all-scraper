@@ -1,0 +1,4785 @@
+{
+ "6ac6bd74c0431c6816d33ba3": {
+  "status": "done",
+  "tickets": {
+   "Full cover pass- Female": "ok",
+   "Male stag": "ok"
+  },
+  "name": "Ladies Night at The Game Palacio Ansal Plaza",
+  "city": "Delhi"
+ },
+ "6ac6bd74c0431c6816d33b7b": {
+  "status": "done",
+  "tickets": {
+   "Full cover pass- Male": "ok",
+   "Male stag": "ok"
+  },
+  "name": "Ladies Night at The Game Palacio Pitampura",
+  "city": "Delhi"
+ },
+ "6ac9178cb96039709d2f3598": {
+  "status": "done",
+  "tickets": {
+   "Entry Ticket": "ok"
+  },
+  "name": "Live Music at Underdoggs Aerocity",
+  "city": "Delhi"
+ },
+ "6aa4076cd446400b964cd3e6": {
+  "status": "done",
+  "tickets": {
+   "Single Ticket": "ok",
+   "VIP Pass": "ok"
+  },
+  "name": "Raas Dandiya Night",
+  "city": "Delhi"
+ },
+ "6ac9605fb96039709d2f69d1": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Bollywood takeover",
+  "city": "Delhi"
+ },
+ "6acb43bde503ee086a777565": {
+  "status": "skipped_not_open",
+  "tickets": {},
+  "name": "Desi After Dark",
+  "city": "Delhi"
+ },
+ "6ac9605fb96039709d2f69e2": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Frank's Friday soiree",
+  "city": "Delhi"
+ },
+ "6ac9605fb96039709d2f6a0d": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Friday night at Club WB",
+  "city": "Delhi"
+ },
+ "6ac9605fb96039709d2f69d8": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "High Heels Friday",
+  "city": "Delhi"
+ },
+ "6ac9605fb96039709d2f6a1e": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Hip Hop Bonanza",
+  "city": "Delhi"
+ },
+ "6ac91f77b96039709d2f404f": {
+  "status": "done",
+  "tickets": {
+   "Entry Ticket": "ok"
+  },
+  "name": "Live Music ft. Sorted Souls",
+  "city": "Delhi"
+ },
+ "6ac9605fb96039709d2f6a14": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Sky high Night",
+  "city": "Delhi"
+ },
+ "6ac9605eb96039709d2f697b": {
+  "status": "done",
+  "tickets": {
+   "🏠 THE HOUSE LIST": "ok",
+   "🍻 EARLY ACCESS": "ok",
+   "🪩 Squad Pass (4 Guests) Cover": "ok"
+  },
+  "name": "Frat House Fridays: Delhi's Friday House Party 🏠",
+  "city": "Delhi"
+ },
+ "6ac998e7b96039709d2f70ad": {
+  "status": "skipped_not_open",
+  "tickets": {},
+  "name": "Kafila featuring Ibadat",
+  "city": "Delhi"
+ },
+ "6aca87afe503ee086a772fd6": {
+  "status": "done",
+  "tickets": {
+   "FEMALE STAG": "ok",
+   "PREMIUM COUCH TABLE": "ok"
+  },
+  "name": "THE MASKQUERADE BALL",
+  "city": "Delhi"
+ },
+ "6aca8ed4e503ee086a7734ab": {
+  "status": "skipped_not_open",
+  "tickets": {},
+  "name": "Let’s Be Kind Circle",
+  "city": "Delhi"
+ },
+ "6aca79a2e503ee086a772332": {
+  "status": "done",
+  "tickets": {
+   "Regular Ticket": "ok"
+  },
+  "name": "Saaj Mehfil",
+  "city": "Delhi"
+ },
+ "6acab1e6e503ee086a7741d3": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Bollywood Anthem",
+  "city": "Delhi"
+ },
+ "6acaaaf4e503ee086a773f1a": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Saturday Anthem",
+  "city": "Delhi"
+ },
+ "6acab1e6e503ee086a7741f2": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Saturday Banger",
+  "city": "Delhi"
+ },
+ "6ac91fb5b96039709d2f4096": {
+  "status": "done",
+  "tickets": {
+   "Pass for 1": "ok"
+  },
+  "name": "Saturday DJ Nights at Underdoggs",
+  "city": "Delhi"
+ },
+ "6acab1e6e503ee086a774212": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Saturday Euphoria",
+  "city": "Delhi"
+ },
+ "6acab1e5e503ee086a7741a4": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Saturday night bougie",
+  "city": "Delhi"
+ },
+ "6acab1e5e503ee086a77419e": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Saturday's at monet",
+  "city": "Delhi"
+ },
+ "6acab1e6e503ee086a7741bb": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Savage Saturday",
+  "city": "Delhi"
+ },
+ "6acab1e6e503ee086a774219": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Social safari",
+  "city": "Delhi"
+ },
+ "6acab1e6e503ee086a7741b6": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Starlight Soiree",
+  "city": "Delhi"
+ },
+ "6acba80060806908fa9c779e": {
+  "status": "done",
+  "tickets": {
+   "General Access": "ok"
+  },
+  "name": "Beach Please",
+  "city": "Delhi"
+ },
+ "6ac786a4dad07b69c637acc2": {
+  "status": "done",
+  "tickets": {
+   "Akshu Fam Pass": "ok"
+  },
+  "name": "Akshu Family Gathering",
+  "city": "Delhi"
+ },
+ "6acc038de836664eaa70f77e": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Hip Hop Sunday",
+  "city": "Delhi"
+ },
+ "6ac49ed145c8ae4f0c27e978": {
+  "status": "done",
+  "tickets": {
+   "Day 1 | Goth Night | Pass": "ok",
+   "DAY 1 | Table for 6 (Full Cover Charge)": "ok"
+  },
+  "name": "Halloween Carnival 2026",
+  "city": "Delhi"
+ },
+ "6acd1437cc2d0d1a99c9a618": {
+  "status": "done",
+  "tickets": {
+   "Couple only": "ok"
+  },
+  "name": "THE AFTER LIFE (Halloween edition)",
+  "city": "Delhi"
+ },
+ "6a3e47303304404ab48e21d0": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "VIP": "ok"
+  },
+  "name": "Fred Again.. आफ्टर्स ft. ZealX",
+  "city": "Delhi"
+ },
+ "6a3d31e9110ade11cb1e2d99": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRDS GENERAL ACCESS": "ok",
+   "EARLY BIRDS BACKSTAGE": "ok"
+  },
+  "name": "GLITCHLABS PRESENTS NATTE VISSTICK",
+  "city": "Delhi"
+ },
+ "6acbd5b7e836664eaa70e929": {
+  "status": "done",
+  "tickets": {
+   "Early bird": "ok"
+  },
+  "name": "THE MAIN CHARACTER",
+  "city": "Mumbai"
+ },
+ "6ab0fa995f8f1e3db1e1cc2c": {
+  "status": "done",
+  "tickets": {
+   "Day 4 - Daily Pass - General Entry": "ok"
+  },
+  "name": "Chetna Navratri 2026",
+  "city": "Mumbai"
+ },
+ "6ac6932ec0431c6816d32f31": {
+  "status": "done",
+  "tickets": {
+   "1 vs 1 Hiphop": "ok",
+   "1 vs 1 Hiphop Registration": "ok"
+  },
+  "name": "Ci.FLO KOLONY VOL.1",
+  "city": "Mumbai"
+ },
+ "6ac6d29fc0431c6816d33da5": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "Bar Night",
+  "city": "Mumbai"
+ },
+ "6acd251ccc2d0d1a99c9bd82": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok",
+   "MALE ENTRY": "ok"
+  },
+  "name": "GIRL'S NIGHT OUT",
+  "city": "Mumbai"
+ },
+ "6ac6bd74c0431c6816d33b99": {
+  "status": "done",
+  "tickets": {
+   "Full cover pass- Female stag": "ok",
+   "Male stag": "ok"
+  },
+  "name": "Ladies Night at The Game Palacio Palladium",
+  "city": "Mumbai"
+ },
+ "6ac6bd74c0431c6816d33b8e": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok"
+  },
+  "name": "Wednesday Midweek muse",
+  "city": "Mumbai"
+ },
+ "6ac6bd74c0431c6816d33bb7": {
+  "status": "done",
+  "tickets": {
+   "GUESTLIST": "ok"
+  },
+  "name": "KARAOKE NIGHT FT MUMBAI KARAOKE",
+  "city": "Mumbai"
+ },
+ "6ac6bd74c0431c6816d33c08": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Retro Bollywood",
+  "city": "Mumbai"
+ },
+ "6aca9735e503ee086a7737f6": {
+  "status": "done",
+  "tickets": {
+   "Single-Girl Entry": "ok",
+   "Single-Male Entry": "ok"
+  },
+  "name": "SHE OWNS THE NIGHT",
+  "city": "Mumbai"
+ },
+ "6acc85e6496d177358fae296": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Full Cover": "ok",
+   "Couple Entry Full Cover": "ok"
+  },
+  "name": "SOLANA 1 YEAR CELEBRATION",
+  "city": "Mumbai"
+ },
+ "6ac6bd74c0431c6816d33bfc": {
+  "status": "done",
+  "tickets": {
+   "FEMALE STAG": "ok",
+   "COUPLE": "ok"
+  },
+  "name": "THE INNER ROOM",
+  "city": "Mumbai"
+ },
+ "6ac6bd74c0431c6816d33bc7": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Wednesday - Bollywood Night",
+  "city": "Mumbai"
+ },
+ "6ac1e3f04c4b776dbac763b5": {
+  "status": "done",
+  "tickets": {
+   "Party Only": "ok",
+   "Party and Workshop - Couple": "ok"
+  },
+  "name": "Wednesday 14th October Latin Twist Social at antiSOCIAL Lower Parel - Kizomba Workshop & Social Dancing",
+  "city": "Mumbai"
+ },
+ "6ac6bd75c0431c6816d33c41": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok"
+  },
+  "name": "KARAOKE WEDNESDAY’S BY VALENTINO& ARYAN",
+  "city": "Mumbai"
+ },
+ "6ac6bd75c0431c6816d33c39": {
+  "status": "done",
+  "tickets": {
+   "General Access": "ok"
+  },
+  "name": "Live @ Raasta",
+  "city": "Mumbai"
+ },
+ "6ace314ef8a84d4a536a54d7": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok",
+   "Male Stag (Before 10.30pm)": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "Nacho Navratri",
+  "city": "Mumbai"
+ },
+ "6ace5e17c0147867784a8b67": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Nacho Navratriiiiii",
+  "city": "Mumbai"
+ },
+ "6ac69a3ec0431c6816d331f0": {
+  "status": "done",
+  "tickets": {
+   "entry for 1": "ok"
+  },
+  "name": "Unplugged Wednesday ft. Aarush Parihar",
+  "city": "Mumbai"
+ },
+ "6ac34fb11879f967aad980eb": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "WEDNESDAY JUST GOT A BEAT DROP.",
+  "city": "Mumbai"
+ },
+ "6acc0dafe836664eaa70f939": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok",
+   "Male": "ok",
+   "Female": "ok"
+  },
+  "name": "Mercii Presents Desi Boiler Room FT: SWRN & DARSHAN",
+  "city": "Mumbai"
+ },
+ "6acdfa8568da0a08130a1554": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Midweek Hopshop",
+  "city": "Mumbai"
+ },
+ "6ace290ef8a84d4a536a403b": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "NACHO NAVRATRI",
+  "city": "Mumbai"
+ },
+ "6ace5912c0147867784a8207": {
+  "status": "done",
+  "tickets": {
+   "Female Entry": "ok"
+  },
+  "name": "Nacho Navratri",
+  "city": "Mumbai"
+ },
+ "6acd6fa7cc2d0d1a99c9dc30": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "Nacho Navratri !!",
+  "city": "Mumbai"
+ },
+ "6acd2566cc2d0d1a99c9bdbe": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok",
+   "MALE ENTRY": "ok"
+  },
+  "name": "BCB THURSDAY",
+  "city": "Mumbai"
+ },
+ "6ac80edca33b784322bd53cd": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry free": "ok",
+   "MALE STAGS": "ok"
+  },
+  "name": "Ladies night",
+  "city": "Mumbai"
+ },
+ "6ac823f4a33b784322bd5685": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "Scotch & cigar",
+  "city": "Mumbai"
+ },
+ "6ac80edca33b784322bd53ea": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Bollywood Throwback Thursday",
+  "city": "Mumbai"
+ },
+ "6ac80edca33b784322bd53e1": {
+  "status": "done",
+  "tickets": {
+   "entry for 1": "ok"
+  },
+  "name": "Karaoke & Cocktails Ft. Mumbai Karaoke",
+  "city": "Mumbai"
+ },
+ "6ab382be258b8262cc785854": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Back To The Bangers ft. VDJ Regal",
+  "city": "Mumbai"
+ },
+ "6ac800d6a33b784322bd50f4": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Karaoke Nights",
+  "city": "Mumbai"
+ },
+ "6ac807e1a33b784322bd52d6": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Ladies Night",
+  "city": "Mumbai"
+ },
+ "6ace2969f8a84d4a536a412a": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "AFRO URBAN",
+  "city": "Mumbai"
+ },
+ "6acc0e1ce836664eaa70f955": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok",
+   "Male": "ok",
+   "Female": "ok"
+  },
+  "name": "Mercii Presents Therapy Thursday FT: RAJADHI",
+  "city": "Mumbai"
+ },
+ "6ace54f1c0147867784a79c2": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "Afro Urban !!",
+  "city": "Mumbai"
+ },
+ "6ac8ccb69ca13028a48d5005": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Sandwiches, Salads & Smoothies Workshops",
+  "city": "Mumbai"
+ },
+ "6ac8ccb69ca13028a48d4ffc": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "The Baking Series Workshop",
+  "city": "Mumbai"
+ },
+ "6ac8f6f23ffabf38c37052ed": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Dimsums & Wontons Workshop",
+  "city": "Mumbai"
+ },
+ "6ac8f6f23ffabf38c37052e3": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Sushi Workshop",
+  "city": "Mumbai"
+ },
+ "6ac9605eb96039709d2f699b": {
+  "status": "done",
+  "tickets": {
+   "COUPLE FREE": "ok",
+   "MALE STAG": "ok"
+  },
+  "name": "FRIDAY LIVE Ft Archit",
+  "city": "Mumbai"
+ },
+ "6acd25a2cc2d0d1a99c9be08": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok",
+   "MALE ENTRY": "ok"
+  },
+  "name": "INDO B HOUSE",
+  "city": "Mumbai"
+ },
+ "6ac92f26b96039709d2f513d": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "Season Pass": "ok"
+  },
+  "name": "Raas Utsav Mulund 2026 with The Dandhiya King Naitik Nagda",
+  "city": "Mumbai"
+ },
+ "6ac9605eb96039709d2f6989": {
+  "status": "done",
+  "tickets": {
+   "entry for 1": "ok"
+  },
+  "name": "Riffs & Rhythm ft. Aangan Experience at The Stables",
+  "city": "Mumbai"
+ },
+ "6accee47b887a94c8fb5bc61": {
+  "status": "done",
+  "tickets": {
+   "Couples before 10:30 pm": "ok"
+  },
+  "name": "The KG Affair",
+  "city": "Mumbai"
+ },
+ "6ac96e71b96039709d2f6c0c": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok"
+  },
+  "name": "Vinyl Takeover with DJ OM",
+  "city": "Mumbai"
+ },
+ "6a9707b239b12c36dc002413": {
+  "status": "done",
+  "tickets": {
+   "Early bird pass": "ok",
+   "GENERAL ACCESS": "ok"
+  },
+  "name": "NAVRATRI - DANDIA AFTER DARK",
+  "city": "Mumbai"
+ },
+ "6abe964080f1793d379cfe8b": {
+  "status": "done",
+  "tickets": {
+   "Early Birds - Female": "ok",
+   "Group of 5": "ok"
+  },
+  "name": "BOUNCE TOWN FT JESKO,, GRITTY PANDORA & MORE",
+  "city": "Mumbai"
+ },
+ "6ac4e5b99970783a21dd141f": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Bolly Fusion Fridays ft. DJ Sumit & DJ Tushar",
+  "city": "Mumbai"
+ },
+ "6abbc560d7b20045d769d7c8": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "DESI BEATS, RUPESH ENERGY",
+  "city": "Mumbai"
+ },
+ "6ac96060b96039709d2f6a9d": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Friday Bollywod Night - BBCo",
+  "city": "Mumbai"
+ },
+ "6ac3b8e145c8ae4f0c27ae4f": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Prashant after Dark at Tap Chembur",
+  "city": "Mumbai"
+ },
+ "6ac9595db96039709d2f681f": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Rooftop Sessions",
+  "city": "Mumbai"
+ },
+ "6ac96060b96039709d2f6a95": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Vices & Verses - Karaoke Night",
+  "city": "Mumbai"
+ },
+ "6accd949b887a94c8fb59844": {
+  "status": "done",
+  "tickets": {
+   "Ladies Entry": "ok"
+  },
+  "name": "Og Friday’s",
+  "city": "Mumbai"
+ },
+ "6acde97af5c9385cb500acdc": {
+  "status": "done",
+  "tickets": {
+   "Ladies Entry": "ok"
+  },
+  "name": "Bollywood Express",
+  "city": "Mumbai"
+ },
+ "6ace29d4f8a84d4a536a4201": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "A NIGHT TO REMEMBER",
+  "city": "Mumbai"
+ },
+ "6ac96064b96039709d2f6aa8": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "BOLLYWOOD & AFRO NIGHT",
+  "city": "Mumbai"
+ },
+ "6acd116cb887a94c8fb5fd5b": {
+  "status": "done",
+  "tickets": {
+   "Female Stag": "ok"
+  },
+  "name": "Bollywood Express",
+  "city": "Mumbai"
+ },
+ "6ace3893c0147867784a2ecd": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "DESI DRIP FEAT. ARNAV",
+  "city": "Mumbai"
+ },
+ "6ac96e71b96039709d2f6c1d": {
+  "status": "done",
+  "tickets": {
+   "couples": "ok"
+  },
+  "name": "Desi drip ft. Music by Arnav",
+  "city": "Mumbai"
+ },
+ "6ace303bf8a84d4a536a51d4": {
+  "status": "done",
+  "tickets": {
+   "FEMALE": "ok",
+   "MALE": "ok"
+  },
+  "name": "GARBA BOLLY (Friday)",
+  "city": "Mumbai"
+ },
+ "6acc91ee01d30a0e286222e2": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "House Rules Ft DJ Nairoo",
+  "city": "Mumbai"
+ },
+ "6ac9759db96039709d2f6ccb": {
+  "status": "done",
+  "tickets": {
+   "Girls": "ok"
+  },
+  "name": "Jungle beats ft. Nikhil Shetty",
+  "city": "Mumbai"
+ },
+ "6acc0ea7e836664eaa70fa5b": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok",
+   "Male": "ok",
+   "Female": "ok"
+  },
+  "name": "Mercii Presents Mercii & Mischief FT: FIZAA ALI",
+  "city": "Mumbai"
+ },
+ "6ac9ffba8179996c080e717f": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "OG Friday’s ft Viraj & Yash",
+  "city": "Mumbai"
+ },
+ "6ace55bbc0147867784a7b23": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "A Night To Remember!! Ft: Rajiv",
+  "city": "Mumbai"
+ },
+ "6acd1c3fcc2d0d1a99c9b22d": {
+  "status": "done",
+  "tickets": {
+   "Female Guestlist": "ok",
+   "Female Entry": "ok",
+   "Couple Entry": "ok"
+  },
+  "name": "Desi House",
+  "city": "Mumbai"
+ },
+ "6aca1e3be503ee086a76bb08": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Sandwiches, Salads & Smoothies Workshop",
+  "city": "Mumbai"
+ },
+ "6aca1e3be503ee086a76bafe": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "The Baking Series Workshop",
+  "city": "Mumbai"
+ },
+ "6aca4868e503ee086a76e8da": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Dimsums & Wontons Workshop",
+  "city": "Mumbai"
+ },
+ "6aca4868e503ee086a76e8e4": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Sushi Workshop",
+  "city": "Mumbai"
+ },
+ "6aca87afe503ee086a772fc8": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Music Festival",
+  "city": "Mumbai"
+ },
+ "6acab1e5e503ee086a774189": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok"
+  },
+  "name": "SATURDAY SIDDHARTH KOLI LIVE",
+  "city": "Mumbai"
+ },
+ "6acd25edcc2d0d1a99c9be56": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok",
+   "MALE ENTRY": "ok"
+  },
+  "name": "SPACE OF SOUND",
+  "city": "Mumbai"
+ },
+ "6aafc58bdf46593fe22c03cd": {
+  "status": "done",
+  "tickets": {
+   "THE GRIND | EVERY SATURDAY | W / DJ ISHANI & BOBKAT": "ok"
+  },
+  "name": "17TH OCT | THE GRIND | DJ ISHANI + BOBKAT | KHAR SOCIAL",
+  "city": "Mumbai"
+ },
+ "6acab1e6e503ee086a7741db": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Bollywood-Jashne E Party",
+  "city": "Mumbai"
+ },
+ "6acbb1f260806908fa9c8236": {
+  "status": "done",
+  "tickets": {
+   "Single-Girl Entry": "ok",
+   "Single-Stag Entry": "ok",
+   "VIP-Couch Table": "ok"
+  },
+  "name": "GLOBAL GROOVE",
+  "city": "Mumbai"
+ },
+ "6acab1e6e503ee086a7741e6": {
+  "status": "done",
+  "tickets": {
+   "Girls": "ok",
+   "Stag": "ok"
+  },
+  "name": "Spicy senorita",
+  "city": "Mumbai"
+ },
+ "6ac4c8d445c8ae4f0c280281": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "BIG BEATS. BIG SATURDAY.",
+  "city": "Mumbai"
+ },
+ "6accd6bc09b25040a16d0931": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "Baki - All Night Long",
+  "city": "Mumbai"
+ },
+ "6ac4a5af45c8ae4f0c27ee6c": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Garba Meets Beats: DJ Garry Live at TAP Sakinaka",
+  "city": "Mumbai"
+ },
+ "6acd41edcc2d0d1a99c9d183": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRDS": "ok"
+  },
+  "name": "NO BRAKES",
+  "city": "Mumbai"
+ },
+ "6ac4b28b45c8ae4f0c27f5d8": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "RUPESH TAKES OVER TAP ANDHERI",
+  "city": "Mumbai"
+ },
+ "6abbcb46d7b20045d769dae3": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "SUMIT AFTER DARK",
+  "city": "Mumbai"
+ },
+ "6acab1e5e503ee086a774150": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "MALE STAG": "ok"
+  },
+  "name": "THE MIDNIGHT CLUB",
+  "city": "Mumbai"
+ },
+ "6ac0ab60ae54635bb0459bac": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "THIS SATURDAY HAS MAIN CHARACTER ENERGY.",
+  "city": "Mumbai"
+ },
+ "6acac070e503ee086a774443": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok"
+  },
+  "name": "Vinyl Takeover by DJ OM at Baroke",
+  "city": "Mumbai"
+ },
+ "6ac0aebfc281de53502fa0af": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Weekend Loaded ft. DJ Sam",
+  "city": "Mumbai"
+ },
+ "6ab21edb7f087c1bc7b74060": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "sLick presents Aayna All Night Long @antiSocial",
+  "city": "Mumbai"
+ },
+ "6acde8e5f5c9385cb500ac03": {
+  "status": "done",
+  "tickets": {
+   "Ladies Entry": "ok"
+  },
+  "name": "Bollywood Chapter FT. Kabir",
+  "city": "Mumbai"
+ },
+ "6aca00578179996c080e725c": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "Disco Garba ft Damyth, Viraj & Yash",
+  "city": "Mumbai"
+ },
+ "6ace2f2ff8a84d4a536a4f69": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "FILTHY ft Think Twice, Feral Sons & Zoish at Luna et Sol",
+  "city": "Mumbai"
+ },
+ "6ace2a78f8a84d4a536a439d": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "GLAM GARBA",
+  "city": "Mumbai"
+ },
+ "6acc0f1ce836664eaa70fad9": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok",
+   "Male": "ok",
+   "Female": "ok"
+  },
+  "name": "Mercii Presents Noir Nuit De Mercii FT: MEHUL KUKREJA",
+  "city": "Mumbai"
+ },
+ "6ace38ebc0147867784a2fb0": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "OPA SATURDAYS FEAT. ROHIT",
+  "city": "Mumbai"
+ },
+ "6acac6fae503ee086a7744b0": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couples": "ok"
+  },
+  "name": "Opa! Saturdays ft. DJ Rohit",
+  "city": "Mumbai"
+ },
+ "6accf0bbb887a94c8fb5c11c": {
+  "status": "done",
+  "tickets": {
+   "Female- Early Bird": "ok",
+   "Male- Phase 1": "ok"
+  },
+  "name": "Stella Nights With Sexy Beach ft DJ Ganesh",
+  "city": "Mumbai"
+ },
+ "6acac6fae503ee086a7744bd": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Waikiki Luau ft. Nikhil Shetty",
+  "city": "Mumbai"
+ },
+ "6ace5628c0147867784a7c04": {
+  "status": "done",
+  "tickets": {
+   "Ladies entry": "ok"
+  },
+  "name": "Glam Garba!!",
+  "city": "Mumbai"
+ },
+ "6acd1cefcc2d0d1a99c9b2e4": {
+  "status": "done",
+  "tickets": {
+   "Female Guestlist": "ok",
+   "Female Entry": "ok",
+   "Couple Entry": "ok"
+  },
+  "name": "Saturday Social Club",
+  "city": "Mumbai"
+ },
+ "6ac614412eeda92e3d4eaacf": {
+  "status": "done",
+  "tickets": {
+   "General": "ok",
+   "Group of 4": "ok"
+  },
+  "name": "Bollywood Baby Dance Workshop",
+  "city": "Mumbai"
+ },
+ "6acb6fb9364a67698d028020": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Sandwiches, Salads  & Smoothies Workshop",
+  "city": "Mumbai"
+ },
+ "6acb6fb9364a67698d028016": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "The Baking Series Workshop",
+  "city": "Mumbai"
+ },
+ "6acb99e560806908fa9c679c": {
+  "status": "done",
+  "tickets": {
+   "Non Rotaractor (Only Entry, No Basic Lunch)": "ok",
+   "Non Rotaractor (Entry and Basic Lunch)": "ok"
+  },
+  "name": "The Millennial Summit 2025",
+  "city": "Mumbai"
+ },
+ "6acc1057e836664eaa70fb89": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Male": "ok"
+  },
+  "name": "Afro Brunch Sundays (Oktober Fest Edition)",
+  "city": "Mumbai"
+ },
+ "6acc2dc5e836664eaa70fda9": {
+  "status": "done",
+  "tickets": {
+   "GUESTLIST": "ok"
+  },
+  "name": "COOKOUT KARAOKE BRUNCH FT MUMBAI KARAOKE",
+  "city": "Mumbai"
+ },
+ "6ac1eb2c4c4b776dbac765ff": {
+  "status": "done",
+  "tickets": {
+   "Social Entry": "ok",
+   "Workshop + Social – Couple": "ok"
+  },
+  "name": "DOMINGO by Latin Twist – Sunday Latin Sundowner at antiSOCIAL",
+  "city": "Mumbai"
+ },
+ "6acb99e560806908fa9c67b2": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "Dimsums & Wontons Workshop",
+  "city": "Mumbai"
+ },
+ "6acb99e560806908fa9c67bc": {
+  "status": "done",
+  "tickets": {
+   "Workshop Pass": "ok"
+  },
+  "name": "SUSHI Workshop",
+  "city": "Mumbai"
+ },
+ "6acca75901d30a0e28623b1b": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Pause to find Your Hue",
+  "city": "Mumbai"
+ },
+ "6acd2630cc2d0d1a99c9be90": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok",
+   "MALE ENTRY": "ok"
+  },
+  "name": "CHITRAHAAR NIGHT",
+  "city": "Mumbai"
+ },
+ "6acc038ee836664eaa70f7f1": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok"
+  },
+  "name": "Bollywood Hangover",
+  "city": "Mumbai"
+ },
+ "6acc038de836664eaa70f76f": {
+  "status": "done",
+  "tickets": {
+   "FEMALE": "ok",
+   "Male": "ok",
+   "Female": "ok"
+  },
+  "name": "CLASSICS ONLY (RETRO BOLLYWOOD EDITION",
+  "city": "Mumbai"
+ },
+ "6ac547269970783a21dd55f7": {
+  "status": "done",
+  "tickets": {
+   "KIDS (5-12 YRS)": "ok",
+   "MALE/FEMALE (13 YRS & ABOVE)": "ok"
+  },
+  "name": "DISCO DANDIYA 2.0",
+  "city": "Mumbai"
+ },
+ "6ac9158cb96039709d2f32e9": {
+  "status": "done",
+  "tickets": {
+   "KIDS (5-12 YRS)": "ok",
+   "MALE/FEMALE (13 YRS & ABOVE)": "ok"
+  },
+  "name": "DISCO DANDIYA FEAT DJ CHETAN",
+  "city": "Mumbai"
+ },
+ "6acc038ee836664eaa70f7fb": {
+  "status": "done",
+  "tickets": {
+   "Couple entry free": "ok",
+   "Male stags": "ok"
+  },
+  "name": "SUNDAY LIVE DT DEVESH",
+  "city": "Mumbai"
+ },
+ "6acc038ee836664eaa70f79f": {
+  "status": "done",
+  "tickets": {
+   "Female stag": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "Sunday Bollywood Karoke at All Saintsx",
+  "city": "Mumbai"
+ },
+ "6acc038ee836664eaa70f7b3": {
+  "status": "done",
+  "tickets": {
+   "Girls": "ok",
+   "Stags": "ok"
+  },
+  "name": "The throwback club",
+  "city": "Mumbai"
+ },
+ "6aa93863a840c43f091d4ac8": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRDS": "ok",
+   "GROUP OF 4 EARLY BIRDS": "ok"
+  },
+  "name": "Trapculture x Welupt Bass Essence Mumbai edition",
+  "city": "Mumbai"
+ },
+ "6acbe743e836664eaa70f11d": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok"
+  },
+  "name": "Experience Jazz with Jaffery Sequeira at Baroke",
+  "city": "Mumbai"
+ },
+ "6acbfc83e836664eaa70f63d": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Afrobeat Sunday",
+  "city": "Mumbai"
+ },
+ "6ac0b2d5c281de53502fa3ea": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Anupam Unplugged at Bora Bora Bandra",
+  "city": "Mumbai"
+ },
+ "6ac4e17a9970783a21dd11ac": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Pass - Early Bird": "ok",
+   "Couple Entry Pass -Early Bird": "ok"
+  },
+  "name": "Armina live in Mumbai - Belmarose",
+  "city": "Mumbai"
+ },
+ "6acc1193e836664eaa70fbaa": {
+  "status": "done",
+  "tickets": {
+   "Girls": "ok"
+  },
+  "name": "Hot girls love techno ft. Rabia",
+  "city": "Mumbai"
+ },
+ "6acc0fa8e836664eaa70fb6c": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok",
+   "Male": "ok",
+   "Female": "ok"
+  },
+  "name": "Mercii Presents OFF Duty FT: SWRN & DARSHAN",
+  "city": "Mumbai"
+ },
+ "6acd55d1cc2d0d1a99c9d5d5": {
+  "status": "done",
+  "tickets": {
+   "entry": "ok"
+  },
+  "name": "Karaoke Session ft. Mumbai Karaoke at The Stables",
+  "city": "Mumbai"
+ },
+ "6acd4dedcc2d0d1a99c9d4a0": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Boombastic Karaoke With Halffry Karaoke",
+  "city": "Mumbai"
+ },
+ "6acd55d1cc2d0d1a99c9d5dc": {
+  "status": "done",
+  "tickets": {
+   "Entry for 1": "ok"
+  },
+  "name": "Monday Mehfil ft. Shivraj bhul atThe Stables",
+  "city": "Mumbai"
+ },
+ "6acdf6b0c388f702c7fdb20e": {
+  "status": "done",
+  "tickets": {
+   "Guest Child": "ok",
+   "Guest Adult": "ok"
+  },
+  "name": "The Acres Club Holi Bash",
+  "city": "Mumbai"
+ },
+ "6ace671fc0147867784a9e3a": {
+  "status": "skipped_not_open",
+  "tickets": {},
+  "name": "Velvet Miles Society - Running Club",
+  "city": "Mumbai"
+ },
+ "6ac22ac15245393f005c7a4f": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok"
+  },
+  "name": "Stranger's Dinner - After8",
+  "city": "Mumbai"
+ },
+ "6accdb4ab887a94c8fb59ba6": {
+  "status": "done",
+  "tickets": {
+   "House #52": "ok"
+  },
+  "name": "21ST OCT | HOUSE #52 | MOZEZ | NOT A DJ | ZACO | KHAR SOCIAL",
+  "city": "Mumbai"
+ },
+ "6ac1e3524c4b776dbac76380": {
+  "status": "done",
+  "tickets": {
+   "Workshop + Social — 1 Person": "ok",
+   "Workshop + Social — Couple": "ok"
+  },
+  "name": "Latin Twist Wednesdays At Belmarose Hotel Sahara Star– Salsa, Bachata & Kizomba",
+  "city": "Mumbai"
+ },
+ "6ac3b42c87e07d3dfec0e105": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "AFTER HOURS, BUT MAKE IT LOUD.",
+  "city": "Mumbai"
+ },
+ "6ac12ac3aba30b193e3252a9": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Female": "ok",
+   "Phase 1 Group of 4": "ok"
+  },
+  "name": "The Biggest NE Night (MUMBAI)",
+  "city": "Mumbai"
+ },
+ "6acdcc5bcc2d0d1a99c9fcf3": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "VDJ CHANDRA IS HERE TO CTRL YOUR NIGHT!",
+  "city": "Mumbai"
+ },
+ "6ac63662ac049359683527c5": {
+  "status": "done",
+  "tickets": {
+   "Divya": "ok",
+   "Premium Bhakti": "ok"
+  },
+  "name": "Bhajan Jamming",
+  "city": "Mumbai"
+ },
+ "6ace454cc0147867784a55d3": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Chandra After Dark at TAP Andheri",
+  "city": "Mumbai"
+ },
+ "6ac4e68e9970783a21dd147b": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "OLD SONGS. NEW NIGHT Ft VDJ PRASHANT",
+  "city": "Mumbai"
+ },
+ "6acb77a4364a67698d0288d2": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "Simone Zino live in Mumbai",
+  "city": "Mumbai"
+ },
+ "6accbdd57a00712f53176704": {
+  "status": "done",
+  "tickets": {
+   "SGAMO | ALL NIGHT LONG": "ok"
+  },
+  "name": "23RD OCT | ALL NIGHT LONG | SGAMO | KHAR SOCIAL",
+  "city": "Mumbai"
+ },
+ "6acd1efccc2d0d1a99c9b5b0": {
+  "status": "done",
+  "tickets": {
+   "Early birds": "ok"
+  },
+  "name": "Counter Culture ft. Ankytrixx + More",
+  "city": "Mumbai"
+ },
+ "6acdd47cf5c9385cb5008ec3": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "ARUSH IS HERE TO RUIN YOUR PLAYLIST STANDARDS",
+  "city": "Mumbai"
+ },
+ "6ac4f6be9970783a21dd1d87": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Bolly Fusion Fridays ft. DJ Sumit & DJ Tushar",
+  "city": "Mumbai"
+ },
+ "6ac89a52a33b784322bd7a93": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "DESI BEATS. ZERO CHILL.",
+  "city": "Mumbai"
+ },
+ "6ac503ff9970783a21dd2556": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "PRE-HALLOWEEN ROCK NIGHT FT. MH 43",
+  "city": "Mumbai"
+ },
+ "6ac506ee9970783a21dd289c": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "SIDHARTH IS TAKING OVER BORA BORA MIDC",
+  "city": "Mumbai"
+ },
+ "6ac632521a329d4bccbc4362": {
+  "status": "done",
+  "tickets": {
+   "FEMALE": "ok",
+   "MALE": "ok"
+  },
+  "name": "FRIDAY BLOCKBUSTER",
+  "city": "Mumbai"
+ },
+ "6ac7aebd34ed620ce8a9e9fc": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok"
+  },
+  "name": "One Night with BHAI",
+  "city": "Mumbai"
+ },
+ "6ac0d7c8d1306b02cf368dde": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "NEON NIGHTS",
+  "city": "Mumbai"
+ },
+ "6aca0d07e503ee086a76aa8a": {
+  "status": "done",
+  "tickets": {
+   "Female Ticket": "ok",
+   "Male Ticket": "ok"
+  },
+  "name": "Stephan Jolk:- Koishii Edition",
+  "city": "Mumbai"
+ },
+ "6ac67d56c0431c6816d32186": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRDS": "ok"
+  },
+  "name": "Spill The Sauce X Sync Room",
+  "city": "Mumbai"
+ },
+ "6ace8d71c0147867784aca07": {
+  "status": "done",
+  "tickets": {
+   "General (standing)": "ok",
+   "VIP (Table seating)": "ok"
+  },
+  "name": "Sufi Jamming (Followed by After party)",
+  "city": "Mumbai"
+ },
+ "6aafc5a0df46593fe22c03da": {
+  "status": "done",
+  "tickets": {
+   "THE GRIND | EVERY SATURDAY | W / DJ ISHANI & BOBKAT": "ok"
+  },
+  "name": "24TH OCT | THE GRIND | DJ ISHANI + BOBKAT | KHAR SOCIAL",
+  "city": "Mumbai"
+ },
+ "6ac908453ffabf38c3706553": {
+  "status": "done",
+  "tickets": {
+   "GUEST LIST": "ok",
+   "FEMALE PASS": "ok",
+   "VVIP TABLE": "ok"
+  },
+  "name": "ARABIC NIGHT",
+  "city": "Mumbai"
+ },
+ "6ac65badc0431c6816d309f2": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "BANDRA, ABHIJEET IS LIVE!",
+  "city": "Mumbai"
+ },
+ "6acdd906f5c9385cb5009465": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "BIG BANG ENERGY FT. DJ MISHI",
+  "city": "Mumbai"
+ },
+ "6ac659d8c0431c6816d3087f": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "DJ SAM TAKES OVER BORA BORA BANDRA",
+  "city": "Mumbai"
+ },
+ "6ac7382fc0431c6816d34f0e": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "SATURDAY, BUT MAKE IT KYZER.",
+  "city": "Mumbai"
+ },
+ "6ac4c8d845c8ae4f0c28028a": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 | Female": "ok",
+   "Phase 1 | Male Group of 3": "ok"
+  },
+  "name": "Bolly Afro ft DJ Chetas",
+  "city": "Mumbai"
+ },
+ "6aab34ac4ca54e5662a948f9": {
+  "status": "done",
+  "tickets": {
+   "FEMALE FULL COVER": "ok",
+   "MALE FULL COVER": "ok"
+  },
+  "name": "EPITOME PRESENTS - AL RAFAELO LIVE",
+  "city": "Mumbai"
+ },
+ "6acdee63f5c9385cb500bc90": {
+  "status": "done",
+  "tickets": {
+   "Female Early Bird": "ok",
+   "Couple Early Bird": "ok"
+  },
+  "name": "Stella Nights ft Val",
+  "city": "Mumbai"
+ },
+ "6a9ab51aa1974f3d8ed23dbe": {
+  "status": "done",
+  "tickets": {
+   "Entry": "ok",
+   "Full Cover": "ok"
+  },
+  "name": "Padel By The Bay : Sundown Affair 2.0",
+  "city": "Mumbai"
+ },
+ "6ac3f02645c8ae4f0c27ccb9": {
+  "status": "done",
+  "tickets": {
+   "REGULAR TICKET": "ok"
+  },
+  "name": "MINUTE TO WIN IT X CLASSIC HOUSIE",
+  "city": "Mumbai"
+ },
+ "6abe07f0a8de710eda913a73": {
+  "status": "done",
+  "tickets": {
+   "Entry Ticket for 1 Person": "ok",
+   "Entry Ticket for 4 People": "ok"
+  },
+  "name": "LITJAM Mumbai: A Live Music Jamming Show",
+  "city": "Mumbai"
+ },
+ "6ac76b1a76fb2d425241f41d": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 - Entry For One": "ok",
+   "Spooky Gang of Five": "ok"
+  },
+  "name": "Spooky Sanskari",
+  "city": "Mumbai"
+ },
+ "6ac22b925245393f005c7b09": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok"
+  },
+  "name": "Stranger's Dinner - After8",
+  "city": "Mumbai"
+ },
+ "6ab38a4c8cfa4015f34af055": {
+  "status": "done",
+  "tickets": {
+   "SUPER EARLY BIRDS": "ok"
+  },
+  "name": "GROOVESESH FT. LPV",
+  "city": "Mumbai"
+ },
+ "6aba386e4ea1bd3230474363": {
+  "status": "done",
+  "tickets": {
+   "ticket for 1": "ok",
+   "Ticket for 4": "ok"
+  },
+  "name": "Jamming Night",
+  "city": "Mumbai"
+ },
+ "6aba387e4ea1bd3230474373": {
+  "status": "done",
+  "tickets": {
+   "ticket for 1": "ok",
+   "Ticket for 4": "ok"
+  },
+  "name": "Jamming Night",
+  "city": "Mumbai"
+ },
+ "6acd140fcc2d0d1a99c9a5ec": {
+  "status": "done",
+  "tickets": {
+   "Single": "ok",
+   "Couple": "ok"
+  },
+  "name": "Salsa Improver, Intermediate Classes | Khar West, Mumbai",
+  "city": "Mumbai"
+ },
+ "6ac9017a3ffabf38c3705db6": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "AARUSH ON THE MIC, BANDRA ON THE VIBE",
+  "city": "Mumbai"
+ },
+ "6ac4c55e45c8ae4f0c280116": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couples": "ok"
+  },
+  "name": "NUSHA",
+  "city": "Mumbai"
+ },
+ "6ace3414f8a84d4a536a5b7e": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "PR:04 Halloween",
+  "city": "Mumbai"
+ },
+ "6ab66ba31c82fe5836e12bb2": {
+  "status": "done",
+  "tickets": {
+   "Party Only": "ok",
+   "Party and Workshop - Couple": "ok"
+  },
+  "name": "Latin Twist Halloween Night – Salsa, Bachata & Kizomba in Mumbai",
+  "city": "Mumbai"
+ },
+ "6ac8cb699ca13028a48d4eec": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Sufi Night ft. Faiz Rizvi | Bora Bora MIDC",
+  "city": "Mumbai"
+ },
+ "6acdf3b48469757d796c0551": {
+  "status": "done",
+  "tickets": {
+   "Early Bird - Female": "ok",
+   "Early Bird : Couple": "ok"
+  },
+  "name": "The Haunted Wednesday Ft - Minus Music",
+  "city": "Mumbai"
+ },
+ "6ac9f54b8179996c080e66b5": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok"
+  },
+  "name": "Vamp and Amp Halloween Live Music Night",
+  "city": "Mumbai"
+ },
+ "6acc95dd01d30a0e286226c2": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "Halloween Special Ft. Yara | Mumbai",
+  "city": "Mumbai"
+ },
+ "6ace091ff6460211e26b35d4": {
+  "status": "done",
+  "tickets": {
+   "Early Bird : Female": "ok",
+   "Early Bird : Couple": "ok"
+  },
+  "name": "House of Jokers ( Bar Banks Official Halloween Party)  - Ft AMARE",
+  "city": "Mumbai"
+ },
+ "6acde637f5c9385cb500a7c8": {
+  "status": "done",
+  "tickets": {
+   "Early birds :- Female": "ok",
+   "GROUP OF 5": "ok"
+  },
+  "name": "MA FAIZA AT KITTYSU MUMBAI",
+  "city": "Mumbai"
+ },
+ "6ac78837dad07b69c637ae29": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "NIGHTMARE MODE: HALLOWEEN SPECIAL",
+  "city": "Mumbai"
+ },
+ "6ac796e6b00b0a725810defe": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 | Female": "ok",
+   "Phase 1 | Male Stag group of 3": "ok"
+  },
+  "name": "Commune Circus ft Pro Bros | Lower Parel",
+  "city": "Mumbai"
+ },
+ "6acd2e8dcc2d0d1a99c9c48e": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "HOUSE OF THE DEAD FEAT. AQEEL & FIZA",
+  "city": "Mumbai"
+ },
+ "6acc9d4101d30a0e28622ed0": {
+  "status": "done",
+  "tickets": {
+   "Females": "ok",
+   "Female - Early bird": "ok",
+   "Stags": "ok"
+  },
+  "name": "House of the Dead Ft. Aqeel x Fiza Ali (Halloween Day 1)",
+  "city": "Mumbai"
+ },
+ "6abe4256969e9b6ca5d0c996": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok",
+   "Male": "ok",
+   "Female": "ok"
+  },
+  "name": "Mercii Presents NIGHT OF SIN FT: JASMIN WALIA",
+  "city": "Mumbai"
+ },
+ "6ac11e12aba30b193e3246ff": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Pre-Halloween Night",
+  "city": "Mumbai"
+ },
+ "6aa29da1bbc23e04b145af30": {
+  "status": "done",
+  "tickets": {
+   "Festival pass - Student's full scene set": "ok",
+   "Festival Pass - Group of 4 Full Bold Scene": "ok"
+  },
+  "name": "Aaj Ka Scene",
+  "city": "Mumbai"
+ },
+ "6a9542ba5438776b317aa833": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "HELLOWEEN FESTIVAL",
+  "city": "Mumbai"
+ },
+ "6ac043efae54635bb0457cc3": {
+  "status": "done",
+  "tickets": {
+   "Free female tickets": "ok",
+   "Female early bird ticket": "ok",
+   "VIP table": "ok"
+  },
+  "name": "Halloween strangers single mixer",
+  "city": "Mumbai"
+ },
+ "6ace2c63f8a84d4a536a4843": {
+  "status": "done",
+  "tickets": {
+   "Early bird": "ok"
+  },
+  "name": "Mehfil :The Haunted jam spot",
+  "city": "Mumbai"
+ },
+ "6abbe945d7b20045d769ec2e": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Test Name",
+  "city": "Mumbai"
+ },
+ "6aafc5b4df46593fe22c03e7": {
+  "status": "done",
+  "tickets": {
+   "THE GRIND | EVERY SATURDAY | W / DJ ISHANI & BOBKAT": "ok"
+  },
+  "name": "31ST OCT | THE GRIND | DJ ISHANI + BOBKAT | KHAR SOCIAL",
+  "city": "Mumbai"
+ },
+ "6ac2224b2510bb312d72d9d6": {
+  "status": "done",
+  "tickets": {
+   "Early Bats": "ok"
+  },
+  "name": "Autopsy: Halloween Special By Rave Society",
+  "city": "Mumbai"
+ },
+ "6ac7d06d34ed620ce8aa09a5": {
+  "status": "done",
+  "tickets": {
+   "female entry": "ok",
+   "male entry": "ok"
+  },
+  "name": "Friends You Haven’t Met Yet - BYOB",
+  "city": "Mumbai"
+ },
+ "6ace0d56f6460211e26b3d52": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "Bandra, Beats & Boo-ra Bora",
+  "city": "Mumbai"
+ },
+ "6accda73b887a94c8fb59a5a": {
+  "status": "done",
+  "tickets": {
+   "female Stag": "ok",
+   "Couch Table": "ok"
+  },
+  "name": "MIDNIGHT RITUALS Ft. Manan | Aadikted | Alia",
+  "city": "Mumbai"
+ },
+ "6ace3fa7c0147867784a4871": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "No Tricks, Just Bangers ft. Sumit",
+  "city": "Mumbai"
+ },
+ "6ac8f21c3ffabf38c3704dd2": {
+  "status": "done",
+  "tickets": {
+   "Test": "ok",
+   "Tets 2": "ok"
+  },
+  "name": "TEST",
+  "city": "Mumbai"
+ },
+ "6ac88feda33b784322bd7267": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "THE HAUNTING HOUR FT. DJ MANNAT",
+  "city": "Mumbai"
+ },
+ "6ace39d5c0147867784a3218": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Cover": "ok",
+   "Couple Entry Cover": "ok"
+  },
+  "name": "THIS HALLOWEEN, THE NIGHT HAS A NEW SPELL!",
+  "city": "Mumbai"
+ },
+ "6ab531f9d2d2934b0baf1b55": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 : Female": "ok",
+   "Phase 1 : Male": "ok"
+  },
+  "name": "The Haunting of Bar Bank ( Halloween Special )",
+  "city": "Mumbai"
+ },
+ "6ac65d92c0431c6816d30b5f": {
+  "status": "done",
+  "tickets": {
+   "Couple Ticket": "ok"
+  },
+  "name": "Afterall It’s Halloween",
+  "city": "Mumbai"
+ },
+ "6acd2f55cc2d0d1a99c9c536": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "HOUSE OF THE DEAD FEAT. SUKETU",
+  "city": "Mumbai"
+ },
+ "6acceafdb887a94c8fb5b65e": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "Halloween 26' - AFTERLIFE - Night of the Eclipse - at Luna Et Sol",
+  "city": "Mumbai"
+ },
+ "6abb87df16517e18a75a2a87": {
+  "status": "done",
+  "tickets": {
+   "Female Stag": "ok",
+   "Couple": "ok"
+  },
+  "name": "Halloween Bang ft Tej",
+  "city": "Mumbai"
+ },
+ "6ac11ef3aba30b193e3247f2": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Halloween Night",
+  "city": "Mumbai"
+ },
+ "6acc9f8801d30a0e2862318f": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Female - Early bird": "ok",
+   "Stags": "ok"
+  },
+  "name": "House Of The Dead Ft. Suketu | 18 East (Halloween day2)",
+  "city": "Mumbai"
+ },
+ "6abe43b3058086705f378bad": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Male": "ok"
+  },
+  "name": "Mercii Presents THE HAUNT (Halloween Night) FT: RAJADHI",
+  "city": "Mumbai"
+ },
+ "6abcb47dd7b20045d76a1db0": {
+  "status": "done",
+  "tickets": {
+   "Female guestlist": "ok",
+   "Female early bird": "ok",
+   "Male stag early bird": "ok"
+  },
+  "name": "Miss me ? halloween edition",
+  "city": "Mumbai"
+ },
+ "6ace1419f6460211e26b4d0a": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "Red room ft Dhruv Bhandari & Tanish |  Commmune Juhu | Halloween edition",
+  "city": "Mumbai"
+ },
+ "6accdfcab887a94c8fb5a499": {
+  "status": "done",
+  "tickets": {
+   "Standing Table": "ok",
+   "Couch Table": "ok"
+  },
+  "name": "Afterall It's Halloween Ft. AFTERALL",
+  "city": "Mumbai"
+ },
+ "6ab259d67f087c1bc7b752f5": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok"
+  },
+  "name": "After8 - Barroom Sessions",
+  "city": "Mumbai"
+ },
+ "6ac8bf1e65de177bdd5a79d4": {
+  "status": "done",
+  "tickets": {
+   "Audience Pass for 1": "ok",
+   "Performer Pass (+1 Audience)": "ok"
+  },
+  "name": "LIT-MIC: Mumbai Open Mic | Poetry, Music, Comedy, Storytelling | Edition 24",
+  "city": "Mumbai"
+ },
+ "6ace9132c0147867784acda1": {
+  "status": "done",
+  "tickets": {
+   "General (standing)": "ok",
+   "VIP (Table seating)": "ok"
+  },
+  "name": "Sundowner BHAJAN JAMMING-The festive Edition!",
+  "city": "Mumbai"
+ },
+ "6accbaad7a00712f53176235": {
+  "status": "done",
+  "tickets": {
+   "Females": "ok",
+   "Females - Early Bird": "ok",
+   "Stags": "ok"
+  },
+  "name": "Almost Human (Halloween Day 3)",
+  "city": "Mumbai"
+ },
+ "6abe45594c08d673457c7201": {
+  "status": "done",
+  "tickets": {
+   "Early Bird : Female": "ok",
+   "Early Bird : Couple": "ok"
+  },
+  "name": "The Diwali Dhamaka ( Bar Banks Offical Diwali Party)",
+  "city": "Mumbai"
+ },
+ "6aa247f53185d70a62c669ac": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRDS": "ok"
+  },
+  "name": "AFTRWRLD",
+  "city": "Mumbai"
+ },
+ "6ac8d70b6d1c1634c7d6ec6f": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "Early bird group of 4": "ok"
+  },
+  "name": "ANYMA AFTR -MUMBAI",
+  "city": "Mumbai"
+ },
+ "69f1bca57c0b5b3f4da9deae": {
+  "status": "done",
+  "tickets": {
+   "PHASE 1": "ok"
+  },
+  "name": "AFTRWRLD",
+  "city": "Mumbai"
+ },
+ "6a2a9d907b90871d222387ee": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "VIP": "ok"
+  },
+  "name": "AFTER AEDEN Feat. ZealX",
+  "city": "Mumbai"
+ },
+ "6ac633d6ac04935968352660": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 (Early Bird)": "ok"
+  },
+  "name": "SoulScape By Teej",
+  "city": "Mumbai"
+ },
+ "6ac2d2801879f967aad97171": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "Glow With The Flow",
+  "city": "Mumbai"
+ },
+ "6ace5a83c0147867784a84c3": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok"
+  },
+  "name": "UNDERHOUSE PRESENTS PHILIPPA PACHO",
+  "city": "Mumbai"
+ },
+ "6a4a28cb7382a20a7971626b": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "VIP": "ok"
+  },
+  "name": "Fred again.. आफ्टर्स ft. ZealX",
+  "city": "Mumbai"
+ },
+ "6a3d12ec110ade11cb1e1b77": {
+  "status": "done",
+  "tickets": {
+   "General: Phase 1": "ok"
+  },
+  "name": "Natte Visstick Mumbai",
+  "city": "Mumbai"
+ },
+ "6a3a6df3ab5557326b5a1f72": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "Table for 5": "ok"
+  },
+  "name": "Fred Again.. आफ्टर्स ft. ZealX",
+  "city": "Mumbai"
+ },
+ "6ac540439970783a21dd5273": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Silver : Female": "ok",
+   "Early Bird Gold : Couple": "ok"
+  },
+  "name": "The Final Countdown - Mumbai's Biggest New Years Eve",
+  "city": "Mumbai"
+ },
+ "6a6a06eb7942061122b3e9b1": {
+  "status": "done",
+  "tickets": {
+   "DAY 4 KIDS PASS (5 TO 12 YEARS)": "ok",
+   "DAY 10 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 9 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 8 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 7 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 6 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 5 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 4 GROUP OF 10 PEOPLE": "ok"
+  },
+  "name": "Nagarbhavi Biggest Open Air Dhandiya - 2026",
+  "city": "Bengaluru"
+ },
+ "6aacd7514ca54e5662a9b322": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "NAVRANG SEASON 3 AT DND ARENA",
+  "city": "Bengaluru"
+ },
+ "6ac2ac741879f967aad96c8b": {
+  "status": "done",
+  "tickets": {
+   "Single Female": "ok",
+   "Couples": "ok"
+  },
+  "name": "Disco Dandiya Night - Budbee 104",
+  "city": "Bengaluru"
+ },
+ "6ac8b2aa65de177bdd5a6ff9": {
+  "status": "done",
+  "tickets": {
+   "Couple Cover": "ok"
+  },
+  "name": "Elite Tuesdays at Nolimmits Lounge",
+  "city": "Bengaluru"
+ },
+ "6a6a0fd57942061122b3ed62": {
+  "status": "done",
+  "tickets": {
+   "DAY 1 KIDS PASS (5 TO 12 YEARS)": "ok",
+   "DAY 5 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 4 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 3 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 2 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 1 GROUP OF 10 PEOPLE": "ok"
+  },
+  "name": "DANDIYA FOR All OPEN Air ICB MANYATA 2026",
+  "city": "Bengaluru"
+ },
+ "6a6a3935af0d264e1d0d703d": {
+  "status": "done",
+  "tickets": {
+   "DAY 1 KIDS PASS (5 TO 12 YEARS)": "ok",
+   "DAY 5 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 4 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 3 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 2 GROUP OF 10 PEOPLE": "not_on_page",
+   "DAY 1 GROUP OF 10 PEOPLE": "ok"
+  },
+  "name": "Bollywood Gujarati Disco Dandiya At Shift RoofTop",
+  "city": "Bengaluru"
+ },
+ "6a7f02684c46f9173256d9e6": {
+  "status": "done",
+  "tickets": {
+   "Kids": "ok",
+   "Female": "ok"
+  },
+  "name": "The Festive Fixx - Dandiya Nights",
+  "city": "Bengaluru"
+ },
+ "6ac90e29b96039709d2f2b59": {
+  "status": "done",
+  "tickets": {
+   "Couples Entry": "ok"
+  },
+  "name": "WEDNESDAY DISCO DANDIYA LADIES NIGHT AT RISM CLUB",
+  "city": "Bengaluru"
+ },
+ "6ac6bd6cc0431c6816d33b6f": {
+  "status": "done",
+  "tickets": {
+   "Wednesday Ladies night out": "ok"
+  },
+  "name": "Wednesday Ladies Night out",
+  "city": "Bengaluru"
+ },
+ "6acca72101d30a0e28623aba": {
+  "status": "done",
+  "tickets": {
+   "Regular Cover Charges": "ok"
+  },
+  "name": "Wednesday Regional Night Live at The Studs Sahakarnagar",
+  "city": "Bengaluru"
+ },
+ "6ac6b2dfc0431c6816d3393c": {
+  "status": "done",
+  "tickets": {
+   "RSVP": "ok"
+  },
+  "name": "Y2K Throwback party",
+  "city": "Bengaluru"
+ },
+ "6ac6b661c0431c6816d33a7d": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass - General Access": "ok"
+  },
+  "name": "After Dark Wednesday Night Ft Shiva Budha",
+  "city": "Bengaluru"
+ },
+ "6ac6b402c0431c6816d339bd": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "Bolly Budhwar | Ginza - Koramangala",
+  "city": "Bengaluru"
+ },
+ "6ac6b2dfc0431c6816d33946": {
+  "status": "done",
+  "tickets": {
+   "Stags": "ok"
+  },
+  "name": "Bollywood Budhuwar",
+  "city": "Bengaluru"
+ },
+ "6ac8b2c565de177bdd5a7032": {
+  "status": "done",
+  "tickets": {
+   "Couple Cover": "ok"
+  },
+  "name": "CANDY & QUEENS at Nolimmits Lounge",
+  "city": "Bengaluru"
+ },
+ "6accabfd01d30a0e286241a7": {
+  "status": "done",
+  "tickets": {
+   "Male": "ok"
+  },
+  "name": "Darkroom Xclusives Ft Almost Human & friends!",
+  "city": "Bengaluru"
+ },
+ "6acd4230cc2d0d1a99c9d19f": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "MISCHIEF CLUB Ft. DR. PRAKHAR",
+  "city": "Bengaluru"
+ },
+ "6ac6b661c0431c6816d33a61": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass - General Access": "ok"
+  },
+  "name": "Model & Infulencers Night - Budbee 104 Bar",
+  "city": "Bengaluru"
+ },
+ "6ac6b661c0431c6816d33a75": {
+  "status": "done",
+  "tickets": {
+   "GUEST LIST": "ok"
+  },
+  "name": "SOUTH SIDE CARNIVAL – THEME NIGHT",
+  "city": "Bengaluru"
+ },
+ "6ac6a15fc0431c6816d3347a": {
+  "status": "done",
+  "tickets": {
+   "Singles ticket": "ok"
+  },
+  "name": "Singles meetup",
+  "city": "Bengaluru"
+ },
+ "6acbd7b9e836664eaa70ea86": {
+  "status": "done",
+  "tickets": {
+   "Couples Entry": "ok"
+  },
+  "name": "WEDNESDAY DISCO DANDIYA LADIES NYT AT RISM CLUB",
+  "city": "Bengaluru"
+ },
+ "6ac75b9176fb2d425241e66d": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "Wednesday Ladies Night",
+  "city": "Bengaluru"
+ },
+ "6acd4ebccc2d0d1a99c9d4be": {
+  "status": "done",
+  "tickets": {
+   "FEMALE STAG": "ok"
+  },
+  "name": "MISCHIEF CLUB FT. DR. PRAKHAR",
+  "city": "Bengaluru"
+ },
+ "6ac4aeaf45c8ae4f0c27f3dc": {
+  "status": "done",
+  "tickets": {
+   "Solo Entry": "ok",
+   "Group of 3": "ok"
+  },
+  "name": "THE GARBA CIRCLE",
+  "city": "Bengaluru"
+ },
+ "6accf246b887a94c8fb5c43e": {
+  "status": "done",
+  "tickets": {
+   "STAG FANPIT": "ok"
+  },
+  "name": "BADDIES TAKE THURSDAY'S OFF LIVE AT SUNBURN UNION",
+  "city": "Bengaluru"
+ },
+ "6ac67556c0431c6816d31bb1": {
+  "status": "done",
+  "tickets": {
+   "Kids Ticket | 15th October": "ok",
+   "Early Bird Group of 5 | 19th October": "ok"
+  },
+  "name": "Garba & Bolly Dandiya Dhamaka at Palace Grounds",
+  "city": "Bengaluru"
+ },
+ "6ac92c32b96039709d2f4f0a": {
+  "status": "done",
+  "tickets": {
+   "Pass for 1": "ok"
+  },
+  "name": "90s Nostalgia – Old School Beats",
+  "city": "Bengaluru"
+ },
+ "6ac8045ba33b784322bd5217": {
+  "status": "done",
+  "tickets": {
+   "Stags": "ok"
+  },
+  "name": "ANDAAZ NIGHTS",
+  "city": "Bengaluru"
+ },
+ "6ac8b2f565de177bdd5a7074": {
+  "status": "done",
+  "tickets": {
+   "Couple Cover": "ok"
+  },
+  "name": "BOLLYVERSE FT. SAVANTH",
+  "city": "Bengaluru"
+ },
+ "6ac807e0a33b784322bd52cc": {
+  "status": "done",
+  "tickets": {
+   "BOLLYWOOD THURSDAY": "ok"
+  },
+  "name": "BOLLYWOOD THURSDAY",
+  "city": "Bengaluru"
+ },
+ "6ace8830c0147867784ac746": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "KAROKE THURSDAY",
+  "city": "Bengaluru"
+ },
+ "6ac92850b96039709d2f4b44": {
+  "status": "done",
+  "tickets": {
+   "Pass for 1": "ok"
+  },
+  "name": "Karaoke Night at Underdoggs Hebbal",
+  "city": "Bengaluru"
+ },
+ "6ac807e0a33b784322bd52c2": {
+  "status": "done",
+  "tickets": {
+   "EXCLUSIVE GUESTLIST": "ok"
+  },
+  "name": "RHYTHMS OF TECHNO",
+  "city": "Bengaluru"
+ },
+ "6ac7f9c9a33b784322bd4ea1": {
+  "status": "done",
+  "tickets": {
+   "Stags": "ok"
+  },
+  "name": "Tashan Thursday",
+  "city": "Bengaluru"
+ },
+ "6ac8058aa33b784322bd5255": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok"
+  },
+  "name": "Unhinged Thursday | HOD Club - Koramangala",
+  "city": "Bengaluru"
+ },
+ "6ac8045ba33b784322bd5222": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok"
+  },
+  "name": "House Party Pls",
+  "city": "Bengaluru"
+ },
+ "6ace518cc0147867784a6fcc": {
+  "status": "done",
+  "tickets": {
+   "COUPLES": "ok"
+  },
+  "name": "RANGEELO FT. SUKHBIR.",
+  "city": "Bengaluru"
+ },
+ "6abc776bd7b20045d76a0b3c": {
+  "status": "done",
+  "tickets": {
+   "16th Oct - Female": "ok",
+   "16th Oct - Group of 6": "ok"
+  },
+  "name": "Rangilo 2026 - The Grand Dandiya & Garba Festival",
+  "city": "Bengaluru"
+ },
+ "6a859cf513fdf17d42717aa1": {
+  "status": "done",
+  "tickets": {
+   "Kids": "ok",
+   "Group of 6": "ok"
+  },
+  "name": "Whitefield's Biggest Dandiya Utsav 2026",
+  "city": "Bengaluru"
+ },
+ "6a79779ce678b6741aab320b": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Anybody Can Dandiya 6.0 - HSR Layout",
+  "city": "Bengaluru"
+ },
+ "6a797865e678b6741aab3245": {
+  "status": "done",
+  "tickets": {
+   "Day 1 - Early Bird - Kids": "ok",
+   "Day 2 - Phase 2 - Group of 4 VIP": "not_on_page",
+   "Day 1 - Phase 1 - Group of 4 - VIP": "ok"
+  },
+  "name": "Anybody Can Dandiya 6.0 - Palace Ground",
+  "city": "Bengaluru"
+ },
+ "6aba41ae4ea1bd32304746e9": {
+  "status": "done",
+  "tickets": {
+   "KIDS BELOW 12 YEARS": "ok",
+   "GROUP OF 10 ENTRY PASS": "ok"
+  },
+  "name": "Bengaluru's Biggest Dandiya Celebration 2026",
+  "city": "Bengaluru"
+ },
+ "6aba3fa74ea1bd3230474628": {
+  "status": "done",
+  "tickets": {
+   "KIDS BELOW 12 YEARS": "ok",
+   "GROUP OF 10 ENTRY PASS": "ok"
+  },
+  "name": "Blah bla X at Mall of Asia Present Dandiya Utsav",
+  "city": "Bengaluru"
+ },
+ "6ace116ef6460211e26b47ff": {
+  "status": "done",
+  "tickets": {
+   "Early Bird - Ladies Pass": "ok",
+   "Group of 10": "ok"
+  },
+  "name": "Dil Se Dandiya - 01",
+  "city": "Bengaluru"
+ },
+ "6ac618312eeda92e3d4ead72": {
+  "status": "done",
+  "tickets": {
+   "16 Oct | Single Female | Entry": "ok",
+   "18 Oct | Couple | Entry": "ok"
+  },
+  "name": "Dil Se Dandiya 2026",
+  "city": "Bengaluru"
+ },
+ "6ac772a376fb2d425242001b": {
+  "status": "done",
+  "tickets": {
+   "16-GA- FEMALE": "ok",
+   "5DAYS PASS": "ok"
+  },
+  "name": "MEGA DANDIYOTSAV",
+  "city": "Bengaluru"
+ },
+ "6aba128cb5cd0f5d478e2b68": {
+  "status": "done",
+  "tickets": {
+   "KIDS BELOW 12 YEARS": "ok",
+   "Group of 10 Pax": "ok"
+  },
+  "name": "Whitefield Biggest & Premium Dandiya Night 2026",
+  "city": "Bengaluru"
+ },
+ "6ace13d1f6460211e26b4c6e": {
+  "status": "done",
+  "tickets": {
+   "Male": "ok"
+  },
+  "name": "Bass Baraat at Cavore (Dandiya)",
+  "city": "Bengaluru"
+ },
+ "6aa92744a840c43f091d4762": {
+  "status": "done",
+  "tickets": {
+   "PHASE 1": "ok",
+   "Group of 4": "ok"
+  },
+  "name": "Bass Essence vol.11",
+  "city": "Bengaluru"
+ },
+ "6ace1b32b7ac44321c0e17d5": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD FEMALE": "ok",
+   "Corporate/College (20 guests)": "ok"
+  },
+  "name": "DANDIYA UTSAV",
+  "city": "Bengaluru"
+ },
+ "6ab63bbe4f095b27cb4ceabe": {
+  "status": "done",
+  "tickets": {
+   "GA STAG": "ok"
+  },
+  "name": "MADMEN LIVE AT SUNBURN UNION",
+  "city": "Bengaluru"
+ },
+ "6abe5491d43a5d7e172e6fb9": {
+  "status": "done",
+  "tickets": {
+   "Single Pass": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "Navratri Dandiya Utsav - Happy Brew",
+  "city": "Bengaluru"
+ },
+ "6ace266bf8a84d4a536a3a03": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Female": "ok",
+   "Corporate/College (20 guests)": "ok"
+  },
+  "name": "RANG RAAS",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67a9": {
+  "status": "done",
+  "tickets": {
+   "Free Ladies Entry": "ok"
+  },
+  "name": "XL Fridays",
+  "city": "Bengaluru"
+ },
+ "6ac95998b96039709d2f682a": {
+  "status": "done",
+  "tickets": {
+   "Guest List": "ok"
+  },
+  "name": "A SUPER FRIDAY NIGHTS",
+  "city": "Bengaluru"
+ },
+ "6ace88d9c0147867784ac7ba": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "BOLLYWOOD NIGHT-FRIDAY",
+  "city": "Bengaluru"
+ },
+ "6ac96060b96039709d2f6a58": {
+  "status": "done",
+  "tickets": {
+   "Entry for one person": "ok"
+  },
+  "name": "Bangalore Pub Crawl",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67ef": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "Big Bolly-Punjabi Night at Badmaash koramnagala",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67f8": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Big Bollywood Friday Nakhra Night",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67bf": {
+  "status": "done",
+  "tickets": {
+   "Single Stag": "ok"
+  },
+  "name": "Big Friday night at BADMAASH Sarjapur",
+  "city": "Bengaluru"
+ },
+ "6ac92e51b96039709d2f50a1": {
+  "status": "done",
+  "tickets": {
+   "Pass for 1": "ok"
+  },
+  "name": "Bollywood Night ft. DJ Praxx",
+  "city": "Bengaluru"
+ },
+ "6abcdcd65279502811e67e1c": {
+  "status": "done",
+  "tickets": {
+   "Single Female": "ok",
+   "Single Stag": "ok"
+  },
+  "name": "Dandiya Arena",
+  "city": "Bengaluru"
+ },
+ "6aba91d84572a438f5be0b3a": {
+  "status": "done",
+  "tickets": {
+   "Couple Guest list": "ok"
+  },
+  "name": "Dandiya Night | Friday | Flo Church Street",
+  "city": "Bengaluru"
+ },
+ "6acc9b7801d30a0e28622cdb": {
+  "status": "done",
+  "tickets": {
+   "Ladies Entry Pass Conformatiomn": "ok"
+  },
+  "name": "Desi Disco Garba Vol:07",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67ca": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Fantasy Friday Ladies Night",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f680d": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Fantasy Friday Ladies Night",
+  "city": "Bengaluru"
+ },
+ "6ac9605fb96039709d2f69bd": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Fashion Friday Bollywood Night",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67e3": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Fashion Friday Bollywood Night- Budbee 104 Kormangala",
+  "city": "Bengaluru"
+ },
+ "6ac95252b96039709d2f662b": {
+  "status": "done",
+  "tickets": {
+   "STAG- Group stags": "ok"
+  },
+  "name": "Friday Nakhra Night at Badmaash Kormangala",
+  "city": "Bengaluru"
+ },
+ "6ac8b34365de177bdd5a70c3": {
+  "status": "done",
+  "tickets": {
+   "Couple Cover": "ok"
+  },
+  "name": "GLOW IN THE DARK FT. DJ HARSH BHUTANI",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f6802": {
+  "status": "done",
+  "tickets": {
+   "Stags": "ok"
+  },
+  "name": "HIGHNOTES FRIDAY - KARAOKE NIGHT",
+  "city": "Bengaluru"
+ },
+ "6acb6838e503ee086a77aa08": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "Q-araoke Fundraiser",
+  "city": "Bengaluru"
+ },
+ "6accdafab887a94c8fb59b37": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "RASA RHYTHM Ft. VIRAT MUNJAL",
+  "city": "Bengaluru"
+ },
+ "6acdd8d3f5c9385cb500942c": {
+  "status": "done",
+  "tickets": {
+   "Couples [Free Entry]": "ok"
+  },
+  "name": "Rangeelo - THE GREAT DESI MELA",
+  "city": "Bengaluru"
+ },
+ "6ac4961345c8ae4f0c27e51d": {
+  "status": "done",
+  "tickets": {
+   "Female Rsvp": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "Reyhaa Live At Mirage",
+  "city": "Bengaluru"
+ },
+ "6ace2a5bf8a84d4a536a4363": {
+  "status": "done",
+  "tickets": {
+   "FEMALE PASS": "ok"
+  },
+  "name": "SEQU3L Live at PANGEO // FRIDAY",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67d6": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "Sax on the Beach | HOD Club - Koramangala",
+  "city": "Bengaluru"
+ },
+ "6ace32b9f8a84d4a536a5863": {
+  "status": "done",
+  "tickets": {
+   "Female entry": "ok"
+  },
+  "name": "THE BASS BARAAT",
+  "city": "Bengaluru"
+ },
+ "6ac9595db96039709d2f67b4": {
+  "status": "done",
+  "tickets": {
+   "Female Entry": "ok"
+  },
+  "name": "TIARA NIGHT | The Ultimate Bollywood Party",
+  "city": "Bengaluru"
+ },
+ "6acc8fc601d30a0e28622057": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD FEMALE": "ok",
+   "EARLY BIRD COUPLE": "ok"
+  },
+  "name": "Redroom Ft. BAHAAR",
+  "city": "Bengaluru"
+ },
+ "6aba7ec34572a438f5be025b": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok"
+  },
+  "name": "TRANCEGROUND BANGALORE",
+  "city": "Bengaluru"
+ },
+ "6a9d68baef01b70f9f3ad199": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 female": "ok",
+   "Group 10 package": "ok"
+  },
+  "name": "Raas Navratri",
+  "city": "Bengaluru"
+ },
+ "6a9eec93bec310511e7c2e52": {
+  "status": "done",
+  "tickets": {
+   "Guestlist(Male)": "ok"
+  },
+  "name": "NAVRATRI",
+  "city": "Bengaluru"
+ },
+ "6aca7295e503ee086a771cd7": {
+  "status": "done",
+  "tickets": {
+   "Regular": "ok"
+  },
+  "name": "Boardgame Mixer",
+  "city": "Bengaluru"
+ },
+ "6ac3aa7787e07d3dfec0daa8": {
+  "status": "done",
+  "tickets": {
+   "single entry": "ok"
+  },
+  "name": "Electronic City Biggest Dandiya Utsav-Open Air",
+  "city": "Bengaluru"
+ },
+ "6ac3bebf45c8ae4f0c27b08d": {
+  "status": "done",
+  "tickets": {
+   "Early birds": "ok",
+   "Group of 20": "ok"
+  },
+  "name": "Its Dandiya Night",
+  "city": "Bengaluru"
+ },
+ "6aa14a943185d70a62c6384b": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Bassline entz",
+  "city": "Bengaluru"
+ },
+ "6a92d9a718d7232e821319cf": {
+  "status": "done",
+  "tickets": {
+   "Day 1 - Early Bird Kid": "ok",
+   "Day 2 - PHASE 1 - GROUP OF 6 - VIP": "not_on_page",
+   "Day 1 - PHASE 1 - GROUP OF 6 - VIP": "ok"
+  },
+  "name": "AnyBody Can Dandiya 6.0 - Whitefield",
+  "city": "Bengaluru"
+ },
+ "6abd2d2a2ffa8b682ec3ac41": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok",
+   "Group of 3": "ok"
+  },
+  "name": "DANS PUNK x QRAVE #IndiranagarSOCIAL",
+  "city": "Bengaluru"
+ },
+ "6aba4aaf4572a438f5bdef28": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Dandiya Dhamaka - JP Nagar's Biggest Garba Night",
+  "city": "Bengaluru"
+ },
+ "6ace46c2c0147867784a58a4": {
+  "status": "done",
+  "tickets": {
+   "Early birds": "ok"
+  },
+  "name": "Garba at Lalit",
+  "city": "Bengaluru"
+ },
+ "6ac5a6899970783a21dd62d0": {
+  "status": "done",
+  "tickets": {
+   "Female Entry Pass": "ok"
+  },
+  "name": "ARMINA live at Bangalore - Pangeo",
+  "city": "Bengaluru"
+ },
+ "6acab1e5e503ee086a77417d": {
+  "status": "done",
+  "tickets": {
+   "Bollywood Disco Night stag": "ok"
+  },
+  "name": "BOLLYWOOD DISCO NIGHT",
+  "city": "Bengaluru"
+ },
+ "6aca79a2e503ee086a772329": {
+  "status": "done",
+  "tickets": {
+   "Single Female": "ok",
+   "Single Male": "ok"
+  },
+  "name": "Bangalore Stranger Jamming Fest",
+  "city": "Bengaluru"
+ },
+ "6aafe205df46593fe22c0d4f": {
+  "status": "done",
+  "tickets": {
+   "Bassline": "ok"
+  },
+  "name": "Bassline",
+  "city": "Bengaluru"
+ },
+ "6ac69baac0431c6816d33298": {
+  "status": "done",
+  "tickets": {
+   "GENERAL ACCESS": "ok",
+   "GROUP OF 5 (VIP)": "ok"
+  },
+  "name": "Gotalien (Live In Bengaluru)",
+  "city": "Bengaluru"
+ },
+ "6acaaad5e503ee086a773e99": {
+  "status": "done",
+  "tickets": {
+   "VIP - Couple Pass": "ok"
+  },
+  "name": "It's ICONIC | HOD Club - Koramangala",
+  "city": "Bengaluru"
+ },
+ "6acbc41460806908fa9c93c9": {
+  "status": "done",
+  "tickets": {
+   "Performer pass": "ok",
+   "Ticket for 4": "ok"
+  },
+  "name": "Jamming Night",
+  "city": "Bengaluru"
+ },
+ "6aca7295e503ee086a771ce1": {
+  "status": "skipped_not_open",
+  "tickets": {},
+  "name": "Meet, Greet & Spark",
+  "city": "Bengaluru"
+ },
+ "6aca79a2e503ee086a772339": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "One Night Tribute To Arjit Singh",
+  "city": "Bengaluru"
+ },
+ "6acdd87df5c9385cb50093d2": {
+  "status": "done",
+  "tickets": {
+   "GA STAG": "ok"
+  },
+  "name": "SHIVPRIZZZ LIVE AT SUNBURN UNION",
+  "city": "Bengaluru"
+ },
+ "6acab1e5e503ee086a774171": {
+  "status": "done",
+  "tickets": {
+   "GUESTLIST MALE": "ok"
+  },
+  "name": "SUGAR RUSH SATURDAY",
+  "city": "Bengaluru"
+ },
+ "6aca9ccde503ee086a7739c9": {
+  "status": "done",
+  "tickets": {
+   "FREE TICKET": "ok"
+  },
+  "name": "BOLLYWOOD FILMY SATURDAYS (ROOFTOP)",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773ed9": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Big Bolly-punjabi Night At Badmaash Koramangala",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773ef1": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "Big Bolly-punjabi Night At Badmaash Koramangala",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773eb9": {
+  "status": "done",
+  "tickets": {
+   "Ladies Guest List": "ok"
+  },
+  "name": "Block Buster Saturday Night - Hydra Club",
+  "city": "Bengaluru"
+ },
+ "6ac8b38665de177bdd5a7108": {
+  "status": "done",
+  "tickets": {
+   "Female Entry": "ok",
+   "Couple Cover": "ok",
+   "Stag Cover": "ok"
+  },
+  "name": "DANDIYA CLUB NIGHTS FT. SRIRAM",
+  "city": "Bengaluru"
+ },
+ "6ace29d3f8a84d4a536a41f8": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok",
+   "Couple Entry": "ok"
+  },
+  "name": "Disco Dandiya",
+  "city": "Bengaluru"
+ },
+ "6acd1d60cc2d0d1a99c9b38b": {
+  "status": "done",
+  "tickets": {
+   "Stag (Female)": "ok",
+   "Stag (Male)": "ok"
+  },
+  "name": "Disco Deewane Ft. Ashley Alvares",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773ecf": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass - General Access": "ok"
+  },
+  "name": "Freedom Fest Maskara Night - Budbee 104",
+  "city": "Bengaluru"
+ },
+ "6acc70d4496d177358fad3d4": {
+  "status": "done",
+  "tickets": {
+   "RSVP - Couple [Free Entry]": "ok"
+  },
+  "name": "Indivibe x Mirage present Alexey Sonar (Anjunabeats) | Oct 17th | RSVP",
+  "city": "Bengaluru"
+ },
+ "6accc1ca7a00712f53177184": {
+  "status": "done",
+  "tickets": {
+   "Entry Ticket": "ok"
+  },
+  "name": "Neon Dandiya 2.0 ft. DJ Parva | Underdoggs Hebbal",
+  "city": "Bengaluru"
+ },
+ "6acaaaf4e503ee086a773f24": {
+  "status": "done",
+  "tickets": {
+   "Stags": "ok"
+  },
+  "name": "Neon Glow Bollywood Party",
+  "city": "Bengaluru"
+ },
+ "6acdd6edf5c9385cb50091e9": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok"
+  },
+  "name": "Ninth at Flyover Blr",
+  "city": "Bengaluru"
+ },
+ "6acab1e6e503ee086a774231": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass - General Access": "ok"
+  },
+  "name": "One Night In Spain BollyTech Night - Blah Bla Kormangala",
+  "city": "Bengaluru"
+ },
+ "6abe83381f107227486e9f28": {
+  "status": "done",
+  "tickets": {
+   "RED CRCLE COUPLE ACCESS": "ok"
+  },
+  "name": "RED CRCLE 001 at Kai Rooftop | Saturday",
+  "city": "Bengaluru"
+ },
+ "6acd26dacc2d0d1a99c9bf19": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "SATURDAY CLUB NOCTURNO at Skyee Ub City",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773ee5": {
+  "status": "done",
+  "tickets": {
+   "Ladies Entry": "ok"
+  },
+  "name": "Saturday Let`s Party At: Happy Brew, Koramangala",
+  "city": "Bengaluru"
+ },
+ "6acab1e6e503ee086a774204": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Saturday Maskara Night - Gillys 104 Kormangala",
+  "city": "Bengaluru"
+ },
+ "6acaaaf4e503ee086a773f37": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Saturday Mirchi Bollywood Night - Queen The Club",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773ea3": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass - General Access": "ok"
+  },
+  "name": "Saturday Mirchi Night - Budbee 104",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773ead": {
+  "status": "done",
+  "tickets": {
+   "Stags": "ok"
+  },
+  "name": "Shaandar Saturday",
+  "city": "Bengaluru"
+ },
+ "6acaa75de503ee086a773d49": {
+  "status": "done",
+  "tickets": {
+   "Female Entry": "ok"
+  },
+  "name": "Superclub Saturday | Flo Church Street",
+  "city": "Bengaluru"
+ },
+ "6accdd8eb887a94c8fb5a0c2": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "THE MAYHEM Ft. DRAIN",
+  "city": "Bengaluru"
+ },
+ "6acaaadce503ee086a773ec5": {
+  "status": "done",
+  "tickets": {
+   "Couple": "ok"
+  },
+  "name": "The Night Shift | Saturday Ladies Night",
+  "city": "Bengaluru"
+ },
+ "6acaaaf4e503ee086a773f12": {
+  "status": "done",
+  "tickets": {
+   "Single Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "Ticket To Kollywood Tamil Night - Budbee 104",
+  "city": "Bengaluru"
+ },
+ "6acaaaf4e503ee086a773f2e": {
+  "status": "done",
+  "tickets": {
+   "FREE ENTRY INLY": "ok"
+  },
+  "name": "A MIRROR SATURDAY NIGHT",
+  "city": "Bengaluru"
+ },
+ "6aca9bace503ee086a773951": {
+  "status": "done",
+  "tickets": {
+   "BOLLYWOOD BASH": "ok"
+  },
+  "name": "BOLLYWOOD BASH",
+  "city": "Bengaluru"
+ },
+ "6acaa75de503ee086a773d53": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "Hollywood Meets Bollywood",
+  "city": "Bengaluru"
+ },
+ "6acb8be30d36df71bd367b5f": {
+  "status": "done",
+  "tickets": {
+   "Entry": "ok"
+  },
+  "name": "Citrus Club Sunday Brunch",
+  "city": "Bengaluru"
+ },
+ "6acb7dcc0d36df71bd36644a": {
+  "status": "done",
+  "tickets": {
+   "General": "ok"
+  },
+  "name": "Laughs and Tonic",
+  "city": "Bengaluru"
+ },
+ "6aca91b6e503ee086a7735e7": {
+  "status": "done",
+  "tickets": {
+   "GA": "ok"
+  },
+  "name": "COSMIC RISING SUNDOWNER- LIBRA EDITION",
+  "city": "Bengaluru"
+ },
+ "6acc038de836664eaa70f758": {
+  "status": "done",
+  "tickets": {
+   "General access": "ok"
+  },
+  "name": "THE WHITE PARTY SUNDOWNER",
+  "city": "Bengaluru"
+ },
+ "6acc038de836664eaa70f763": {
+  "status": "done",
+  "tickets": {
+   "I Bollywood night": "ok"
+  },
+  "name": "I LOVE BOLLYWOOD NIGHT FRIENDSHIP DAY BASH",
+  "city": "Bengaluru"
+ },
+ "6acbd229e836664eaa70e533": {
+  "status": "skipped_sold_out",
+  "tickets": {
+   "Open Mic Audience": "not_on_page"
+  },
+  "name": "TRIPPINK Alive - Sunday Open Mic",
+  "city": "Bengaluru"
+ },
+ "6acbfc56e836664eaa70f61d": {
+  "status": "done",
+  "tickets": {
+   "Couple Free Entry": "ok"
+  },
+  "name": "A NEON-THEME NIGHT AT DRAVA PUB, KORAMANGALA",
+  "city": "Bengaluru"
+ },
+ "6acddbe5f5c9385cb5009893": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "Early Bird - Group of 3": "ok"
+  },
+  "name": "Caged ft. Anabel Arroyo / Chaz / Marlon at Indiranagar Social on 18 Oct",
+  "city": "Bengaluru"
+ },
+ "6ace89afc0147867784ac87e": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok"
+  },
+  "name": "DANDIYA NIGHT-SUNDAY",
+  "city": "Bengaluru"
+ },
+ "6ac8b3bb65de177bdd5a7141": {
+  "status": "done",
+  "tickets": {
+   "Couple Cover": "ok"
+  },
+  "name": "DESI SUNDAY FT. LIJOHN",
+  "city": "Bengaluru"
+ },
+ "6accf8acb887a94c8fb5d224": {
+  "status": "done",
+  "tickets": {
+   "Male": "ok"
+  },
+  "name": "Darkroom Sundown Ft Houdini & Kikkat at Magique",
+  "city": "Bengaluru"
+ },
+ "6ace6a6dc0147867784aa456": {
+  "status": "done",
+  "tickets": {
+   "Stag": "ok"
+  },
+  "name": "Desi Sunday-Bollywood Night",
+  "city": "Bengaluru"
+ },
+ "6acbf939e836664eaa70f577": {
+  "status": "done",
+  "tickets": {
+   "Ladies Entry": "ok"
+  },
+  "name": "Holly Bolly Ladies Night | BLURRED Club",
+  "city": "Bengaluru"
+ },
+ "6acbfc83e836664eaa70f632": {
+  "status": "done",
+  "tickets": {
+   "Ladies Entry": "ok"
+  },
+  "name": "Sunday Bollywood & Punjabi Ladies Night At: Sky Garden Koramangala",
+  "city": "Bengaluru"
+ },
+ "6acbfc83e836664eaa70f629": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass": "ok"
+  },
+  "name": "Sunday Night After The Fkag - Budbee 104 Kormangala",
+  "city": "Bengaluru"
+ },
+ "6acc038ee836664eaa70f7cb": {
+  "status": "done",
+  "tickets": {
+   "Stags": "ok"
+  },
+  "name": "Sunday Night Party at Badmaash Kormangala",
+  "city": "Bengaluru"
+ },
+ "6ace3bcfc0147867784a36c9": {
+  "status": "done",
+  "tickets": {
+   "FEMALE PASS": "ok"
+  },
+  "name": "Sundown Official After Party Ft. Houdini Bohra & Triad",
+  "city": "Bengaluru"
+ },
+ "6acbfc56e836664eaa70f613": {
+  "status": "done",
+  "tickets": {
+   "Solo Pass - General Pass": "ok"
+  },
+  "name": "Welcome To Jungle Theme Party - Every Sunday",
+  "city": "Bengaluru"
+ },
+ "6acbf56ae836664eaa70f4e2": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok"
+  },
+  "name": "Karaoke Night | Easy Tiger",
+  "city": "Bengaluru"
+ },
+ "6acd4a71cc2d0d1a99c9d412": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "Monday Mischief | Sugar Factory Reloaded",
+  "city": "Bengaluru"
+ },
+ "6ace6ce7c0147867784aa85b": {
+  "status": "done",
+  "tickets": {
+   "Stag": "ok"
+  },
+  "name": "Tease tuesdays @ Happy Brew",
+  "city": "Bengaluru"
+ },
+ "6ac0a346ae54635bb0459638": {
+  "status": "done",
+  "tickets": {
+   "Ladies Pass": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "BOLLYWOOD NIGHT — WHERE THE CLASSICS MEET THE CLUB",
+  "city": "Bengaluru"
+ },
+ "6ab3889e8cfa4015f34aef74": {
+  "status": "done",
+  "tickets": {
+   "SUPER EARLY BIRDS": "ok"
+  },
+  "name": "LOOP FT. LPV",
+  "city": "Bengaluru"
+ },
+ "6acc9ccd01d30a0e28622e65": {
+  "status": "done",
+  "tickets": {
+   "GA STAG": "ok"
+  },
+  "name": "AFTERALL LIVE AT SUNBURN UNION",
+  "city": "Bengaluru"
+ },
+ "6acd22edcc2d0d1a99c9baed": {
+  "status": "done",
+  "tickets": {
+   "Early bird entry": "ok"
+  },
+  "name": "Somewhere by the pool",
+  "city": "Bengaluru"
+ },
+ "6aad0f9bdcd6c43cbafff5f6": {
+  "status": "done",
+  "tickets": {
+   "early bird": "ok"
+  },
+  "name": "Monsoon Affair ( Halloween Edition )",
+  "city": "Bengaluru"
+ },
+ "6ac796c5b00b0a725810dedf": {
+  "status": "done",
+  "tickets": {
+   "STAG": "ok",
+   "COUPLE": "ok"
+  },
+  "name": "Mi’Amor",
+  "city": "Bengaluru"
+ },
+ "6acced7eb887a94c8fb5bad1": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "Casa Sol's Foam Party",
+  "city": "Bengaluru"
+ },
+ "6ac41fa545c8ae4f0c27d55f": {
+  "status": "done",
+  "tickets": {
+   "GENERAL ENTRY": "ok"
+  },
+  "name": "IBIZA ON THE HILL",
+  "city": "Bengaluru"
+ },
+ "6ac7a7dc04371b7da1b6329c": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "Simone Zino at Hyatt Centric, Bangalore",
+  "city": "Bengaluru"
+ },
+ "6aa1198d731fac33b732011d": {
+  "status": "done",
+  "tickets": {
+   "FANPIT FEMAlE": "ok",
+   "FANPIT MALE": "ok"
+  },
+  "name": "SAJANKA LIVE AT SUNBURN UNION",
+  "city": "Bengaluru"
+ },
+ "6abe84231f107227486e9fc1": {
+  "status": "done",
+  "tickets": {
+   "Exclusive Couple Entry": "ok"
+  },
+  "name": "Bolly Crcle at kai bar and kitchen | Saturday",
+  "city": "Bengaluru"
+ },
+ "6ab2b8bf258b8262cc783424": {
+  "status": "done",
+  "tickets": {
+   "Early bird": "ok",
+   "Entry for a duo": "ok"
+  },
+  "name": "UNSEEN",
+  "city": "Bengaluru"
+ },
+ "6abfbbcdae54635bb0453d6d": {
+  "status": "done",
+  "tickets": {
+   "Early bird": "ok"
+  },
+  "name": "Flypship 5th year Anniversary AFRICAN DIASPORA SOUNDS #koramangala Social",
+  "city": "Bengaluru"
+ },
+ "6ace3219f8a84d4a536a56c5": {
+  "status": "done",
+  "tickets": {
+   "Sundowner Party 50+ Community": "ok"
+  },
+  "name": "Sundowner Party for the 50+ Community",
+  "city": "Bengaluru"
+ },
+ "6ab0f0191a4ff136c0babbec": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 GA - Single": "ok",
+   "VIP Fanpit - Single entry": "ok"
+  },
+  "name": "CALLUSH | BENGALURU",
+  "city": "Bengaluru"
+ },
+ "6ac616ec2eeda92e3d4eac97": {
+  "status": "done",
+  "tickets": {
+   "Entry Ticket for 1 Person": "ok",
+   "Entry Ticket for 4 People": "ok"
+  },
+  "name": "LITJAM: The Sufi Jam - Bengaluru",
+  "city": "Bengaluru"
+ },
+ "6a9ff98abec310511e7c5341": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "Rage Room ft. Le Strange at Cavore",
+  "city": "Bengaluru"
+ },
+ "6ac8b2cc65de177bdd5a703f": {
+  "status": "done",
+  "tickets": {
+   "Couples": "ok"
+  },
+  "name": "ECHOES OF DUSK — Sundowner",
+  "city": "Bengaluru"
+ },
+ "6acc9d7201d30a0e28622f1d": {
+  "status": "done",
+  "tickets": {
+   "GA STAG": "ok"
+  },
+  "name": "HALLOWEEN WITH AERREO LIVE AT SUNBURN UNION",
+  "city": "Bengaluru"
+ },
+ "6ac155944c4b776dbac74c03": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "Early Bird - Group of 5": "ok"
+  },
+  "name": "ECLIPSE  - HALLOWEEN EDITION",
+  "city": "Bengaluru"
+ },
+ "6acc68e8496d177358fad079": {
+  "status": "done",
+  "tickets": {
+   "Early birds": "ok",
+   "Couple Early bird": "ok"
+  },
+  "name": "Halloween Party",
+  "city": "Bengaluru"
+ },
+ "6ac8a9ea65de177bdd5a6850": {
+  "status": "done",
+  "tickets": {
+   "Early bird": "ok"
+  },
+  "name": "NOCTURNE",
+  "city": "Bengaluru"
+ },
+ "6abd06d71007cb46b25877bc": {
+  "status": "done",
+  "tickets": {
+   "Early birds": "ok",
+   "Couple entry": "ok"
+  },
+  "name": "Rituals",
+  "city": "Bengaluru"
+ },
+ "6acb34dee503ee086a77659b": {
+  "status": "done",
+  "tickets": {
+   "DIVAS (FEMALE ENTRY) PHASE 1": "ok",
+   "STAGS PHASE 1": "ok",
+   "GROUP ENTRY PHASE 1": "ok"
+  },
+  "name": "OBSESSION",
+  "city": "Bengaluru"
+ },
+ "6ace5bfbc0147867784a8763": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok"
+  },
+  "name": "HALLOWS EVE",
+  "city": "Bengaluru"
+ },
+ "6aba37304ea1bd32304742fd": {
+  "status": "done",
+  "tickets": {
+   "Performer pass": "ok",
+   "Ticket for 4": "ok"
+  },
+  "name": "Jamming Night",
+  "city": "Bengaluru"
+ },
+ "6ace1124f6460211e26b46eb": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok"
+  },
+  "name": "Day of the Dead feat. Citizen Kain (Afterlife) at Pangeo | Oct 31st",
+  "city": "Bengaluru"
+ },
+ "6ac34c181879f967aad97f62": {
+  "status": "done",
+  "tickets": {
+   "Female RSVP": "ok",
+   "Male Stag": "ok"
+  },
+  "name": "Mirage Halloween Edition",
+  "city": "Bengaluru"
+ },
+ "6ac388aba1c54d2212b94ee1": {
+  "status": "done",
+  "tickets": {
+   "Female Entry": "ok"
+  },
+  "name": "Signature Bollywood (HALLOWEEN EDITION) W/ DJ Shane Pereira At 21st Amendment | Saturday",
+  "city": "Bengaluru"
+ },
+ "6abe82151f107227486e9e79": {
+  "status": "done",
+  "tickets": {
+   "Exclusive Couple Entry": "ok"
+  },
+  "name": "TrapperX - Two Faced Halloween Edition at Bastian Garden City | Saturday",
+  "city": "Bengaluru"
+ },
+ "6ac206074c4b776dbac77205": {
+  "status": "done",
+  "tickets": {
+   "Early bird": "ok",
+   "Couple Entry": "ok"
+  },
+  "name": "Halloween Party velevet nights blr",
+  "city": "Bengaluru"
+ },
+ "6ac7d03334ed620ce8aa0936": {
+  "status": "done",
+  "tickets": {
+   "EB GA": "ok",
+   "EB pax 6": "ok"
+  },
+  "name": "ಕನ್ನಡ ಸಡಗರ | PROJECT 56 @ FINN THE LUXURY CLUB",
+  "city": "Bengaluru"
+ },
+ "6ac3dbff45c8ae4f0c27c194": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Female Entry": "ok"
+  },
+  "name": "Sufi Crcle Diwali Edition w/ Tabish Pasha at Bastian Garden City",
+  "city": "Bengaluru"
+ },
+ "6ac9215cb96039709d2f4344": {
+  "status": "done",
+  "tickets": {
+   "FEMALE early bird": "ok",
+   "MALE early bird": "ok"
+  },
+  "name": "YARA X GLOSOLALIA",
+  "city": "Bengaluru"
+ },
+ "6abd0e1875f2784ea2185b02": {
+  "status": "done",
+  "tickets": {
+   "Hexatron": "ok",
+   "Hexatron group": "ok"
+  },
+  "name": "HEXATRON",
+  "city": "Bengaluru"
+ },
+ "6ac65689c0431c6816d305ce": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Dopaminedrop.in x gym rave",
+  "city": "Bengaluru"
+ },
+ "6a9d93e6c769e516e6514d0c": {
+  "status": "done",
+  "tickets": {
+   "Extra Kids": "ok",
+   "2 Adult + 2 Kids": "ok"
+  },
+  "name": "LITTLE BEATS FESTIVAL",
+  "city": "Bengaluru"
+ },
+ "6ab96b8fb5cd0f5d478e1a7a": {
+  "status": "done",
+  "tickets": {
+   "Early Bird GA (Entry before 5PM)": "ok",
+   "Group of 3 Community": "ok"
+  },
+  "name": "OLYMPE INDIA X SIDEJOU INVITES",
+  "city": "Bengaluru"
+ },
+ "6ac0ef7daba30b193e3217b2": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 : GA": "ok",
+   "Phase 1 : GA - Group of 5": "ok"
+  },
+  "name": "BENNY DAYAL Live in BENGALURU",
+  "city": "Bengaluru"
+ },
+ "6a3d11ee110ade11cb1e1b12": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD- VIP": "ok",
+   "EARLY BIRD- BACKSTAGE": "ok"
+  },
+  "name": "NATTE VISSTICK | BENGALURU",
+  "city": "Bengaluru"
+ },
+ "6a51fe6fb03ecf439186dd8e": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "VIP": "ok"
+  },
+  "name": "Fred Again.. आफ्टर्स ft. Zealx",
+  "city": "Bengaluru"
+ },
+ "6a464b43343a814cb164973d": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "फिर से - The After Party",
+  "city": "Bengaluru"
+ },
+ "6a3e4cd93304404ab48e2558": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "Table for 5": "ok"
+  },
+  "name": "Fred Again.. आफ्टर्स FT. ZEALX",
+  "city": "Bengaluru"
+ },
+ "69581185717b4e58cf0279a9": {
+  "status": "done",
+  "tickets": {
+   "SILVER - KID": "ok",
+   "PLATINUM - VVIP CABANA FOR 8 TO 12": "ok"
+  },
+  "name": "OIA X SOMAD NYE CARNIVAL 2027",
+  "city": "Bengaluru"
+ },
+ "6aba684a4572a438f5bdf892": {
+  "status": "done",
+  "tickets": {
+   "Day 5 - Kids Entry": "ok",
+   "Day 10 - Group of 5": "ok"
+  },
+  "name": "Hyderabads Biggest Dandiya Mahotsav 2026",
+  "city": "Hyderabad"
+ },
+ "6ac8a0f765de177bdd5a5f71": {
+  "status": "done",
+  "tickets": {
+   "F E M A L E": "ok",
+   "C O U P L E": "ok"
+  },
+  "name": "MOKO KOZA || DJ KRISHI - CODE  W || RAASTA HYD",
+  "city": "Hyderabad"
+ },
+ "6acdb8d8cc2d0d1a99c9ed3c": {
+  "status": "done",
+  "tickets": {
+   "RSVP": "ok"
+  },
+  "name": "CLUBBING IS DEAD",
+  "city": "Hyderabad"
+ },
+ "6ac80edda33b784322bd5405": {
+  "status": "done",
+  "tickets": {
+   "Regular ticket": "ok"
+  },
+  "name": "Thursday Night Live ft Danny & Krish",
+  "city": "Hyderabad"
+ },
+ "6ac7f8b4a33b784322bd4e48": {
+  "status": "done",
+  "tickets": {
+   "GENERAL": "ok"
+  },
+  "name": "KARAOKE NIGHT",
+  "city": "Hyderabad"
+ },
+ "6abe6895d43a5d7e172e7ee6": {
+  "status": "done",
+  "tickets": {
+   "SINGLE ENTRY": "ok",
+   "GROUP OF 4 + 1 (Free)": "ok"
+  },
+  "name": "GARBAJASHN",
+  "city": "Hyderabad"
+ },
+ "6ac96060b96039709d2f6a6f": {
+  "status": "done",
+  "tickets": {
+   "ENTRY FOR ONE": "ok",
+   "LUXE TABLE": "ok"
+  },
+  "name": "CARVAAN TIMES - LIVE AND",
+  "city": "Hyderabad"
+ },
+ "6accb65c7a00712f53175c47": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "FLIPSYD at Babylon Superclub",
+  "city": "Hyderabad"
+ },
+ "6ac95262b96039709d2f663c": {
+  "status": "done",
+  "tickets": {
+   "GENERAL": "ok"
+  },
+  "name": "FREESTYLE",
+  "city": "Hyderabad"
+ },
+ "6ac96060b96039709d2f6a4d": {
+  "status": "done",
+  "tickets": {
+   "ENTRY FOR ONE": "ok",
+   "LUXE TABLE": "ok"
+  },
+  "name": "SANGAM SESSIONS - LIVE BAND",
+  "city": "Hyderabad"
+ },
+ "6ac96060b96039709d2f6a8b": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Stag entry": "ok"
+  },
+  "name": "The Sorority House Party ft DJ Jaedyn",
+  "city": "Hyderabad"
+ },
+ "6accdfe0b887a94c8fb5a4d1": {
+  "status": "done",
+  "tickets": {
+   "Pass for 1": "ok"
+  },
+  "name": "Visual Vibes – Bollywood Night | DJ My-Kee",
+  "city": "Hyderabad"
+ },
+ "6ace6998c0147867784aa202": {
+  "status": "done",
+  "tickets": {
+   "COUPLE ENTRY": "ok",
+   "STAG ENTRY": "ok",
+   "GROUP OF 4": "ok"
+  },
+  "name": "ANNA BREATHE - HYDERABAD",
+  "city": "Hyderabad"
+ },
+ "6acab1e6e503ee086a774249": {
+  "status": "done",
+  "tickets": {
+   "ENTRY FOR ONE": "ok",
+   "LUXE TABLE": "ok"
+  },
+  "name": "BOLLYWOOD AFFAIR - FT RUKH SD",
+  "city": "Hyderabad"
+ },
+ "6acaa3dce503ee086a773c55": {
+  "status": "done",
+  "tickets": {
+   "GENERAL": "ok"
+  },
+  "name": "RETRO BOLLYWOOD",
+  "city": "Hyderabad"
+ },
+ "6accb6b47a00712f53175ca7": {
+  "status": "done",
+  "tickets": {
+   "Female": "ok",
+   "Couple": "ok"
+  },
+  "name": "Shameless Mani at Babylon Superclub",
+  "city": "Hyderabad"
+ },
+ "6aba3a154ea1bd323047441d": {
+  "status": "done",
+  "tickets": {
+   "Ticket for 1": "ok",
+   "Ticket for 4": "ok"
+  },
+  "name": "Jamming Night",
+  "city": "Hyderabad"
+ },
+ "6aba3a264ea1bd3230474430": {
+  "status": "done",
+  "tickets": {
+   "Ticket for 1": "ok",
+   "Ticket for 4": "ok"
+  },
+  "name": "Jamming Night",
+  "city": "Hyderabad"
+ },
+ "6acbe038e836664eaa70ee56": {
+  "status": "done",
+  "tickets": {
+   "Cover 500": "ok"
+  },
+  "name": "Sunday Tunes Ft. Arpit and Chuba",
+  "city": "Hyderabad"
+ },
+ "6abbae6511d1a73ac38f2b4a": {
+  "status": "done",
+  "tickets": {
+   "Students Ticket": "ok",
+   "General Ticket": "ok"
+  },
+  "name": "Overture & Out - Decoding Opera",
+  "city": "Hyderabad"
+ },
+ "6accdf76b887a94c8fb5a403": {
+  "status": "done",
+  "tickets": {
+   "Early Bird - Entry for 1": "ok"
+  },
+  "name": "Off The record",
+  "city": "Hyderabad"
+ },
+ "6aba3a394ea1bd3230474442": {
+  "status": "done",
+  "tickets": {
+   "Ticket for 1": "ok",
+   "Ticket for 4": "ok"
+  },
+  "name": "Jamming Night",
+  "city": "Hyderabad"
+ },
+ "6ace296ef8a84d4a536a413a": {
+  "status": "done",
+  "tickets": {
+   "Female Full cover": "ok",
+   "couple Full cover": "ok"
+  },
+  "name": "Halloween Night ft. REBLE",
+  "city": "Hyderabad"
+ },
+ "6accbbbd7a00712f531763c5": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "PAREIDOLIA HALLOWEEN : THE MUSEUM OF ABSURDITIES",
+  "city": "Hyderabad"
+ },
+ "6aa78eb0c610dc6a542b3a6e": {
+  "status": "done",
+  "tickets": {
+   "Season Pass": "ok"
+  },
+  "name": "TETRA || SEASON TICKET",
+  "city": "Goa"
+ },
+ "6acb1b01e503ee086a775144": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok"
+  },
+  "name": "Tues Tech 52.0 ft.Brianoid live",
+  "city": "Goa"
+ },
+ "6ac6932ec0431c6816d32f26": {
+  "status": "done",
+  "tickets": {
+   "General Access": "ok"
+  },
+  "name": "Open Mic Gaia",
+  "city": "Goa"
+ },
+ "6ac9dc2eb96039709d2f8a10": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok"
+  },
+  "name": "Chapora Dance Rituals 57.0 ft.Heligan live",
+  "city": "Goa"
+ },
+ "6ac6c483c0431c6816d33cf0": {
+  "status": "done",
+  "tickets": {
+   "Free entry for first 20 female stags": "ok",
+   "Female stag": "ok",
+   "Couple - full cover": "ok"
+  },
+  "name": "Gypsea Ladies Night",
+  "city": "Goa"
+ },
+ "6ac6bd74c0431c6816d33bbe": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Sunset Party Wednesday",
+  "city": "Goa"
+ },
+ "6ac6bd74c0431c6816d33bb0": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Wholesome Wednesdays",
+  "city": "Goa"
+ },
+ "6ac6bd74c0431c6816d33bab": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Wine Wednesday",
+  "city": "Goa"
+ },
+ "6ac7e4ac34ed620ce8aa1a1d": {
+  "status": "done",
+  "tickets": {
+   "General Access": "ok"
+  },
+  "name": "Board Game Night",
+  "city": "Goa"
+ },
+ "6acd203fcc2d0d1a99c9b7d7": {
+  "status": "done",
+  "tickets": {
+   "Entry": "ok"
+  },
+  "name": "Bohemian Nights Live with Manan",
+  "city": "Goa"
+ },
+ "6ac80edda33b784322bd53f8": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Electrifying Thursday",
+  "city": "Goa"
+ },
+ "6ace2db7f8a84d4a536a4bfb": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok"
+  },
+  "name": "Next Up EP 4",
+  "city": "Goa"
+ },
+ "6ac80edda33b784322bd53fd": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "SinQ Thursdays",
+  "city": "Goa"
+ },
+ "6ac80edda33b784322bd53f2": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Thursday Sessions At Titlie",
+  "city": "Goa"
+ },
+ "6accbbac7a00712f531763af": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok",
+   "Group Of Five": "ok"
+  },
+  "name": "Tweak Reboot",
+  "city": "Goa"
+ },
+ "6acc9f2f01d30a0e28623132": {
+  "status": "done",
+  "tickets": {
+   "Female | 11pm": "ok",
+   "Female Cover": "ok",
+   "Male Cover": "ok"
+  },
+  "name": "15th Oct | Bollywood Takeover at The Nines Goa",
+  "city": "Goa"
+ },
+ "6accb7077a00712f53175cfe": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY ONLY": "ok",
+   "COUPLE COVER": "ok"
+  },
+  "name": "BIG BOLLYWOOD NIGHT ft. YOGII - UNVRS Goa",
+  "city": "Goa"
+ },
+ "6ac93636b96039709d2f5748": {
+  "status": "done",
+  "tickets": {
+   "General Access": "ok"
+  },
+  "name": "Karaoke Night",
+  "city": "Goa"
+ },
+ "6ac9605fb96039709d2f69f6": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Big Bang Friday",
+  "city": "Goa"
+ },
+ "6ac9605fb96039709d2f69b4": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Bollywood Fridays",
+  "city": "Goa"
+ },
+ "6ac9605fb96039709d2f6a32": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Reggae Fridays",
+  "city": "Goa"
+ },
+ "6ac9605fb96039709d2f6a26": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Romeo Lane Fridaze",
+  "city": "Goa"
+ },
+ "6ac901803ffabf38c3705dc1": {
+  "status": "done",
+  "tickets": {
+   "PHASE 1": "ok"
+  },
+  "name": "ARMINA X DYNAMO",
+  "city": "Goa"
+ },
+ "6acca7cc01d30a0e28623bd5": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD FEMALE": "ok",
+   "EARLY BIRD COUPLE": "ok"
+  },
+  "name": "BROSSO | FRIDAY | MASAYA | GOA",
+  "city": "Goa"
+ },
+ "6acc89d4496d177358fae5e2": {
+  "status": "done",
+  "tickets": {
+   "Female cover (Fully Redeemable)": "ok",
+   "Couple cover (Fully Redeemable)": "ok"
+  },
+  "name": "Bolly Raas ft. Aerreo | Savara Goa | 16 October",
+  "city": "Goa"
+ },
+ "6ac9595db96039709d2f6817": {
+  "status": "done",
+  "tickets": {
+   "CASUAL FRIDAYS": "ok"
+  },
+  "name": "CASUAL FRIDAYS",
+  "city": "Goa"
+ },
+ "6acce7e6b887a94c8fb5b1d9": {
+  "status": "done",
+  "tickets": {
+   "Pass For 1 day": "ok",
+   "Pass For 2 days": "ok"
+  },
+  "name": "Pandora Birthday",
+  "city": "Goa"
+ },
+ "6accb9c97a00712f53176110": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok",
+   "Group Of Five": "ok"
+  },
+  "name": "Stomp Experience 63.0",
+  "city": "Goa"
+ },
+ "6acc9ca401d30a0e28622e34": {
+  "status": "done",
+  "tickets": {
+   "Female | 11pm": "ok",
+   "Female | Cover": "ok",
+   "Male Cover": "ok"
+  },
+  "name": "16th Oct - The Ninth Hour x Dj Alex at The Nines Goa",
+  "city": "Goa"
+ },
+ "6accb1c601d30a0e286247c8": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY": "ok",
+   "COUPLE COVER": "ok"
+  },
+  "name": "BOLLYROAR ft. LORDS",
+  "city": "Goa"
+ },
+ "6accb70f7a00712f53175d17": {
+  "status": "done",
+  "tickets": {
+   "female entry only": "ok",
+   "couple cover": "ok"
+  },
+  "name": "DJ Ganesh Live Performance - UNVRS Goa",
+  "city": "Goa"
+ },
+ "6accc2f97a00712f531772c3": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok"
+  },
+  "name": "Drift Cypher",
+  "city": "Goa"
+ },
+ "6acab1e5e503ee086a774166": {
+  "status": "done",
+  "tickets": {
+   "COUPLE": "ok",
+   "STAG": "ok"
+  },
+  "name": "Soulmate Saturday",
+  "city": "Goa"
+ },
+ "6ac734b0c0431c6816d34d60": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok",
+   "EARLY BIRD GROUP OF 5": "ok"
+  },
+  "name": "Harmonic Decibels 13.0 ft.Astrida live",
+  "city": "Goa"
+ },
+ "6acd1f9bcc2d0d1a99c9b6d5": {
+  "status": "done",
+  "tickets": {
+   "Entry": "ok"
+  },
+  "name": "Lojal Trio Live",
+  "city": "Goa"
+ },
+ "6acab1e6e503ee086a7741cd": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Retro Saturdays",
+  "city": "Goa"
+ },
+ "6acad547e503ee086a7745ab": {
+  "status": "done",
+  "tickets": {
+   "Early Bird | Couple Entry": "ok"
+  },
+  "name": "BONGA BONGA GOA CALLING X MVM LONDON | GOYA, Bollywood Night",
+  "city": "Goa"
+ },
+ "6acad547e503ee086a7745b4": {
+  "status": "done",
+  "tickets": {
+   "Early Bird | Couple Entry": "ok"
+  },
+  "name": "BONGA BONGA GOA CALLING X MVM LONDON | GOYA, Bollywood Night",
+  "city": "Goa"
+ },
+ "6acca99201d30a0e28623e76": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD FEMALE": "ok",
+   "EARLY BIRD COUPLE": "ok"
+  },
+  "name": "CATMOONK | SATURDAY | MASAYA | GOA",
+  "city": "Goa"
+ },
+ "6acc8dd3496d177358fae9fe": {
+  "status": "done",
+  "tickets": {
+   "FEMALE COVER": "ok",
+   "COUPLE COVER": "ok"
+  },
+  "name": "Glam Night ft. TrapperX | Savara Goa | 17 October",
+  "city": "Goa"
+ },
+ "6acddbfaf5c9385cb50098ac": {
+  "status": "done",
+  "tickets": {
+   "Single Entry": "ok",
+   "Group Of Five": "ok"
+  },
+  "name": "Ma Faiza At Salud",
+  "city": "Goa"
+ },
+ "6acb5e26e503ee086a778d8a": {
+  "status": "done",
+  "tickets": {
+   "Female | 11pm": "ok",
+   "Female Cover": "ok",
+   "Male Cover": "ok"
+  },
+  "name": "17th Oct - DJ Sukhbir at The Nines Goa",
+  "city": "Goa"
+ },
+ "6acd58e6cc2d0d1a99c9d689": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY": "ok",
+   "COUPLE COVER": "ok"
+  },
+  "name": "BOLLYROAR ft. AZIZ X AKANSHA POPLI",
+  "city": "Goa"
+ },
+ "6accb7257a00712f53175d5d": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY ONLY": "ok",
+   "COUPLE COVER": "ok"
+  },
+  "name": "DJ CHETAS LIVE AT UNVRS GOA",
+  "city": "Goa"
+ },
+ "6acb874c0d36df71bd36717e": {
+  "status": "done",
+  "tickets": {
+   "Female Pass": "ok",
+   "Couple Pass": "ok"
+  },
+  "name": "Mott-Kadhem Takeover",
+  "city": "Goa"
+ },
+ "6acb8be30d36df71bd367b66": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Jungle Fights",
+  "city": "Goa"
+ },
+ "6acc26d7e836664eaa70fd63": {
+  "status": "done",
+  "tickets": {
+   "Early Bird | Couple Entry": "ok"
+  },
+  "name": "BONGA BONGA GOA CALLING | All White Party - The Best beach Sundowner Party",
+  "city": "Goa"
+ },
+ "6acbb61060806908fa9c864f": {
+  "status": "done",
+  "tickets": {
+   "Kids 5-10 years": "ok",
+   "Couple Entry + High tea buffet": "ok"
+  },
+  "name": "Superyacht Sundowner",
+  "city": "Goa"
+ },
+ "6acc038ee836664eaa70f7d4": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Casual Sunday",
+  "city": "Goa"
+ },
+ "6acdc0abcc2d0d1a99c9f386": {
+  "status": "done",
+  "tickets": {
+   "Phase 1": "ok"
+  },
+  "name": "Dynamo Technarchy oct ed. Ft.Akhlad Ahmed live",
+  "city": "Goa"
+ },
+ "6acd2096cc2d0d1a99c9b890": {
+  "status": "done",
+  "tickets": {
+   "Entry": "ok"
+  },
+  "name": "Joopy Rooster Live",
+  "city": "Goa"
+ },
+ "6acc038ee836664eaa70f7c3": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Sensation Sundays",
+  "city": "Goa"
+ },
+ "6acc038de836664eaa70f779": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Sunday Funday",
+  "city": "Goa"
+ },
+ "6acc038de836664eaa70f785": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Sunday Night Leopard",
+  "city": "Goa"
+ },
+ "6acc038ee836664eaa70f7e9": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "Sunday Vibes",
+  "city": "Goa"
+ },
+ "6abb6166b949737eb7fa2236": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok",
+   "EARLY BIRD GROUP OF 5": "ok"
+  },
+  "name": "Bassline Travellers  65.0 Night To Sunrise",
+  "city": "Goa"
+ },
+ "6accc7937a00712f53177b66": {
+  "status": "done",
+  "tickets": {
+   "Early Bird General Access": "ok"
+  },
+  "name": "Soldrift Sunday at Salud",
+  "city": "Goa"
+ },
+ "6acc8e50496d177358faea98": {
+  "status": "done",
+  "tickets": {
+   "FEMALE COVER": "ok",
+   "MALE COVER": "ok"
+  },
+  "name": "Sunday Spotlight ft. DJ Akiraa | Savara Goa | 18 October",
+  "city": "Goa"
+ },
+ "6acd0789b887a94c8fb5ee30": {
+  "status": "done",
+  "tickets": {
+   "Female | 11pm": "ok",
+   "Female Cover": "ok",
+   "Male Cover": "ok"
+  },
+  "name": "18th Oct - The Ninth Take x Bollywood Night",
+  "city": "Goa"
+ },
+ "6acd5adecc2d0d1a99c9d708": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY": "ok",
+   "COUPLE COVER": "ok"
+  },
+  "name": "BOLLYROAR ft. HOLY C",
+  "city": "Goa"
+ },
+ "6accb8ff7a00712f53176053": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY ONLY": "ok",
+   "COUPLE COVER": "ok"
+  },
+  "name": "Pro Bros Live at UNVRS Goa | Sunday, 18 October",
+  "city": "Goa"
+ },
+ "6ace908cc0147867784acb96": {
+  "status": "done",
+  "tickets": {
+   "Female only": "ok"
+  },
+  "name": "Afrolove Sundowner (Goa Edition)",
+  "city": "Goa"
+ },
+ "6acc896d496d177358fae55a": {
+  "status": "done",
+  "tickets": {
+   "General Access": "ok"
+  },
+  "name": "Frequency ft. Dj Deep",
+  "city": "Goa"
+ },
+ "6abb620db949737eb7fa2273": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok",
+   "EARLY BIRD GROUP OF 5": "ok"
+  },
+  "name": "Bassline Travellers 66.0 Night To Sunrise",
+  "city": "Goa"
+ },
+ "6ace817ec0147867784ac251": {
+  "status": "done",
+  "tickets": {
+   "Early Bird General Access": "ok"
+  },
+  "name": "Soldrift Sunday at Salud",
+  "city": "Goa"
+ },
+ "6ace22bef8a84d4a536a31f8": {
+  "status": "done",
+  "tickets": {
+   "Early Bird | Female | Only Entry | Day 1": "ok",
+   "Early Bird | Couple | Only Entry | Day 4": "ok"
+  },
+  "name": "BETTER THAN SUN | 9 BAR | GOA",
+  "city": "Goa"
+ },
+ "6a758d5313ec7e06e7537003": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRDS": "ok"
+  },
+  "name": "FOAM FESTIVAL GOA",
+  "city": "Goa"
+ },
+ "69a07fc216aee663abfb6076": {
+  "status": "done",
+  "tickets": {
+   "Floating Club Cruise Ticket": "ok"
+  },
+  "name": "Goa Floating Club on Mandovi River",
+  "city": "Goa"
+ },
+ "6abb63b1b949737eb7fa2365": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD": "ok",
+   "EARLY BIRD GROUP OF": "ok"
+  },
+  "name": "Harmonic Decibels 14.0 Halloween Edition",
+  "city": "Goa"
+ },
+ "6ab5320cd2d2934b0baf1b69": {
+  "status": "done",
+  "tickets": {
+   "FREE ENTRYTICKETS - GUEST LIST ( LIMITED SPOTS ONLY )": "ok"
+  },
+  "name": "WICKED WONDERLAND - HALLOWEEN  NIGHT PARTY",
+  "city": "Goa"
+ },
+ "6ac9fd7b8179996c080e6f67": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok"
+  },
+  "name": "Halloweeen Special Ft. Yara | Daviant Force Records | Goa",
+  "city": "Goa"
+ },
+ "6abb62aab949737eb7fa22dd": {
+  "status": "done",
+  "tickets": {
+   "Early Bird": "ok",
+   "EARLY BIRD GROUP OF 5": "ok"
+  },
+  "name": "Bassline Travellers 67.0 Night To Sunrise",
+  "city": "Goa"
+ },
+ "6a85b13fb78dcb0804c82d45": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY": "ok",
+   "MALE ENTRY": "ok"
+  },
+  "name": "INDIA DEBUT 2026 ft.NEBAT DRUMS",
+  "city": "Goa"
+ },
+ "6a85b26db78dcb0804c82dd8": {
+  "status": "done",
+  "tickets": {
+   "FEMALE ENTRY": "ok",
+   "MALE ENTRY": "ok"
+  },
+  "name": "INDIA DEBUT 2026 ft.NEBAT DRUMS",
+  "city": "Goa"
+ },
+ "6abc1f73d7b20045d76a045f": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Single Entry": "ok",
+   "VIP Backstage entry": "ok"
+  },
+  "name": "ASCEND EDITION II",
+  "city": "Goa"
+ },
+ "6949150902513128b1ea08ee": {
+  "status": "skipped_redirect",
+  "tickets": {},
+  "name": "NOISE CONTROL X 9BAR",
+  "city": "Goa"
+ },
+ "6a5b1891acaa1f07b81d6a32": {
+  "status": "done",
+  "tickets": {
+   "Tier 1": "ok"
+  },
+  "name": "Primal Void",
+  "city": "Goa"
+ },
+ "6a7979ec9a98a0765d60f559": {
+  "status": "done",
+  "tickets": {
+   "Tier 1": "ok"
+  },
+  "name": "Ritual of the Void | 28-29 December 2026 | Goa",
+  "city": "Goa"
+ },
+ "69d778221bfb62393e95b3a0": {
+  "status": "done",
+  "tickets": {
+   "PHASE 1": "ok"
+  },
+  "name": "VANAGHOTRA - THE DECADE RITUAL",
+  "city": "Goa"
+ },
+ "6a99225b50d9332ff912d104": {
+  "status": "done",
+  "tickets": {
+   "SOLO ENTRY": "ok",
+   "GROUP OF 10 ENTRY": "ok"
+  },
+  "name": "NYE IN HOUSE OF CHAPORA",
+  "city": "Goa"
+ },
+ "69fd7264073f3b23447be50a": {
+  "status": "done",
+  "tickets": {
+   "Tier 2": "ok",
+   "Tier 2 - Group of 5": "ok"
+  },
+  "name": "Unmada Vara | 31 Dec 2026 - 1 Jan 2027 | Goa",
+  "city": "Goa"
+ },
+ "6a880574412e8a6b1a1d10dc": {
+  "status": "done",
+  "tickets": {
+   "Day 4 SINGLE STAG ENTRY": "ok",
+   "Day 9 Couple + Stag Entry": "ok"
+  },
+  "name": "DANDIYA NIGHT AT MOLECULEIFC",
+  "city": "Gurugram"
+ },
+ "6aca3d88e503ee086a76dbc6": {
+  "status": "done",
+  "tickets": {
+   "Pass for 1": "ok"
+  },
+  "name": "90s Nostalgia ft. DJ Siddhant",
+  "city": "Gurugram"
+ },
+ "6ab8d95ab5cd0f5d478dd7f5": {
+  "status": "done",
+  "tickets": {
+   "Early Bird Single Ticket": "ok",
+   "Early Bird Couple Ticket": "ok"
+  },
+  "name": "Garba Ni Raat 2.0 - Dandiya Night 2026",
+  "city": "Gurugram"
+ },
+ "6acaaadce503ee086a773efc": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok",
+   "Group of 5": "ok"
+  },
+  "name": "Byob Club Hopping",
+  "city": "Gurugram"
+ },
+ "6ac627371a329d4bccbc3c10": {
+  "status": "done",
+  "tickets": {
+   "Entry Ticket for One": "ok",
+   "Entry for One (Entry + Food)": "ok"
+  },
+  "name": "Dandiya Nights at Float by Duty Free",
+  "city": "Noida"
+ },
+ "6accbf0c7a00712f53176856": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Disco Dandiya Night",
+  "city": "Noida"
+ },
+ "6ab2cd85258b8262cc783c33": {
+  "status": "done",
+  "tickets": {
+   "EARLY BIRD TICKETS": "ok",
+   "Group of 4 Pass": "ok"
+  },
+  "name": "NIMANTRANA DANDIYA NIGHT",
+  "city": "Noida"
+ },
+ "6ac94a20b96039709d2f641b": {
+  "status": "done",
+  "tickets": {
+   "Entry": "ok"
+  },
+  "name": "Candles & Conversations",
+  "city": "Noida"
+ },
+ "6ace3190f8a84d4a536a5562": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Disco Dandiya Night",
+  "city": "Noida"
+ },
+ "6ace902cc0147867784acb73": {
+  "status": "done",
+  "tickets": {
+   "Couple Entry": "ok"
+  },
+  "name": "Tune In Tuesdays",
+  "city": "Noida"
+ },
+ "6ace308ef8a84d4a536a5282": {
+  "status": "done",
+  "tickets": {
+   "Entry Pass": "ok"
+  },
+  "name": "Dj Rihya At TOY BOY",
+  "city": "Noida"
+ },
+ "6acbaf0060806908fa9c7fa5": {
+  "status": "done",
+  "tickets": {
+   "Early bird": "ok"
+  },
+  "name": "Sundance X stonk : HIIT Garba movement",
+  "city": "Faridabad"
+ }
+}

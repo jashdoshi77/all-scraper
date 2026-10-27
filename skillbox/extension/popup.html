@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font-family: -apple-system, Segoe UI, Arial, sans-serif; width: 680px; padding: 12px; }
+      h1 { font-size: 15px; margin: 0 0 8px; }
+      #count { color: #555; margin-bottom: 8px; }
+      table { width: 100%; border-collapse: collapse; font-size: 11px; max-height: 300px; display: block; overflow-y: auto; }
+      td, th { border-bottom: 1px solid #eee; padding: 3px 4px; text-align: left; white-space: nowrap; }
+      button { margin-top: 10px; padding: 6px 12px; cursor: pointer; }
+      .danger { background: #fdd; }
+    </style>
+  </head>
+  <body>
+    <h1>Skillbox Fee Logger</h1>
+    <div id="count">0 records captured</div>
+    <table id="table">
+      <thead>
+        <tr>
+          <th>Event</th><th>City</th><th>Tag</th><th>Ticket</th><th>Price</th>
+          <th>Handling fee</th><th>GST</th><th>Total</th><th>Fee %</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <button id="export">Export to CSV (Excel)</button>
+    <button id="clear" class="danger">Clear all data</button>
+    <script src="popup.js"></script>
+  </body>
+</html>

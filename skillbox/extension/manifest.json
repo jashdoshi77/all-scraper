@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Skillbox Fee Logger",
+  "version": "1.0",
+  "description": "Records the Handling (convenience) fee Skillbox shows at checkout for music / nightlife / concert / club-gig events in Delhi, Mumbai, Bengaluru, Hyderabad and Goa, with the event's tags and city. Never pays or buys anything.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://www.skillboxes.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.skillboxes.com/*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.skillboxes.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Skillbox Fee Logger"
+  }
+}

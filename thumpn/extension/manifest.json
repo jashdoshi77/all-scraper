@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "thumpN Fee Logger",
+  "version": "1.0",
+  "description": "Records the Booking Fees thumpN shows in the payment summary (ticket, booking fee, GST, total) for every event, with the event's city, venue and tags. Never pays or buys anything.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://thumpn.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://thumpn.com/*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://thumpn.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "thumpN Fee Logger"
+  }
+}

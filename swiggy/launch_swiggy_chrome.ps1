@@ -5,7 +5,7 @@
 # If the browser is already running it is NEVER restarted (a restart can lose the
 # sign-in) - it only makes sure the extension is loaded.
 $here = $PSScriptRoot
-$python = "$here\.venv\Scripts\python.exe"
+$python = "$(Split-Path $here -Parent)\.venv\Scripts\python.exe"
 $chrome = "C:\Program Files\Google\Chrome\Application\chrome.exe"
 $profileDir = "$here\swiggy_profile"
 

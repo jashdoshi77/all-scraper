@@ -11,7 +11,7 @@ party-nightlife categories, and verified against the tag keyword on the page):
 Needs a signed-in Chrome with remote debugging on port 9223 (a separate
 profile from the BookMyShow one). Start it, sign in once, then run this:
   chrome.exe --remote-debugging-port=9223 --enable-unsafe-extension-debugging --user-data-dir="...\\swiggy_profile" https://www.swiggy.com/scenes/...
-The script also loads the extension_swiggy/ extension (the extension keeps its
+The script also loads the extension/ extension (this folder) (the extension keeps its
 own independent record of every fee, with a CSV export button in its popup).
 
   python swiggy_scenes_fees.py --limit 3        # try a few events
@@ -277,8 +277,16 @@ class BrowserGone(Exception):
     pass
 
 
-EXT_DIR = os.path.join(HERE, "extension_swiggy")
-EXT_ID = "kcgglpmdoddabhaficglnkcnlebegdlk"  # fixed by the extension's folder path
+def _ext_id(path):
+    """Chrome derives an unpacked extension's id from its folder path: sha256 of the
+    UTF-16 path, first 32 hex digits mapped to a-p."""
+    import hashlib
+    h = hashlib.sha256(os.path.abspath(path).encode("utf-16-le")).hexdigest()[:32]
+    return "".join(chr(ord("a") + int(c, 16)) for c in h)
+
+
+EXT_DIR = os.path.join(HERE, "extension")
+EXT_ID = _ext_id(EXT_DIR)
 
 
 def ensure_extension(browser):
@@ -429,7 +437,7 @@ def main():
     ap.add_argument("--categories", default="music,party-nightlife")
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--no-extension-load", action="store_true",
-                    help="don't (re)load extension_swiggy through the debug connection")
+                    help="don't (re)load the extension through the debug connection")
     args = ap.parse_args()
 
     cities = [c.strip() for c in args.cities.split(",") if c.strip()]

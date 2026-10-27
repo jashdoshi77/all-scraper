@@ -1,0 +1,113 @@
+{
+ "40527": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Jai Hind – Sound & Light Show",
+  "city": "Delhi"
+ },
+ "40933": {
+  "status": "skipped_sold_out",
+  "tickets": {},
+  "name": "Raksha Navratri Garba Dandiya Mahotsav 3.0",
+  "city": "Delhi"
+ },
+ "41666": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok",
+   "Group of 4 Pass": "ok"
+  },
+  "name": "DHOLIDA",
+  "city": "Delhi"
+ },
+ "41716": {
+  "status": "done",
+  "tickets": {
+   "Kids Pass (Age 5-12 years) || 16th October": "ok",
+   "Male || Season Pass": "ok"
+  },
+  "name": "SURBHI DANDIYA MAHOTSAV",
+  "city": "Delhi"
+ },
+ "41171": {
+  "status": "done",
+  "tickets": {
+   "Day 1 - 16th October": "ok",
+   "Group of 8 || Day 3 ft Rahul Vaidya - 18th October": "ok"
+  },
+  "name": "Raas Navratri Festival | Rahul Vaidya & Backstage Siblings",
+  "city": "Delhi"
+ },
+ "40995": {
+  "status": "done",
+  "tickets": {
+   "Single Pass | 16th Oct": "ok",
+   "Couple Pass | 18th Oct": "ok"
+  },
+  "name": "Pacific Dandiya Nights, Dwarka",
+  "city": "Delhi"
+ },
+ "42032": {
+  "status": "done",
+  "tickets": {
+   "female Pass": "ok",
+   "Family Pass With Veg Dinner": "ok"
+  },
+  "name": "Rangat 2026-Delhi Chapter",
+  "city": "Delhi"
+ },
+ "40399": {
+  "status": "done",
+  "tickets": {
+   "Phase 1 Fan Pass (31st October)": "ok",
+   "Phase 1 Group of 4 Super Fan Season Pass": "ok"
+  },
+  "name": "HorrorCon India - India’s Biggest Halloween Party and Festival",
+  "city": "Delhi"
+ },
+ "41392": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Privilege Presents World #22 Reinier Zonneveld || Delhi",
+  "city": "Delhi"
+ },
+ "42213": {
+  "status": "done",
+  "tickets": {
+   "RSVP/ Free Pass": "ok"
+  },
+  "name": "Fataaka: A Diwali Party That Doesn't Behave Like One",
+  "city": "Delhi"
+ },
+ "42075": {
+  "status": "done",
+  "tickets": {
+   "Couple Pass": "ok"
+  },
+  "name": "BLCK",
+  "city": "Mumbai"
+ },
+ "31384": {
+  "status": "skipped_no_tickets",
+  "tickets": {},
+  "name": "Bar Night with Moonstone Hammock",
+  "city": "Mumbai"
+ },
+ "42247": {
+  "status": "done",
+  "tickets": {
+   "Regular Pass": "ok"
+  },
+  "name": "FULL SPECTRUM 115.0",
+  "city": "Goa"
+ },
+ "38323": {
+  "status": "done",
+  "tickets": {
+   "PHASE 1 TICKET – INDIVIDUAL": "ok",
+   "PHASE 1 - GROUP OF 10": "ok"
+  },
+  "name": "Royal Enfield Motoverse 2026",
+  "city": "Goa"
+ }
+}
