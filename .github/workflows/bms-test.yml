@@ -1,0 +1,17 @@
+name: BMS listing-feed reachability test
+on:
+  workflow_dispatch: {}
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Install Google Chrome + Xvfb
+        run: |
+          wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          sudo apt-get update && sudo apt-get install -y ./google-chrome-stable_current_amd64.deb xvfb
+      - run: xvfb-run --auto-servernum python -u tools/bms_api_test.py
