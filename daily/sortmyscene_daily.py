@@ -54,8 +54,12 @@ def order_call(auth, ev, t):
             return json.loads(urllib.request.urlopen(req, timeout=45).read().decode("utf-8", "replace")), ""
         except urllib.error.HTTPError as e:
             txt = e.read().decode("utf-8", "replace")[:150]
-            if e.code in (401, 403) and "cloudflare" not in txt.lower() and "just a moment" not in txt.lower():
+            low = txt.lower()
+            if "cloudflare" not in low and "just a moment" not in low and (
+                    e.code == 401 or (e.code == 403 and any(w in low for w in ("token", "unauthor", "login", "log in", "expired", "jwt", "session")))):
                 raise SessionExpired(f"HTTP {e.code} {txt}")
+            if e.code in (400, 403, 404, 422) and "message" in low:          # this event's own refusal (e.g. add-on-only ticket), not a login problem
+                return None, f"refused:{txt[:90]}"
             time.sleep(10 * (k + 1))
             last = f"http_{e.code}:{txt}"
         except Exception as e:
