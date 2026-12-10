@@ -22,3 +22,8 @@ swiggy_scenes_cache.jsonl
 skillbox_profile/
 sortmyscene_profile/
 thumpn_profile/
+
+# logs and scratch
+*.log
+.DS_Store
+thumpn/discovery.log

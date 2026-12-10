@@ -168,11 +168,7 @@ class Api:
         self.pg = te.open_page(ctx)
 
     def reopen(self):
-        try:
-            self.pg.close()
-        except Exception:
-            pass
-        self.pg = te.open_page(self.ctx)
+        self.pg = te.open_page(self.ctx)         # reuses the same tab (a new tab/window would pull Chrome to the front)
 
     def call(self, method, path, body=None, tries=4):
         """-> (status, parsed json or text). Retries Cloudflare / transient failures; a 401 means signed out."""
@@ -448,14 +444,15 @@ def main():
     with sync_playwright() as p:
         try:
             browser = p.chromium.connect_over_cdp(te.CDP)
-        except Exception:
-            print(f"!! No thumpN Chrome is listening on {te.CDP}. Start launch_thumpn_chrome.ps1, log in to thumpN in that "
-                  f"window, then rerun.")
+        except Exception as e:
+            print(f"!! No thumpN Chrome is listening on {te.CDP} ({str(e)[:200]}). Run thumpn/launch_thumpn_chrome.sh "
+                  f"(FOREGROUND=1 to log in), then rerun.")
             sys.exit(2)
         ctx = browser.contexts[0]
         keepalive = ctx.pages[0] if ctx.pages else ctx.new_page()      # never close the last tab (Chrome would quit)
         api = Api(ctx)
         beat()
+        te.HOOK = beat
         _watchdog()
 
         # the event list (rebuilt when older than 6 hours)
@@ -554,10 +551,7 @@ def main():
             api.call("POST", "/api/cart/clear", tries=1)       # leave no cart behind
         except Exception:
             pass
-        try:
-            api.pg.close()
-        except Exception:
-            pass
+        # the tab is left open on purpose: closing the last tab leaves Chrome with no window to reattach to
     n = write_csv()
     coverage(scope, status)
     print(f"\nDone for now. CSV: {OUT_CSV} ({n} rows)")

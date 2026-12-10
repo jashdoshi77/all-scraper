@@ -39,6 +39,14 @@ JOBS = {
         "log": "automation_log.jsonl",
         "csv": "convenience_fees.csv",
     },
+    "theatre": {
+        "cities": ["delhi", "mumbai", "bengaluru", "hyderabad", "pune", "chennai", "kolkata", "ahmedabad"],
+        "listings": ["plays"],
+        "source": "api",
+        "processed": "processed_theatre.json",
+        "log": "automation_log_theatre.jsonl",
+        "csv": "theatre_fees.csv",
+    },
     "gigs": {
         "cities": ["delhi", "mumbai", "bengaluru", "hyderabad", "goa"],
         "listings": ["club-gigs", "music-shows"],
@@ -75,6 +83,9 @@ CITY_TITLE_ALIASES = {
     "lucknow": ["Lucknow"],
     "chandigarh": ["Chandigarh"],
     "hyderabad": ["Hyderabad", "Secunderabad"],
+    "pune": ["Pune", "Pimpri", "Chinchwad"],
+    "chennai": ["Chennai"],
+    "kolkata": ["Kolkata", "Calcutta"],
     "goa": ["Goa", "Panaji", "Panjim", "Calangute", "Baga", "Anjuna", "Vagator",
             "Candolim", "Assagao", "Morjim", "Arpora", "Siolim"],
 }
@@ -188,6 +199,22 @@ def collect_listing_via_api(page, listing_url, limit, max_pages=80):
             if "url" in seen_req:
                 break
             page.wait_for_timeout(500)
+        if "url" not in seen_req:
+            # A hard load of a listing no longer fires the feed call (the page is server-rendered with just
+            # the first ~20 events); it fires when the listing is reached by client-side navigation from the
+            # city's home page. Do exactly that.
+            slug = listing_url.rsplit("/explore/", 1)[1]
+            home = "https://in.bookmyshow.com/explore/home/" + slug.rsplit("-", 1)[1]
+            try:
+                page.goto(home, wait_until="load", timeout=30000)
+                page.wait_for_timeout(1500)
+                page.locator(f"a[href*='explore/{slug}']").first.click(timeout=8000)
+            except Exception:
+                return None
+            for _ in range(30):
+                if "url" in seen_req:
+                    break
+                page.wait_for_timeout(500)
         if "url" not in seen_req:
             return None
     finally:
@@ -451,6 +478,22 @@ def select_first_date_and_proceed(page):
     except PWTimeout:
         return False
     pace()
+    # Some events add a "Select Time" step after the date: Proceed stays disabled until a slot is chosen.
+    page.wait_for_timeout(800)
+    if re.search(r"select time", page.evaluate("document.body.innerText"), re.IGNORECASE):
+        slot = page.evaluate(
+            """() => {
+                const el = Array.from(document.querySelectorAll('div, button, span')).find(e =>
+                    e.children.length === 0 && /^\\d{1,2}:\\d{2}\\s?(AM|PM)$/i.test((e.textContent || '').trim()));
+                return el ? el.textContent.trim() : null;
+            }"""
+        )
+        if slot:
+            try:
+                page.get_by_text(slot, exact=True).first.click(timeout=5000)
+            except PWTimeout:
+                return False
+            pace()
     if not click_proceed_like(page):
         return False
     pace()

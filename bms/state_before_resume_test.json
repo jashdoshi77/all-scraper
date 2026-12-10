@@ -1,0 +1,4726 @@
+{
+ "https://in.bookmyshow.com/plays/sardar-the-game-changer/ET00492120": {
+  "eventName": "Sardar - The Architect Of United India",
+  "city": "mumbai",
+  "feedVenue": "Nehru Centre Auditorium, Worli: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "done",
+  "flow": "seat_map",
+  "tiersSeen": "Category 6 ₹999; Category 5 ₹1499; Category 4 ₹2499; Category 3 ₹3599; Category 2 ₹4599; Category 1 ₹4999",
+  "showDateTime": "Sat, 28 Nov, 2026 07:00 PM",
+  "venueName": "Nehru Centre Auditorium, Worli: Mumbai (Nehru Centre)",
+  "capturedAt": "2026-10-30T13:57:02",
+  "seatUrl": "https://in.bookmyshow.com/plays/sardar-the-game-changer/ET00492120/seatscanvas/NECE/10589",
+  "minTier": "Category 6",
+  "minPrice": 999.0,
+  "minFee": 82.51,
+  "minOrderTotal": 1081.51,
+  "maxTier": "Category 1",
+  "maxPrice": 4999.0,
+  "maxFee": 412.91,
+  "maxOrderTotal": 5411.91,
+  "note": "",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/rameshwaram-your-emotions-in-the-ramayan/ET00524108": {
+  "eventName": "Rameshwaram - Your Emotions in the Ramayan",
+  "city": "mumbai",
+  "feedVenue": "The Habitat: Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "done",
+  "flow": "general",
+  "tiersSeen": "EARLY BIRD - ONLY ENTRY ₹100",
+  "minTier": "EARLY BIRD - ONLY ENTRY",
+  "minPrice": 100.0,
+  "minFee": 8.26,
+  "minOrderTotal": 108.26,
+  "showDateTime": "Sun, 6 Dec, 2026 05:00 PM",
+  "venueName": "The Habitat: Mumbai (The Habitat Mumbai)",
+  "maxTier": "EARLY BIRD - ONLY ENTRY",
+  "maxPrice": 100.0,
+  "maxFee": 8.26,
+  "maxOrderTotal": 108.26,
+  "capturedAt": "2026-10-30T13:37:54",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/a-study-of-fear/ET00518368": {
+  "eventName": "A Study of Fear",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "English/Urdu/Hindi",
+  "status": "done",
+  "flow": "general",
+  "tiersSeen": "STANDARD + ₹649",
+  "minTier": "STANDARD +",
+  "minPrice": 649.0,
+  "minFee": 53.61,
+  "minOrderTotal": 702.61,
+  "showDateTime": "Fri, 30 Oct, 2026 08:00 PM",
+  "venueName": "Rangshila Theatre, Andheri: Mumbai (Rangshila Theatre, Andher)",
+  "maxTier": "STANDARD +",
+  "maxPrice": 649.0,
+  "maxFee": 53.61,
+  "maxOrderTotal": 702.61,
+  "capturedAt": "2026-10-30T13:38:21",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/naatakwaale-s-the-last-exam/ET00522592": {
+  "eventName": "Naatakwaale's The Last Exam",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "skipped_no_date",
+  "flow": "",
+  "note": "no_date",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/table-for-three/ET00523322": {
+  "eventName": "Table for Three",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "Hindi/English/Hinglish",
+  "status": "skipped_no_date",
+  "flow": "",
+  "note": "no_date",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/maa-da-laadla-a-story-by-parminder/ET00523420": {
+  "eventName": "Maa Da Laadla - A Story by Parminder",
+  "city": "mumbai",
+  "feedVenue": "The Habitat: Mumbai",
+  "feedLanguage": "English/Hindi/Punjabi",
+  "status": "done",
+  "flow": "general",
+  "tiersSeen": "TICKET FOR ONE ₹349; TICKET FOR TWO ₹599; TICKET FOR FOUR ₹999",
+  "showDateTime": "Sat, 19 Dec, 2026 07:00 PM",
+  "venueName": "The Habitat: Mumbai (The Habitat Mumbai)",
+  "capturedAt": "2026-10-30T13:57:52",
+  "minTier": "TICKET FOR ONE",
+  "minPrice": 349.0,
+  "minFee": 28.83,
+  "minOrderTotal": 377.83,
+  "maxTier": "TICKET FOR FOUR",
+  "maxPrice": 999.0,
+  "maxFee": 82.51,
+  "maxOrderTotal": 1081.51,
+  "note": "",
+  "listedIn": "mumbai, bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/jismaan-ton-paar/ET00521991": {
+  "eventName": "Jismaan Ton Paar",
+  "city": "mumbai",
+  "feedVenue": "Studio Tamaasha: Mumbai",
+  "feedLanguage": "English/Hindi/Punjabi",
+  "status": "done",
+  "flow": "general",
+  "tiersSeen": "FLOOR SEATING ₹250; BENCH SEATING ₹450",
+  "showDateTime": "Sun, 1 Nov, 2026 07:00 PM",
+  "venueName": "Studio Tamaasha: Mumbai (Studio Tamaasha Mumbai)",
+  "capturedAt": "2026-10-30T13:57:23",
+  "minTier": "FLOOR SEATING",
+  "minPrice": 250.0,
+  "minFee": 20.66,
+  "minOrderTotal": 270.66,
+  "maxTier": "BENCH SEATING",
+  "maxPrice": 450.0,
+  "maxFee": 37.18,
+  "maxOrderTotal": 487.18,
+  "note": "",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/raat-ki-raniyaan/ET00523323": {
+  "eventName": "RAAT KI RANIYAAN",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "English/Hindi",
+  "status": "done",
+  "flow": "general",
+  "tiersSeen": "TICKET FOR ONE ₹350",
+  "minTier": "TICKET FOR ONE",
+  "minPrice": 350.0,
+  "minFee": 28.92,
+  "minOrderTotal": 378.92,
+  "showDateTime": "Sat, 14 Nov, 2026 06:30 PM",
+  "venueName": "Rangshila Theatre, Andheri: Mumbai (Rangshila Theatre, Andher)",
+  "maxTier": "TICKET FOR ONE",
+  "maxPrice": 350.0,
+  "maxFee": 28.92,
+  "maxOrderTotal": 378.92,
+  "capturedAt": "2026-10-30T13:41:15",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/art/ET00523895": {
+  "eventName": "ART",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "English/Hindi/Hinglish",
+  "status": "skipped_no_date",
+  "flow": "",
+  "note": "no_date",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/breast-of-luck/et3q212720": {
+  "eventName": "Breast Of Luck",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/river-moving-through-desert-or-bus-stand-vnm/ET00519461": {
+  "eventName": "River Moving Through Desert or Bus Stand (VNM)",
+  "city": "mumbai",
+  "feedVenue": "Artisan Coterie: Mumbai",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/darna-zaroori-hai-an-improv-comedy-halloween-show/ET00523360": {
+  "eventName": "Darna Zaroori hai An Improv Comedy Halloween Show",
+  "city": "mumbai",
+  "feedVenue": "Title Waves: Mumbai",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/good-morning-mumbai/ET00328333": {
+  "eventName": "GOOD MORNING-MUMBAI",
+  "city": "mumbai",
+  "feedVenue": "Dorangos Hall 1: Bandra",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/to-be-or-a-doo-be/ET00523091": {
+  "eventName": "To be or a doo be",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/my-name-is-jaan/etb73z6o7p": {
+  "eventName": "My Name is Jaan",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Bengali/Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/sugandhi-hatak/ET00335343": {
+  "eventName": "Parichay Theatre presents : Sugandhi (Hatak)",
+  "city": "mumbai",
+  "feedVenue": "Parichay Theatre Association: Andheri, Mumbai",
+  "feedLanguage": "English/Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aap-se-hum-hain/ET00523461": {
+  "eventName": "Aap Se Hum Hain",
+  "city": "mumbai",
+  "feedVenue": "Veda Black Box By Veda Factory: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/cuckoo-naashta/ET00326584": {
+  "eventName": "Cuckoo + Naashta",
+  "city": "mumbai",
+  "feedVenue": "Dorangos Hall 1: Bandra",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/lights-camera-reaction/ET00328331": {
+  "eventName": "LIGHTS CAMERA REACTION",
+  "city": "mumbai",
+  "feedVenue": "Dorangos Hall 1: Bandra",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-mahima-sogani-show/ET00513299": {
+  "eventName": "The Mahima Sogani Show",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/vanam-s-i-don-t-want-a-husband-i-want-a-wife/etw4o6cr35": {
+  "eventName": "VanaM's I DON'T WANT A HUSBAND, I WANT A WIFE!",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ethdbtp689": {
+  "eventName": "Farewell: An Entropy of Separation",
+  "city": "mumbai",
+  "feedVenue": "Sophia Bhabha Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi, mumbai, pune, kolkata, ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/shikayla-gelo-ek/ET00420951": {
+  "eventName": "SHIKAYLA GELO EK ",
+  "city": "mumbai",
+  "feedVenue": "Yashwant Natya Mandir: Matunga",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/jar-tar-chi-goshta/ET00459487": {
+  "eventName": "Jar Tar Chi Goshta ",
+  "city": "mumbai",
+  "feedVenue": "Yashwant Natya Mandir: Matunga",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/manoj-muntashir-s-krishna-radha-se-ranbhumi-tak/eteq4b2vm4": {
+  "eventName": "Manoj Muntashir's  Krishna - Radha Se Ranbhumi Tak",
+  "city": "mumbai",
+  "feedVenue": "Jamshed Bhabha Theatre: NCPA",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/sambhavami-yuge-yuge/ettcowi3we": {
+  "eventName": "Sambhavami Yugey Yugey",
+  "city": "mumbai",
+  "feedVenue": "Aditya Birla Theatre: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/23-va-majala/etu7vh5cx6": {
+  "eventName": "23 VA MAJALA",
+  "city": "mumbai",
+  "feedVenue": "Ravindra Natya Mandir: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/traasadi-by-kaith-handa/ET00510352": {
+  "eventName": "TRAASADI by Kaith Handa",
+  "city": "mumbai",
+  "feedVenue": "Funkaar Studio: Andheri",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/lagna-panchami/ET00476942": {
+  "eventName": "Lagna Panchami ",
+  "city": "mumbai",
+  "feedVenue": "Prabodhankar Thackeray Audi: Borivali(W)",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/charlie-and-the-chocolate-factory/et1b0ix0h5": {
+  "eventName": "Charlie and The Chocolate Factory",
+  "city": "mumbai",
+  "feedVenue": "Aditya Birla Theatre: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tharlay-forever/ET00464986": {
+  "eventName": "THARLAY FOREVERR",
+  "city": "mumbai",
+  "feedVenue": "Yashwant Natya Mandir: Matunga",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/ghasiram-kotwal/et055w0731": {
+  "eventName": "Ghasiram Kotwal",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tom-jerry/ET00505603": {
+  "eventName": "TOM & JERRY",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/hi-dosti-tutaychi-naay/ET00515978": {
+  "eventName": "Hi Dosti Tutaychi Naay",
+  "city": "mumbai",
+  "feedVenue": "Prabodhankar Thackeray Audi: Borivali(W)",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "delhi, mumbai, bengaluru, hyderabad, pune, chennai, kolkata, ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/pudhchya-shukrawari-saat-waajtaa/ET00494281": {
+  "eventName": "Pudhchya Shukrawari Saat Waajtaa",
+  "city": "mumbai",
+  "feedVenue": "Dinanath Mangeshkar Natyagruha: Vile Parle",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/animal/etot93es07": {
+  "eventName": "Animal",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/sanga-kasa-jagaycha/ET00494978": {
+  "eventName": "Sanga, Kasa Jagaycha..?",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/lagna-panchami/et33go4yg8": {
+  "eventName": "Lagna Panchami",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/6-feet-apart-vydushak-natya-mahotsav/ET00519462": {
+  "eventName": "6 FEET APART (Vydushak Natya Mahotsav)",
+  "city": "mumbai",
+  "feedVenue": "Artisan Coterie: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/eklavya-the-wronged/et7k8bx5q4": {
+  "eventName": "Eklavya - The Wronged",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/chiranjeev-perfect-bighadalay/ET00467606": {
+  "eventName": "CHIRANJEEV PERFECT BIGHADALAY",
+  "city": "mumbai",
+  "feedVenue": "Prabodhankar Thackeray Audi: Borivali(W)",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/madhuri-dixit/ET00357556": {
+  "eventName": "Madhuri v/s Dixit - Hindi Play (Mumbai)",
+  "city": "mumbai",
+  "feedVenue": "Aspee Auditorium - Malad West: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/shikayala-gelo-ek/etg819959t": {
+  "eventName": "Shikayala Gelo Ek",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/makadchale/ET00466989": {
+  "eventName": "Makadchale",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/naad-taal-vadkancha/eti795zp10": {
+  "eventName": "Naad- Taal vadkancha",
+  "city": "mumbai",
+  "feedVenue": "Yashwant Natya Mandir: Matunga",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aladdin-the-world-s-first-ai-powered-musical/ET00455325": {
+  "eventName": "ALADDIN - THE WORLD'S FIRST AI POWERED MUSICAL",
+  "city": "mumbai",
+  "feedVenue": "Royal Opera House Theatre: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/bhumika/etmf0xo76o": {
+  "eventName": "Bhumika",
+  "city": "mumbai",
+  "feedVenue": "Ram Ganesh Gadkari Rangayatan: Thane",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "delhi, mumbai, bengaluru, hyderabad, pune, chennai, kolkata, ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/kabira-khada-bazaar-mein/ET00523756": {
+  "eventName": "Kabira Khada Bazaar Mein",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "₹ 300",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/abba-tribute-show/ET00107138": {
+  "eventName": "Abba - Tribute Show",
+  "city": "mumbai",
+  "feedVenue": "Royal Opera House Theatre: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/main-pal-do-pal-ka-shayar-hoon/ET00416146": {
+  "eventName": "Main Pal Do Pal Ka Shayar Hoon",
+  "city": "mumbai",
+  "feedVenue": "The Studio Theatre, NMACC",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/broken-images/eti797ke0g": {
+  "eventName": "BROKEN IMAGES",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/pahili-lagnachi-dusari-premachi/ET00512662": {
+  "eventName": "Pahili Lagnachi Dusari Premachi",
+  "city": "mumbai",
+  "feedVenue": "Ram Ganesh Gadkari Rangayatan: Thane",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aranya-s-eak-haare-hue-kavi-ki-safal-kavita/ett4lij7u3": {
+  "eventName": "aRANYA's EAK HAARE HUE KAVI KI SAFAL KAVITA",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/nathuram-godse-e-marvuj-padshe/etbxor68m6": {
+  "eventName": "Nathuram Godse E Marvuj Padshe",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/pita-ka-naach/ET00521977": {
+  "eventName": "Pita Ka Naach",
+  "city": "mumbai",
+  "feedVenue": "Sahitya Mandir Sabhagruha, Vashi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/saransh-productions-hamsa/et3z5stdj3": {
+  "eventName": "Saransh Productions' HAMSA",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/taj-mahal-ka-tender/et51272z48": {
+  "eventName": "Taj Mahal Ka Tender",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/is-there-room-on-the-broom-a-twisted-tale/ET00500066": {
+  "eventName": "IS THERE ROOM ON THE BROOM - A Twisted Tale",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ipta-mumbai-s-taj-mahal-ka-tender/ET00475556": {
+  "eventName": "IPTA Mumbai's Taj Mahal Ka Tender",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/belly-of-the-beast/et4s8vefth": {
+  "eventName": "Belly Of The Beast",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/dastangoi-collective-s-dastan-e-musavvir-jadu/etsw91059k": {
+  "eventName": "Dastangoi Collective's DASTAN-E-MUSAVVIR JADU",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindustani/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/begum-barve/et1qzae20x": {
+  "eventName": "Begum Barve",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/vichha-mazi-puri-kara/ET00509495": {
+  "eventName": "Vichha Mazi Puri Kara",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ufff-yellam-sari-agidum/ET00490625": {
+  "eventName": "Ufff... Yellam Sari Agidum ",
+  "city": "mumbai",
+  "feedVenue": "The Habitat: Mumbai",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "mumbai, bengaluru, hyderabad, chennai"
+ },
+ "https://in.bookmyshow.com/plays/kahaniyan-sunaata-hun/ET00521309": {
+  "eventName": "Kahaniyan Sunaata Hun",
+  "city": "mumbai",
+  "feedVenue": "Hotel Rang Sharda: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/kavi-kehna-chahte-hai/ET00522671": {
+  "eventName": "Kavi kehna Chahte Hai...",
+  "city": "mumbai",
+  "feedVenue": "Third Bell Studios: Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aadaab-main-premchand-hoon/ET00445989": {
+  "eventName": "Aadaab Main Premchand Hoon",
+  "city": "mumbai",
+  "feedVenue": "Shakuntalam Studio: Mumbai",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/antaray/ET00522832": {
+  "eventName": "Antaray",
+  "city": "mumbai",
+  "feedVenue": "Ravindra Natya Mandir, Mini Theatre: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/narhar-kurundkar-the-story-of-a-thinker/et0kf473py": {
+  "eventName": "Narhar Kurundkar - The Story of a Thinker",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ghost-encounters-connect-live-paranormal-show/ET00522988": {
+  "eventName": "Ghost Encounters Connect - Live Paranormal Show",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "₹ 699",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/alag-is-not-galat/ET00513298": {
+  "eventName": "Alag Is Not Galat",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tathastu-a-gujarati-play/ET00500312": {
+  "eventName": "TATHASTU - A Gujarati Play ",
+  "city": "mumbai",
+  "feedVenue": "Smt. Zaverben Popatlal Sabhagraha",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/surprise-show/ET00518611": {
+  "eventName": "Surprise Show..",
+  "city": "mumbai",
+  "feedVenue": "Third Bell Studios: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/karamjale-brothers/et4p356yao": {
+  "eventName": "Karamjale Brothers",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mad-sakharam/ET00418840": {
+  "eventName": "Mad Sakharam",
+  "city": "mumbai",
+  "feedVenue": "The Cube, NMACC",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mad-sakharam/ET00509080": {
+  "eventName": "Mad Sakharam",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/things-they-could-not-hear/ET00523670": {
+  "eventName": "Things They Could Not Hear",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-gruffalo/ET00447791": {
+  "eventName": "Grufalo - A Twisted Tale - NCPA",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/yatri-s-sanki-raja/etq950j4j3": {
+  "eventName": "Yatri's SANKI RAJA",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/kommune-presents-bohot-zor-se-pyaar-laga-hai/ET00522736": {
+  "eventName": "Kommune presents Bohot Zor Se Pyaar Laga Hai",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "₹ 499",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/jethalal-malamal/et978m2n7z": {
+  "eventName": "Jethabhai Malamaal",
+  "city": "mumbai",
+  "feedVenue": "Aspee Auditorium - Malad West: Mumbai",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ekj-vaar-guru-vaar/etc2gd8332": {
+  "eventName": "EKJ VAAR GURU VAAR",
+  "city": "mumbai",
+  "feedVenue": "Tejpal Auditorium: Mumbai",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/d-for-drama-bombay-s-ashant-prashant/et10983e5w": {
+  "eventName": "D For Drama Bombay's ASHANT PRASHANT",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/sunn/ET00521233": {
+  "eventName": "Sunn ",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mahanayak/ET00516681": {
+  "eventName": "MAHANAYAK ",
+  "city": "mumbai",
+  "feedVenue": "Veda Kunba Theatre: Mumbai",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-haber-dilemma/ET00516434": {
+  "eventName": "The Haber Dilemma",
+  "city": "mumbai",
+  "feedVenue": "Studio Tamaasha: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ajiib-dastan-hai-yeh/ET00517342": {
+  "eventName": "ajiib dastan hai yeh!",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "Urdu/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ipta-mumbai-s-bhooke-bhajan-na-hoye-gopala/ET00345407": {
+  "eventName": "IPTA Mumbai: Bhooke Bhajan Na Hoye Gopala",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-bombay-repertory-s-patangbaaz/et221yggx1": {
+  "eventName": "The Bombay Repertory's  PATANGBAAZ",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/goodboy/ET00523972": {
+  "eventName": "Goodboy",
+  "city": "mumbai",
+  "feedVenue": "Third Bell Studios: Mumbai",
+  "feedLanguage": "Hindi/Bhojpuri",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ek-lamha-zindagi-a-love-story-1938-1979/etqvo75763": {
+  "eventName": "Ek Lamha Zindagi - - A Love Story 1938-1979",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/a-bhau-dok-nako-khau/ET00495994": {
+  "eventName": "A Bhau Dok Nako Khau",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/qissebaazi/ET00426270": {
+  "eventName": "Qissebaazi",
+  "city": "mumbai",
+  "feedVenue": "The Cube, NMACC",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/lagna-panchami/ET00481344": {
+  "eventName": "Lagna Panchami",
+  "city": "mumbai",
+  "feedVenue": "Sant Eknath Rang Mandir: Aurangabad",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/poor-box-productions-eden-creek-bengal/ET00477701": {
+  "eventName": "Poor-Box Productions' EDEN CREEK, BENGAL",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/parichay-theatre-weekend-batch-individual-class/ET00518988": {
+  "eventName": "Parichay Theatre - Weekend Batch(Individual class)",
+  "city": "mumbai",
+  "feedVenue": "Parichay Theatre Association: Andheri, Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-great-indian-musical-civilization-to-nation/ET00353018": {
+  "eventName": "The Great Indian Musical: Civilization To Nation",
+  "city": "mumbai",
+  "feedVenue": "The Grand Theatre, NMACC",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/punha-nakki-bhetu/etx529s304": {
+  "eventName": "Punha Nakki Bhetu",
+  "city": "mumbai",
+  "feedVenue": "Ram Ganesh Gadkari Rangayatan: Thane",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/halloween-party/ET00523699": {
+  "eventName": "Halloween Party ",
+  "city": "mumbai",
+  "feedVenue": "Crossword Kemps Corner: Mumbai",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/all-the-best/ET00384424": {
+  "eventName": "All The Best",
+  "city": "mumbai",
+  "feedVenue": "Acharya Pralhad Keshav Atre RangMandir: Kalyan",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/sangeet-dev-bhabhali/ET00067248": {
+  "eventName": "Sangeet Devbabhali",
+  "city": "mumbai",
+  "feedVenue": "Acharya Pralhad Keshav Atre RangMandir: Kalyan",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/kutumb-kirrtan/ET00436909": {
+  "eventName": "KUTUMB KIRRTAN",
+  "city": "mumbai",
+  "feedVenue": "Acharya Pralhad Keshav Atre RangMandir: Kalyan",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ekada-pahava-karun/ET00470551": {
+  "eventName": "Ekada Pahava Karun",
+  "city": "mumbai",
+  "feedVenue": "Vishnudas Bhave Natyagruha: Navi Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/katkon-trikon/ET00509046": {
+  "eventName": "KATKON TRIKON",
+  "city": "mumbai",
+  "feedVenue": "Dinanath Mangeshkar Natyagruha: Vile Parle",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/fats-thearts-eklavya-the-wronged/et64uj06we": {
+  "eventName": "Fats Thearts' EKLAVYA- the wronged",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/katkon-trikon/etuh4s64ac": {
+  "eventName": "Katkon Trikon",
+  "city": "mumbai",
+  "feedVenue": "Aditya Birla Theatre: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/vhay-i-am-savitribai-phule/ett84szz5g": {
+  "eventName": "Vhay! I am Savitribai Phule",
+  "city": "mumbai",
+  "feedVenue": "Aditya Birla (Mini) Theatre: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/dostiche-dukan/etz9z905a2": {
+  "eventName": "Dostiche Dukan",
+  "city": "mumbai",
+  "feedVenue": "Aditya Birla Theatre: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ranaragini-tararani/etu6lf4mgp": {
+  "eventName": "Ranaragini Tararani",
+  "city": "mumbai",
+  "feedVenue": "Dinanath Mangeshkar Natyagruha: Vile Parle",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/a-streetcar-named-desire/ET00524238": {
+  "eventName": "A Streetcar Named Desire",
+  "city": "mumbai",
+  "feedVenue": "Chimbai Village Theatre: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/savita-damodar-parajape/ET00471247": {
+  "eventName": "Savita Damodar Paranjape",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/chakrvyuh/et3mkm937h": {
+  "eventName": "CHAKRVYUH ",
+  "city": "mumbai",
+  "feedVenue": "Aspee Auditorium - Malad West: Mumbai",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tathastu-a-gujarati-play/etbqk82314": {
+  "eventName": "Tathastu - A Gujarati Play",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/albattya-galbattya/ET00462051": {
+  "eventName": "Albattya Galbattya - Marathi Play ",
+  "city": "mumbai",
+  "feedVenue": "Adya Krantiveer Vasudev Balwant Phadke : Panvel",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/vhay-i-am-savitribai-phule/ET00509580": {
+  "eventName": "Vhay, I am Savitribai Phule!",
+  "city": "mumbai",
+  "feedVenue": "National Gallery Of Modern Art: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/maangu-vis-aape-tris-jay-dwarkadhish/ET00506532": {
+  "eventName": "Maangu Vis Aape Tris, Jay Dwarkadhish",
+  "city": "mumbai",
+  "feedVenue": "Prabodhankar Thackeray Audi: Borivali(W)",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ipta-mumbai-s-kashmakash/ET00345411": {
+  "eventName": "IPTA Mumbai's Kashmakash",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/asen-me-nasen-me/ET00421962": {
+  "eventName": "Asen Me Nasen Me",
+  "city": "mumbai",
+  "feedVenue": "Mahakavi Kalidas Natyamandir: Mulund",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aadaab-main-premchand-hoon/ET00445984": {
+  "eventName": "Aadaab Main Premchand Hoon",
+  "city": "mumbai",
+  "feedVenue": "Shakuntalam Studio: Mumbai",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mahogatha/et4270f63y": {
+  "eventName": "Mahogatha",
+  "city": "mumbai",
+  "feedVenue": "The Cube, NMACC",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/bhumika/et1mx09zev": {
+  "eventName": "Bhumika",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/one-flew-over-the-cuckoo-s-nest/et58v39aje": {
+  "eventName": "One Flew Over the Cuckoo's Nest",
+  "city": "mumbai",
+  "feedVenue": "Aditya Birla Theatre: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/hasna-jaroori-hai/etd422qi18": {
+  "eventName": "Hasna Jaroori Hai",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/siddhus-of-upper-juhu/etmayl0g43": {
+  "eventName": "Siddhus Of Upper Juhu",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/shreeman-shreemati/et004n3w2g": {
+  "eventName": "SHREEMAN SHREEMATI",
+  "city": "mumbai",
+  "feedVenue": "Ram Ganesh Gadkari Rangayatan: Thane",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/ishq-jale-toh-jale-aesa/ET00391860": {
+  "eventName": "Ishq Jale Toh Jale Aesa",
+  "city": "mumbai",
+  "feedVenue": "Shakuntalam Studio: Mumbai",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ishq-us-daur-ka/ET00459064": {
+  "eventName": "Ishq us daur ka",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/uchhad/ET00516766": {
+  "eventName": "Uchhaad",
+  "city": "mumbai",
+  "feedVenue": "Ravindra Natya Mandir, Mini Theatre: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/where-there-s-a-will/ET00513998": {
+  "eventName": "Where there's a will",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hinglish",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/patra-patri/et6331d22a": {
+  "eventName": "Patra Patri",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/dastangoi-collective-s-dastan-e-raahi/etg516i304": {
+  "eventName": "Dastangoi Collective's DASTAN-E-RAAHI",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindustani/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/it-s-a-wonderful-life/etyy22ehcw": {
+  "eventName": "It's A Wonderful Life",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/rakshas-shaktiman-mul-yuktiman/ET00376019": {
+  "eventName": "Rakshas Shaktiman Mul Yuktiman",
+  "city": "mumbai",
+  "feedVenue": "Mahakavi Kalidas Natyamandir: Mulund",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-departed-dawn/ET00510697": {
+  "eventName": "The Departed Dawn",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/namak-mirch/etabybtd1s": {
+  "eventName": "Namak Mirch",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/rangshila-theatre-group-s-borrowed-soil/etu89q84r2": {
+  "eventName": "Rangshila Theatre Group's RELIYA BAIRAN",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/bhramacha-bhopla/ET00470180": {
+  "eventName": "BHRAMACHA BHOPLA",
+  "city": "mumbai",
+  "feedVenue": "Prabodhankar Thackeray Audi: Borivali(W)",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/eka-lagnachi-pudhchi-gosht/ET00086550": {
+  "eventName": " Eka Lagnachi Pudhchi Gosht",
+  "city": "mumbai",
+  "feedVenue": "Ram Ganesh Gadkari Rangayatan: Thane",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/lala-kirodimal-sons/ET00519870": {
+  "eventName": "Lala Kirodimal & Sons",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/gurudev-ane-gandhi/etei4h08w3": {
+  "eventName": "Gurudev Ane Gandhi",
+  "city": "mumbai",
+  "feedVenue": "The Cube, NMACC",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00514063": {
+  "eventName": "Kahanibaaz By Ashish Vidyarthi",
+  "city": "mumbai",
+  "feedVenue": "The Habitat: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-old-man-and-the-sea-kathakali-of-morrow/ET00510698": {
+  "eventName": "The Old Man and the Sea - Kathakali of Morrow",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Malayalam/Sanskrit",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/akvarious-productions-the-crocodile/et40xqp7u4": {
+  "eventName": "Akvarious Productions' THE CROCODILE",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/natakghar-the-box-pune-s-eka-natacha-mrutyu/etcc4909ve": {
+  "eventName": "Natakghar & The Box, Pune's EKA NATACHA MRUTYU",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/annoyance/et90gc3162": {
+  "eventName": "Annoyance",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aaradhya-daivat/et6z0a0qn5": {
+  "eventName": "Aaradhya Daivat",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/abb-vithoba-bolu-lagla/ET00473984": {
+  "eventName": "Abb Vithoba Bolu Lagla",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/piano/etc2it4u4i": {
+  "eventName": "Piano",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-f-word/et6q708cgi": {
+  "eventName": "The F Word",
+  "city": "mumbai",
+  "feedVenue": "Aditya Birla Theatre: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/poor-box-the-vagina-monologues-in-english-a/ET00420649": {
+  "eventName": "Poor-Box: THE VAGINA MONOLOGUES IN ENGLISH (A)",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/raj-kachori-the-time-machine-kids-special/ET00519465": {
+  "eventName": "Raj-Kachori & the Time Machine(Kids Special)",
+  "city": "mumbai",
+  "feedVenue": "Artisan Coterie: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/punaha-theatre-udupi-s-pushp/etbg54s1ia": {
+  "eventName": "Punaha Theatre Udupi's PUSHP",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/jivto-rehje-january-sudhi/ET00503553": {
+  "eventName": "JIVTO REHJE JANUARY SUDHI",
+  "city": "mumbai",
+  "feedVenue": "Nehru Centre Auditorium, Worli: Mumbai",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/nihsango-ishwar/ET00510695": {
+  "eventName": "Nihsango Ishwar",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mai-ab-bhi-wahin-hun/ET00519218": {
+  "eventName": "Main Ab Bhi Wahin Hun",
+  "city": "mumbai",
+  "feedVenue": "Rasa- The Stage: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/shivaji-underground-in-bhimnagar-mohalla/ET00455674": {
+  "eventName": "Shivaji Underground in Bheemnagar Mohalla",
+  "city": "mumbai",
+  "feedVenue": "Acharya Pralhad Keshav Atre RangMandir: Kalyan",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/kela-tuka-ni-zala-maka/ET00496213": {
+  "eventName": "KELA TUKA NI ZALA MAKA",
+  "city": "mumbai",
+  "feedVenue": "Ram Ganesh Gadkari Rangayatan: Thane",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/bombay-theatre-co-s-annoyance-a/et329f6181": {
+  "eventName": "Bombay Theatre Co's ANNOYANCE (A)",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ishq-jale-toh-jale-aesa/ET00445977": {
+  "eventName": "Ishq Jale Toh Jale Aesa",
+  "city": "mumbai",
+  "feedVenue": "Shakuntalam Studio: Mumbai",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/kuch-bhi-ho-sakta-hai/et7p83bioj": {
+  "eventName": "Kuch Bhi Ho Sakta Hai",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mera-chann-pardesi/ET00523499": {
+  "eventName": "MERA CHANN PARDESI ",
+  "city": "mumbai",
+  "feedVenue": "Funkaar Studio: Andheri",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/meghe-dhaka-ghatak/et8929kb8x": {
+  "eventName": "Meghe Dhaka Ghatak",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/me-ashvatthama-chiranjiv/ET00496090": {
+  "eventName": "Me Ashvatthama Chiranjiv",
+  "city": "mumbai",
+  "feedVenue": "Dinanath Mangeshkar Natyagruha: Vile Parle",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aamne-saamne-marathi-play/ET00482074": {
+  "eventName": "Aamne Saamne - Marathi Play ",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/marathi-bana/ET00047780": {
+  "eventName": "Marathi Bana - Diwali Special ",
+  "city": "mumbai",
+  "feedVenue": "Dinanath Mangeshkar Natyagruha: Vile Parle",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/animal-marathi-play/ET00146726": {
+  "eventName": "Animal - Marathi Play ",
+  "city": "mumbai",
+  "feedVenue": "Dinanath Mangeshkar Natyagruha: Vile Parle",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/aamchya-pidhichi-goshtach-vegali/ET00496230": {
+  "eventName": "Aamchya Pidhichi Goshtach Vegali",
+  "city": "mumbai",
+  "feedVenue": "Dinanath Mangeshkar Natyagruha: Vile Parle",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "delhi, mumbai, bengaluru, hyderabad, pune, chennai, kolkata, ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/a-perfect-murder/ET00336256": {
+  "eventName": "A Perfect Murder",
+  "city": "mumbai",
+  "feedVenue": "Yashwant Natya Mandir: Matunga",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/3-little-pigs/ET00410621": {
+  "eventName": "3 Little Pigs",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ekjute-s-yeh-hai-bombay-meri-jaan/ET00523295": {
+  "eventName": "Ekjute's YEH HAI BOMBAY MERI JAAN",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/sambandho-ni-second-iinnings/ett27qw85w": {
+  "eventName": "SAMBANDHO NI SECOND IINNINGS",
+  "city": "mumbai",
+  "feedVenue": "Bharatiya Vidya Bhavan: Chowpatty",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ata-thambvaicha-kasa/ET00499682": {
+  "eventName": "Ata Thambvaicha Kasa",
+  "city": "mumbai",
+  "feedVenue": "Prabodhankar Thackeray Audi: Borivali(W)",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/the-mohan-rakesh-experience-era-of-disillusionment/ET00523320": {
+  "eventName": "The Mohan Rakesh Experience:Era of Disillusionment",
+  "city": "mumbai",
+  "feedVenue": "Chaubara - by Veda Factory: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/aamchya-pidhichi-goshtach-vegali/ET00514446": {
+  "eventName": "Aamchya Pidhichi Goshtach Vegali - Bengaluru",
+  "city": "mumbai",
+  "feedVenue": "Dr B.R. Ambedkar Bhavan: Bengaluru",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "delhi, mumbai, bengaluru, hyderabad, pune, chennai, kolkata, ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/nritya-anant-school-of-dance-s-antaryuddha/etz1210s81": {
+  "eventName": "Nritya Anant School of Dance's  ANTARYUDDHA",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/neem-hakeem-khatra-e-jaan/etaogg3jee": {
+  "eventName": "Neem Hakeem Khatra-e-Jaan",
+  "city": "mumbai",
+  "feedVenue": "Mysore Association Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/silhouette/eta7ys88p8": {
+  "eventName": "Silhouettes",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/sawal-jawab/ET00509207": {
+  "eventName": "Sawal  - Jawab",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/hoshruba-repertory-s-archduke/etmaf8dj60": {
+  "eventName": "Hoshruba Repertory's ARCHDUKE",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/terrorist-ki-premika/ET00524405": {
+  "eventName": "TERRORIST KI PREMIKA",
+  "city": "mumbai",
+  "feedVenue": "Rdx Studio and Cafe: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mrs-sankalak-mukkam-post-chittarwadi/et167o67y0": {
+  "eventName": "Mrs. Sankalak: Mukkam Post Chittarwadi",
+  "city": "mumbai",
+  "feedVenue": "Shree Shivaji Mandir: Dadar",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/marathi-vangmayacha-gholiv-itihas/ET00509081": {
+  "eventName": "Marathi Vangmayacha Gholeev Itihas",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/patra-mitro/etfk75fhk2": {
+  "eventName": "Patra Mitro",
+  "city": "mumbai",
+  "feedVenue": "The Studio Theatre, NMACC",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ramat-shunya-chokdi-ni/et513acf09": {
+  "eventName": "RAMAT SHUNYA CHOKDI NI",
+  "city": "mumbai",
+  "feedVenue": "Tejpal Auditorium: Mumbai",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tamboo-s-yo-brother-this-is-95-a-musical/etd46q377n": {
+  "eventName": "Tamboo's YO BROTHER, THIS IS 95 - A MUSICAL",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/hi-dosti-tutaychi-naay/ety8m94p00": {
+  "eventName": "Hi Dosti Tutaychi Naay",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ipta-mumbais-century-buddha/ET00364902": {
+  "eventName": "IPTA Mumbai: Buddhe Ne Maari Century",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/in-darkness-in-death-a-supernatural-storytellin/ET00521144": {
+  "eventName": "In Darkness & In Death: A Supernatural Storytellin",
+  "city": "mumbai",
+  "feedVenue": "The Habitat: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/silhouettes-a-play-in-english/ET00473578": {
+  "eventName": "'SILHOUETTES - A Play in English'",
+  "city": "mumbai",
+  "feedVenue": "Yashwant Natya Mandir: Matunga",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/autobiography/etgc9k9125": {
+  "eventName": "Autobiography",
+  "city": "mumbai",
+  "feedVenue": "St. Andrews Auditorium: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/praroh-s-baab-a/etxda3u835": {
+  "eventName": "Praroh's BAAB (A)",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "English/Hindi/Assamese",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/swang-jas-ki-tas/ET00510696": {
+  "eventName": "Swang: Jas ki Tas",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Bundelkhandi/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/it-is-what-it-is-a-performance-by-akhshay-gandhi/ET00522779": {
+  "eventName": "It Is What It Is - A performance by Akhshay Gandhi",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ottam-born-to-run/ET00470830": {
+  "eventName": "OTTAM: BORN TO RUN",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tibet-theatre-s-phayul/et3jq7184k": {
+  "eventName": "Tibet Theatre's PHAYUL",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Tibetan",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/in-my-absence/ET00434247": {
+  "eventName": "In my absence",
+  "city": "mumbai",
+  "feedVenue": "Chimbai Village Theatre: Mumbai",
+  "feedLanguage": "Hinglish/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ipta-mumbai-s-aakhri-peshi/etxbiuhju6": {
+  "eventName": "IPTA Mumbai's AAKHRI PESHI",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/natyarambha-s-margam-postcards/et57ow309n": {
+  "eventName": "Natyarambha's MARGAM POSTCARDS",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Sanskrit/Telugu/Kannada",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/kheyechish/ET00476577": {
+  "eventName": "Kheyechish?",
+  "city": "mumbai",
+  "feedVenue": "The Cube, NMACC",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ipta-mumbai-s-bilquis-begum/ET00477699": {
+  "eventName": "IPTA Mumbai's BILQUIS BEGUM",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ncpa-meta-festival-2026/ET00509541": {
+  "eventName": "NCPA META Festival 2026",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Multi Language",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tdu-gujarati/eta4r3a50t": {
+  "eventName": "Drama Utsav - Gujarati",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tdu-bengali/et0s4j7kn6": {
+  "eventName": "Drama Utsav - Bengali",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/prithvi-theatre-festival-2026/et55r5p2g5": {
+  "eventName": "Prithvi Theatre Festival 2026",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Multi Language",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/drama-utsav-2026/et8s149mau": {
+  "eventName": "Drama Utsav 2026",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Bengali/English/Hindi/Marathi/Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tdu-marathi/et651x6bj0": {
+  "eventName": "Drama Utsav - Marathi",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/shikayla-gelo-ek/ET00421036": {
+  "eventName": "SHIKAYLA GELO EK - Group Page ",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai, pune"
+ },
+ "https://in.bookmyshow.com/plays/tdu-hindi/et686u5zwe": {
+  "eventName": "Drama Utsav - Hindi",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/tdu-english/etj5ic4e48": {
+  "eventName": "Drama Utsav - English",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/masterclasses/et4185e121": {
+  "eventName": "TDU Masterclasses",
+  "city": "mumbai",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/jeene-bhi-do-yaaro/eto7j9u7cd": {
+  "eventName": "Jeene Bhi Do Yaaro",
+  "city": "mumbai",
+  "feedVenue": "Godrej Dance Theatre, NCPA",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/veera-rani-abbakka/eth89mwu6t": {
+  "eventName": "Veera Rani Abbakka",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/korika-aur-kalpana-ki-cycle/ET00524610": {
+  "eventName": "Korika Aur Kalpana Ki Cycle",
+  "city": "mumbai",
+  "feedVenue": "Studio Tamaasha: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/chalti-ka-naam-gaadi/etap66833i": {
+  "eventName": "Chalti Ka Naam Gaadi",
+  "city": "mumbai",
+  "feedVenue": "Y.B. Chavan Auditorium: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ek-akela-iss-sheher-mein/etacj583tn": {
+  "eventName": "Ek Akela Iss Sheher Mein",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ta-maa-sha/ET00521981": {
+  "eventName": "ta-MAA-sha",
+  "city": "mumbai",
+  "feedVenue": "Sahitya Mandir Sabhagruha, Vashi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/pale-blue-dot/ET00524603": {
+  "eventName": "Pale Blue Dot",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "₹ 350",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/the-man-who-loved-to-talk-to-a-butterfly/ET00524156": {
+  "eventName": "The Man Who Loved To Talk to a Butterfly",
+  "city": "mumbai",
+  "feedVenue": "Studio Tamaasha: Mumbai",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/hastaram-gataram/et4c226zp0": {
+  "eventName": "Hastaram Gataram",
+  "city": "mumbai",
+  "feedVenue": "Veda Kunba Theatre: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/papa-painter/ET00523501": {
+  "eventName": "Papa Painter",
+  "city": "mumbai",
+  "feedVenue": "Rangshila Theatre, Andheri: Mumbai",
+  "feedLanguage": "Hindi/Rajasthani",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/ghar-ghoongat-ane-gotalo/etn91p08lj": {
+  "eventName": "GHAR GHOONGAT ANE GOTALO",
+  "city": "mumbai",
+  "feedVenue": "Bharatiya Vidya Bhavan: Chowpatty",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/salma-deewani/ET00524611": {
+  "eventName": "Salma Deewani",
+  "city": "mumbai",
+  "feedVenue": "Third Bell Studios: Mumbai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/death-and-the-maiden/ET00490467": {
+  "eventName": "Death and the Maiden",
+  "city": "mumbai",
+  "feedVenue": "Experimental Theatre: NCPA.",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/bawarchi-shayar-by-uzair-raees/ET00522137": {
+  "eventName": "Bawarchi Shayar by Uzair Raees",
+  "city": "mumbai",
+  "feedVenue": "The Habitat: Mumbai",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/primetime-theatre-s-everything-we-forgot-to-say/et2j4up2p6": {
+  "eventName": "Primetime Theatre's EVERYTHING WE FORGOT TO SAY",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/mehfil-prithvi/et2nt86o54": {
+  "eventName": "Mehfil@Prithvi",
+  "city": "mumbai",
+  "feedVenue": "Prithvi House: Juhu, Mumbai",
+  "feedLanguage": "Urdu",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/motley-s-27-seconds/et00455jns": {
+  "eventName": "Motley's 27 SECONDS",
+  "city": "mumbai",
+  "feedVenue": "Prithvi Theatre",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "mumbai"
+ },
+ "https://in.bookmyshow.com/plays/hemu-the-last-hindu-emperor-of-india/ET00511447": {
+  "eventName": "Hemu: The Last Hindu Emperor of India",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "English",
+  "status": "done",
+  "flow": "seat_map",
+  "tiersSeen": "Row O to Q ₹750; Row L to N ₹1000; Row H to K ₹1250; Row D to G ₹1500; Row C ₹2000; Row B ₹2500; Row A ₹3500",
+  "showDateTime": "Sat, 31 Oct, 2026 07:30 PM",
+  "venueName": "Little Theatre Group (LTG) Auditorium: Delhi ((L.T.G Auditorium))",
+  "capturedAt": "2026-10-30T13:55:39",
+  "seatUrl": "https://in.bookmyshow.com/plays/hemu-the-last-hindu-emperor-of-india/ET00511447/seatscanvas/LTGD/12004",
+  "minTier": "Row O to Q",
+  "minPrice": 750.0,
+  "minFee": 44.25,
+  "minOrderTotal": 794.25,
+  "maxTier": "Row A",
+  "maxPrice": 3500.0,
+  "maxFee": 206.5,
+  "maxOrderTotal": 3706.5,
+  "note": "",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/humare-ram-ft-ashutosh-rana-and-rahull-r-bhuchar/ET00376688": {
+  "eventName": "HUMARE RAM Ft Ashutosh Rana and Rahull R Bhuchar",
+  "city": "delhi",
+  "feedVenue": "Kamani Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "skipped_no_tiers",
+  "flow": "seat_map",
+  "tiersSeen": "Row KK to SS ₹699; Row AA to JJ ₹899; Row T to Z Sides ₹1199; Row L to S Sides ₹1499; Row T to Z Centre ₹1699; Row L to S Centre ₹1999; Row G to K Sides ₹2299; Row G to K Centre ₹2799; Row A to F Sides ₹2999; A to F Centre ₹3999; SOFA ₹15000",
+  "showDateTime": "Fri, 4 Dec, 2026 02:00 PM",
+  "venueName": "Ganesh Kala Krida Manch: Pune (Humare Ram)",
+  "note": "no priced tiers found (sold out or page not readable)",
+  "capturedAt": "2026-10-30T13:58:13",
+  "seatUrl": "https://in.bookmyshow.com/plays/humare-ram-ft-ashutosh-rana-and-rahull-r-bhuchar/ET00376688/seatscanvas/GKKM/10191",
+  "listedIn": "delhi, bengaluru, pune, ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/ram-the-musical-saga/et8551452y": {
+  "eventName": "Ram - The Musical Saga",
+  "city": "delhi",
+  "feedVenue": "Kamani Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "done",
+  "flow": "seat_map",
+  "tiersSeen": "Balcony Row T to X ₹1499; Row P to S Side ₹1999; Row M to O Side ₹2499; Row I to L Side ₹2999; Row E to H Side ₹3499; Row P to S Centre ₹3999; Row A to D Sides ₹4499; Row M to O Centre ₹4999; Row I to L Centre ₹5999; Row E to H Centre ₹6999; Row A to D Centre ₹7999",
+  "showDateTime": "Fri, 13 Nov, 2026 02:00 PM",
+  "venueName": "Kamani Auditorium: Delhi (Kamani Auditorium)",
+  "capturedAt": "2026-10-30T13:56:25",
+  "seatUrl": "https://in.bookmyshow.com/plays/ram-the-musical-saga/et8551452y/seatscanvas/KMAD/11760",
+  "minTier": "Balcony Row T to X",
+  "minPrice": 1499.0,
+  "minFee": 123.82,
+  "minOrderTotal": 1622.82,
+  "maxTier": "Row A to D Centre",
+  "maxPrice": 7999.0,
+  "maxFee": 660.72,
+  "maxOrderTotal": 8659.72,
+  "note": "",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/krishna-katha-a-spectacular-broadway/ET00497592": {
+  "eventName": "Krishna Katha - A Spectacular Broadway",
+  "city": "delhi",
+  "feedVenue": "Mavalankar Auditorium, Constitution Club of India",
+  "feedLanguage": "Hindi",
+  "status": "done",
+  "flow": "seat_map",
+  "tiersSeen": "O-U Side Balcony ₹1499; O-U Centre Balcony ₹2299; H-N Side ₹3099; H-N Centre ₹3999; B-G Side ₹4099; A-G Centre ₹4999",
+  "minTier": "O-U Side Balcony",
+  "minPrice": 1499.0,
+  "minFee": 106.13,
+  "minOrderTotal": 1605.13,
+  "showDateTime": "Sat, 28 Nov, 2026 02:00 PM",
+  "venueName": "Mavalankar Auditorium, Constitution Club of India (Mavalankar)",
+  "maxTier": "A-G Centre",
+  "maxPrice": 4999.0,
+  "maxFee": 353.93,
+  "maxOrderTotal": 5352.93,
+  "capturedAt": "2026-10-30T13:51:49",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/weekend-wives/ET00522142": {
+  "eventName": "Weekend Wives",
+  "city": "delhi",
+  "feedVenue": "The Piano Man: Gurugram",
+  "feedLanguage": "Hindi",
+  "status": "done",
+  "flow": "general",
+  "tiersSeen": "SINGLE ENTRY - REGULAR ₹499",
+  "minTier": "SINGLE ENTRY - REGULAR",
+  "minPrice": 499.0,
+  "minFee": 41.22,
+  "minOrderTotal": 540.22,
+  "showDateTime": "Sat, 31 Oct, 2026 04:00 PM",
+  "venueName": "The Piano Man: Gurugram (The Piano Man Gurugram)",
+  "maxTier": "SINGLE ENTRY - REGULAR",
+  "maxPrice": 499.0,
+  "maxFee": 41.22,
+  "maxOrderTotal": 540.22,
+  "capturedAt": "2026-10-30T13:52:42",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/vagina-monologue-delhi-theatre-festival/eta00e2727": {
+  "eventName": "Vagina Monologue - Delhi Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "O. P. Jindal Auditorium: Delhi",
+  "feedLanguage": "English",
+  "status": "done",
+  "seatUrl": "https://in.bookmyshow.com/plays/vagina-monologue-delhi-theatre-festival/eta00e2727/seatscanvas/OPJI/10023",
+  "flow": "seat_map",
+  "tiersSeen": "Row M-S ₹750; Row K-L ₹1500; Row I-J ₹2000; Row F-H ₹2500; Row A-E ₹3500",
+  "minTier": "Row M-S",
+  "minPrice": 750.0,
+  "minFee": 61.95,
+  "minOrderTotal": 811.95,
+  "showDateTime": "Fri, 11 Dec, 2026 08:00 PM",
+  "venueName": "O. P. Jindal Auditorium: Delhi (O. P. Jindal Auditorium D)",
+  "maxTier": "Row A-E",
+  "maxPrice": 3500.0,
+  "maxFee": 289.1,
+  "maxOrderTotal": 3789.1,
+  "capturedAt": "2026-10-30T13:58:38",
+  "note": "",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ye-kahani-nahi-by-sukhmanch-theatre/ET00339388": {
+  "eventName": "'Ye Kahani Nahi' by Sukhmanch Theatre",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "done",
+  "seatUrl": "https://in.bookmyshow.com/plays/ye-kahani-nahi-by-sukhmanch-theatre/ET00339388/seatscanvas/SIRC/11203",
+  "flow": "seat_map",
+  "tiersSeen": "Row N to P ₹200; Row K to L ₹300; Row H to J ₹400; Row A to G ₹500",
+  "minTier": "Row N to P",
+  "minPrice": 200.0,
+  "minFee": 16.52,
+  "minOrderTotal": 216.52,
+  "showDateTime": "Sun, 1 Nov, 2026 07:00 PM",
+  "venueName": "Shri Ram Centre for Performing Arts: Delhi (SIRC)",
+  "maxTier": "Row A to G",
+  "maxPrice": 500.0,
+  "maxFee": 41.3,
+  "maxOrderTotal": 541.3,
+  "capturedAt": "2026-10-30T13:59:01",
+  "note": "",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/dastangoi-vs-jumlebaazi/ET00522336": {
+  "eventName": "DastanGoi Vs JumleBaazi",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "done",
+  "flow": "general",
+  "tiersSeen": "BALCONY ₹149; SILVER ₹499; GOLD ₹749; DIAMOND ₹999; GOLD 4 PERSON GROUP ₹1499",
+  "minTier": "BALCONY",
+  "minPrice": 149.0,
+  "minFee": 12.31,
+  "minOrderTotal": 161.31,
+  "showDateTime": "Fri, 30 Oct, 2026 05:00 PM",
+  "venueName": "Shri Ram Centre for Performing Arts: Delhi (Shri Ram Centre for Perfo)",
+  "maxTier": "GOLD 4 PERSON GROUP",
+  "maxPrice": 1499.0,
+  "maxFee": 123.82,
+  "maxOrderTotal": 1622.82,
+  "capturedAt": "2026-10-30T13:59:23",
+  "note": "",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/mahabharata-the-epic-tale-revived/ET00399494": {
+  "eventName": "Mahabharata - The Epic Tale (Revived)",
+  "city": "delhi",
+  "feedVenue": "Mavalankar Auditorium, Constitution Club of India",
+  "feedLanguage": "Hindi",
+  "status": "skipped_no_tiers",
+  "seatUrl": "https://in.bookmyshow.com/plays/mahabharata-the-epic-tale-revived/ET00399494/seatscanvas/MVAD/10013",
+  "flow": "seat_map",
+  "tiersSeen": "Row O-U (Side) Balcony ₹1499; Row O-U (Centre) Balcony ₹2299; Row H-N (Side) ₹3099; Row H-N (Centre) ₹3999; Row B-G (Side) ₹4099; Row A-G (Centre) ₹4999",
+  "showDateTime": "Sat, 21 Nov, 2026 02:00 PM",
+  "venueName": "Mavalankar Auditorium, Constitution Club of India (Mavalankar)",
+  "note": "no priced tiers found (sold out or page not readable)",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/heritage-walk-safdarjung-tomb-raat-ke-afsane/ET00497562": {
+  "eventName": " Raat Ke Afsane : Safdarjung Tomb",
+  "city": "delhi",
+  "feedVenue": "Safdarjung Tomb: Delhi",
+  "feedLanguage": "English/Hindi/Hinglish",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/satya-shiv-sundar/ET00511454": {
+  "eventName": " Satya Shiv Sundar",
+  "city": "delhi",
+  "feedVenue": "The Blank Canvas, LTG Auditorium: Delhi",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/sons-of-babur/ET00348061": {
+  "eventName": "Sons Of Babur",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/mix-open-mic/ET00515035": {
+  "eventName": "POETRY OPEN MIC",
+  "city": "delhi",
+  "feedVenue": "The Comedy Theatre - Hauz Khass Village: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/traasadi-by-manav-kaul/ET00467785": {
+  "eventName": "Traasadi BY MANAV KAUL",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/the-death-penalty/ET00510069": {
+  "eventName": "The Death Penalty ",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/heritage-walk-mehrauli-archaeological-park/ET00435705": {
+  "eventName": "Haunted Walk: Mehrauli Archaeological Park",
+  "city": "delhi",
+  "feedVenue": "Mehrauli Archaeological Park: Delhi",
+  "feedLanguage": "English/Hindi/Hinglish",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/4-idiots/ET00476342": {
+  "eventName": "4 Idiots.",
+  "city": "delhi",
+  "feedVenue": "Epicentre: Gurgaon",
+  "feedLanguage": "Hindustani",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/mukul-sharma-live-a-poetry-storytelling-show/ET00468163": {
+  "eventName": "Mukul Sharma Live - A Poetry & Storytelling Show",
+  "city": "delhi",
+  "feedVenue": "House of AMP Comedy Club: Noida",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi, bengaluru, hyderabad, kolkata, ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/dance-like-a-man/ET00410252": {
+  "eventName": "Dance Like a Man",
+  "city": "delhi",
+  "feedVenue": "Kamani Auditorium: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/12-angry-women/et0fop9uic": {
+  "eventName": " 12 Angry Women",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/dikhai/ET00504441": {
+  "eventName": "Dikhai",
+  "city": "delhi",
+  "feedVenue": "Alliance Francaise: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/symphony-of-sinners/ET00501586": {
+  "eventName": "SYMPHONY OF SINNERS",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/charandas-chor/ET00513240": {
+  "eventName": "Charandas Chor",
+  "city": "delhi",
+  "feedVenue": "Lok Kala Manch: New Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/manoj-muntashir-s-krishna-radha-se-ranbhumi-tak/ET00506270": {
+  "eventName": "Manoj Muntashir's  Krishna - Radha Se Ranbhumi Tak",
+  "city": "delhi",
+  "feedVenue": "Yashobhoomi Convention Center: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/kaifi-aur-main-delhi-theatre-festival/et5js84u6f": {
+  "eventName": "Kaifi Aur Main - Delhi Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "Yashobhoomi Convention Center: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/barff-delhi-theatre-festival/etz8bycz69": {
+  "eventName": "Barff - Delhi Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "Aiwan-E-Ghalib Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/dastan-e-gurudut/etc9y5t8p1": {
+  "eventName": "Dastan-E-Gurudut",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/chuhal/et7v905474": {
+  "eventName": "Chuhal",
+  "city": "delhi",
+  "feedVenue": "Alliance Francaise: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/neeraj-pandey-s-goodboy/ET00499710": {
+  "eventName": "Goodboy",
+  "city": "delhi",
+  "feedVenue": "The Immersion Room: Gurugram",
+  "feedLanguage": "Hindi/Bhojpuri",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/improv-workshop/ET00521694": {
+  "eventName": " Improv Workshop",
+  "city": "delhi",
+  "feedVenue": "Savour Sol: Delhi",
+  "feedLanguage": "₹ 499",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/tax-free/et8w88wcx6": {
+  "eventName": "Tax Free",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/dhumrapaan-delhi-theatre-festival/et3t860m7k": {
+  "eventName": "Dhumrapaan - Delhi Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "O. P. Jindal Auditorium: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/the-teachers-satirical-play-on-indian-education/ET00518231": {
+  "eventName": "The Teachers ( Satirical Play On Indian Education)",
+  "city": "delhi",
+  "feedVenue": "Lok Kala Manch: New Delhi",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/khamosh-adalat-jari-hai/ET00369648": {
+  "eventName": "khamosh! adalat jari hai ",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/mai-ab-bhi-wahi-hun/ET00518839": {
+  "eventName": "Main Ab Bhi Wahin Hun",
+  "city": "delhi",
+  "feedVenue": "Aiwan-E-Ghalib Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/friday-improv-theatre/ET00509059": {
+  "eventName": "Friday Improv Theatre",
+  "city": "delhi",
+  "feedVenue": "StillAStory Theatre: Noida",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/external-affairs/ET00480567": {
+  "eventName": "External Affairs",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/taj-mahal-ka-tender/ET00361454": {
+  "eventName": "Taj Mahal Ka Tender",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/varun-sharmas-prakash-and-sons-fun-unltd/ET00368163": {
+  "eventName": "Varun Sharma Prakash and Sons Fun Unltd.",
+  "city": "delhi",
+  "feedVenue": "Lok Kala Manch: New Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/the-merchant-of-venice/ET00366714": {
+  "eventName": "The Merchant of Venice",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/jhilmilganj-ke-sitaare-delhi-theatre-festival/et1wcmp9c3": {
+  "eventName": "Jhilmilganj Ke Sitaare - Delhi Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "O. P. Jindal Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/crossroads/ET00517607": {
+  "eventName": "Crossroads",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/papa-man/et1s576010": {
+  "eventName": "Papa Man",
+  "city": "delhi",
+  "feedVenue": "The Stein Auditorium, India Habitat Centre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/rishton-ka-network/ET00504099": {
+  "eventName": "Rishton Ka Network",
+  "city": "delhi",
+  "feedVenue": "The Piano Man, Eldeco Centre: Delhi",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/sakubai/et133ytrc8": {
+  "eventName": "Sakubai",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/the-house-of-bernarda-alba/etz1dq49uz": {
+  "eventName": "The House of Bernarda Alba",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/the-servant-of-two-masters/ET00439350": {
+  "eventName": "The Servant Of Two Masters",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/peele-scooter-wala-aadmi/ET00444010": {
+  "eventName": "Peele Scooter Wala Aadmi",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/park-by-manav-kaul/ET00470633": {
+  "eventName": "Park ",
+  "city": "delhi",
+  "feedVenue": "Blank Canvas: New Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ghalib-in-new-delhi-hindi-comedy/ET00085401": {
+  "eventName": "Ghalib In New Delhi (Hindi Comedy)",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/papaman/ET00462990": {
+  "eventName": "PAPAMAN",
+  "city": "delhi",
+  "feedVenue": "Epicentre: Gurgaon",
+  "feedLanguage": "Hindustani",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/haunted-walk-purana-qila/ET00460166": {
+  "eventName": "Haunted Walk : Purana Qila",
+  "city": "delhi",
+  "feedVenue": "Purana Qila: Delhi",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/play-dhoop-ka-tukda/ET00512720": {
+  "eventName": "Play - Dhoop Ka Ek Tukda",
+  "city": "delhi",
+  "feedVenue": "Soch Theatre Group: Delhi",
+  "feedLanguage": "₹ 100 onwards",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ilhaam/ET00481779": {
+  "eventName": "Ilhaam",
+  "city": "delhi",
+  "feedVenue": "Alliance Francaise: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095": {
+  "eventName": "Kamyab Zindagi : Storytelling show by Ranmal Jain",
+  "city": "delhi",
+  "feedVenue": "Hideout Studio: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi, bengaluru, hyderabad, kolkata"
+ },
+ "https://in.bookmyshow.com/plays/badi-bua-ji/ET00522946": {
+  "eventName": "Badi Bua JI",
+  "city": "delhi",
+  "feedVenue": "Alliance Francaise: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/park/ET00355406": {
+  "eventName": "Park",
+  "city": "delhi",
+  "feedVenue": "The Blank Canvas, LTG Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bas-itna-sa-khwaab/et00i1k95e": {
+  "eventName": "Bas, Itna Sa Khwaab",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ibtidaa-poetry-event-for-new-budding-poets/ET00308477": {
+  "eventName": "Poetry Storytelling Open Mic by The Social House",
+  "city": "delhi",
+  "feedVenue": "The Social House: Delhi",
+  "feedLanguage": "English/Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/prothoma-ppandav-bodhu/etm84z1561": {
+  "eventName": "Prothoma Ppandav Bodhu",
+  "city": "delhi",
+  "feedVenue": "The Stein Auditorium, India Habitat Centre: Delhi",
+  "feedLanguage": "English/Bengali",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/3-month-theatre-production-workshop/ET00506619": {
+  "eventName": "3-Month Theatre Production Workshop",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bulakiram-huye-bulleshah-dance-drama/ET00409219": {
+  "eventName": "BULAKIRAM HUYE BULLESHAH (Dance Drama)",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/and-then-there-were-none/ET00386358": {
+  "eventName": "And Then There Were None",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/blame-it-on-nehru/ET00523702": {
+  "eventName": "Blame It On Nehru",
+  "city": "delhi",
+  "feedVenue": "The Quorum: Gurugram",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bazm-i-havelis-exploring-chandni-chowk/ET00455217": {
+  "eventName": "Bazm -i- Havelis : Exploring Chandni Chowk",
+  "city": "delhi",
+  "feedVenue": "Chandni Chowk Metro Station: Delhi",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/nichle-flat-mein/ET00362628": {
+  "eventName": "Nichle Flat Mein",
+  "city": "delhi",
+  "feedVenue": "The Blank Canvas, LTG Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/kamla/et75ru8437": {
+  "eventName": "Kamla",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/heritage-walk-red-fort/ET00514179": {
+  "eventName": " Raat ke afsane: Heritage walk at Red Fort",
+  "city": "delhi",
+  "feedVenue": "Red Fort Entry Gate: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/rk-narayans-swami-and-friends-malgudi-days/ET00146978": {
+  "eventName": "RK Narayans Swami and Friends (Malgudi Days)",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/sarat-chandra-chattopadhyay-parineeta/ethj633rkm": {
+  "eventName": "Sarat Chandra Chattopadhyay Parineeta ",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi/Bengali",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/woh-jo-bhi-hai-musical-expression/ET00516186": {
+  "eventName": "Woh Jo Bhi Hai - Musical expression ",
+  "city": "delhi",
+  "feedVenue": "Hideout Comedy Club: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/wrong-turn-by-ranjit-kapoor/ET00516409": {
+  "eventName": "WRONG TURN by Ranjit Kapoor",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/firki/ET00392642": {
+  "eventName": "Firki",
+  "city": "delhi",
+  "feedVenue": "The Blank Canvas, LTG Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/aadarsh-balak-by-divya-prakash-dubey/ET00479675": {
+  "eventName": "Aadarsh Balak by Divya Prakash Dubey",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/akbar-the-great-nahin-rahe/ET00510057": {
+  "eventName": "Akbar The Great Nahin Rahe",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hinglish",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/27-seconds-delhi-theatre-festival/et4m04lo29": {
+  "eventName": "27 Seconds - Delhi Theatre Festival ",
+  "city": "delhi",
+  "feedVenue": "Yashobhoomi Convention Center: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/raat-ke-afsane-qutub-minar-heritage-walk/ET00455198": {
+  "eventName": "Raat Ke Afsane : Qutub Minar ",
+  "city": "delhi",
+  "feedVenue": "Qutub Minar: Delhi",
+  "feedLanguage": "English/Hindi/Hinglish",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/kainchi-dhaam/ET00524000": {
+  "eventName": "Kainchi Dhaam",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/salaam-noni-appa-delhi-theatre-festival/et152k9qrq": {
+  "eventName": "Salaam Noni Appa - Delhi Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "Aiwan-E-Ghalib Auditorium: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/enchantment-a-journey-of-pandit-ravi-shankar/etugdxr8jb": {
+  "eventName": "Enchantment: A Journey with Pandit Ravi Shankar",
+  "city": "delhi",
+  "feedVenue": "The Stein Auditorium, India Habitat Centre: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ghalib-in-new-delhi/ET00482693": {
+  "eventName": "Ghalib in New Delhi ",
+  "city": "delhi",
+  "feedVenue": "The Laugh Casa, Rcube Monad Mall: Noida",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bimar/ET00503768": {
+  "eventName": "Bimar",
+  "city": "delhi",
+  "feedVenue": "Blank Canvas: New Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/dev-divya-aur-duniya/ET00510071": {
+  "eventName": "Dev Divya Aur Duniya",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bali-aur-shambhu/ET00519861": {
+  "eventName": "Bali aur Shambhu",
+  "city": "delhi",
+  "feedVenue": "The Blank Canvas, LTG Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/12-angry-jurors/ET00502000": {
+  "eventName": "12 Angry Jurors",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/et04m3s4oj": {
+  "eventName": "Kahanibaaz by Ashish Vidyarthi",
+  "city": "delhi",
+  "feedVenue": "Aiwan-E-Ghalib Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/waiting-for-godot/etb2b00j25": {
+  "eventName": "Waiting For Godot",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/amrita-pritam-pinjar/ET00397397": {
+  "eventName": "Amrita Pritam - Pinjar",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ikkisvi-sadi/ET00457359": {
+  "eventName": "Zindagi",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/tragedy-mein-comedy/ET00395525": {
+  "eventName": "Tragedy Mein Comedy",
+  "city": "delhi",
+  "feedVenue": "Lok Kala Manch: New Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/the-judgement/ET00441023": {
+  "eventName": "Toba Tek Singh by Manto",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/theatre-weekend-workshop/ET00491603": {
+  "eventName": "Theatre Acting & Improv Workshop",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/mahagatha-the-great-indian-epics/et8l30w372": {
+  "eventName": "Mahagatha (The Great Indian Epics)",
+  "city": "delhi",
+  "feedVenue": "Lok Kala Manch: New Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/chuhal-manav-kaul/ET00376320": {
+  "eventName": "Chuhal ",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/andhyug/ET00523925": {
+  "eventName": "Andhayug ",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/vitthal/ET00515328": {
+  "eventName": "VITTHAL",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bacchon-ki-kahani-sirf-badon-ke-liye/ET00463577": {
+  "eventName": "Bacchon Ki Kahani Sirf Badon Ke Liye",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi, bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/ibnebatuti/ET00503647": {
+  "eventName": "IBNEBATUTI",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindustani",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/musafir-cafe/ET00516234": {
+  "eventName": "Musafir Cafe",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/raat-ke-afsane-heritage-walk-at-red-fort/ET00522453": {
+  "eventName": " Raat ke afsane: Heritage walk at Red Fort",
+  "city": "delhi",
+  "feedVenue": "Red Fort Entry Gate: Delhi",
+  "feedLanguage": "English/Hindi/Hinglish",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ilham-by-manav-kaul/ety09938g4": {
+  "eventName": "ILHAM BY MANAV KAUL",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/paanch-rupaiya-baarah-aana/ET00511451": {
+  "eventName": "PAANCH RUPAIYA BAARAH AANA",
+  "city": "delhi",
+  "feedVenue": "The Blank Canvas, LTG Auditorium: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/sudha-murty-how-i-taught-my-grandmother-to-read/etk2y203c5": {
+  "eventName": "Sudha Murty -  How I Taught My Grandmother to Read",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/nothing-like-lear-delhi-theatre-festival/et2d00e5hu": {
+  "eventName": "NOTHING Like Lear - Delhi Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "Aiwan-E-Ghalib Auditorium: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/dastaan-e-guru-nanak/ET00516479": {
+  "eventName": "Dastaan E Guru Nanak ",
+  "city": "delhi",
+  "feedVenue": "Zorba The Buddha: Delhi",
+  "feedLanguage": "Hindustani",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/hindi-play-andha-yug/ET00370820": {
+  "eventName": "Hindi Play - Andha Yug - Delhi ",
+  "city": "delhi",
+  "feedVenue": "Shri Ram Centre for Performing Arts: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/aadhi-raat-ke-baad/ET00522951": {
+  "eventName": "Aadhi Raat Ke Baad ",
+  "city": "delhi",
+  "feedVenue": "Alliance Francaise: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/pandey-ji-on-duty-by-culture-and-chorus/ET00524219": {
+  "eventName": "PANDEY JI ON DUTY BY CULTURE AND CHORUS ",
+  "city": "delhi",
+  "feedVenue": "Hideout Comedy Club: Delhi",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bali-aur-shambhu/ET00418256": {
+  "eventName": "Bali Aur Shambhu ",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/indradhanush-by-roshan-abbas/ET00522126": {
+  "eventName": "Indradhanush by Roshan Abbas ",
+  "city": "delhi",
+  "feedVenue": "Bipin Chandra Pal Bhavan Auditorium: Delhi",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi, pune"
+ },
+ "https://in.bookmyshow.com/plays/saiyaan-beimaan/ET00500744": {
+  "eventName": "Saiyaan Beimaan",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/delhi-events-you-cannot-miss-ft-eih-heritage-walk/ET00461179": {
+  "eventName": "Delhi events you cannot miss ft. EIH Heritage Walk",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/delhi-theatre-festival-season-7/etfag93s6y": {
+  "eventName": "Delhi Theatre Festival Season 7",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/unmask-winter-theatre-festival/ET00383604": {
+  "eventName": "Unmask Theatre Festival",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/natya-kumbh-2026-delhi/ET00512805": {
+  "eventName": "NATYA KUMBH 2026 - Delhi",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English/Hindi/Hinglish",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/stillastory-theatre/ET00414698": {
+  "eventName": "StillAStory Theatre",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/theatreleela-acting-studio/ET00378377": {
+  "eventName": "Theatreleela Acting Studio",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/pierrots-troupe/ET00374595": {
+  "eventName": "Pierrots Troupe",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/aavran-theatre-group/ET00356121": {
+  "eventName": "Aavran Theatre Group",
+  "city": "delhi",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ghar-ka-bedi-lanka-dhaaye-by-rakesh-bedi/ET00524134": {
+  "eventName": "Ghar Ka Bedi Lanka Dhaaye By Rakesh Bedi",
+  "city": "delhi",
+  "feedVenue": "Aiwan-E-Ghalib Auditorium: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/udi-udi-malgudi/etylf7k76q": {
+  "eventName": "Udi Udi Malgudi",
+  "city": "delhi",
+  "feedVenue": "Alliance Francaise: Delhi",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/friday-the-13th/ET00524529": {
+  "eventName": "Friday the 13th",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/master-builder/ET00524458": {
+  "eventName": "Master Builder ",
+  "city": "delhi",
+  "feedVenue": "Little Theatre Group (LTG) Auditorium: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/tawaifbaazi-a-tragic-tale/ET00524358": {
+  "eventName": "Tawaifbaazi : A Tragic Tale ",
+  "city": "delhi",
+  "feedVenue": "Chawri Bazar Metro Station: Delhi",
+  "feedLanguage": "English/Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/rooh-aur-farishta/ET00524640": {
+  "eventName": "Rooh aur Farishta",
+  "city": "delhi",
+  "feedVenue": "Akshara Theatre: Delhi",
+  "feedLanguage": "Hindi/Punjabi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/the-impossible-show/ET00522451": {
+  "eventName": "THE IMPOSSIBLE SHOW ",
+  "city": "delhi",
+  "feedVenue": "Venue To Be Announced: Faridabad",
+  "feedLanguage": "English/Hindi/Marathi",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/2063-a-reunion/ET00511450": {
+  "eventName": "2063: A Reunion ",
+  "city": "delhi",
+  "feedVenue": "The Blank Canvas, LTG Auditorium: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/ek-shaam-ek-script/ET00487301": {
+  "eventName": "Ek Shaam, Ek Script",
+  "city": "delhi",
+  "feedVenue": "Gate No. 1 Lodhi Garden: Delhi",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "delhi"
+ },
+ "https://in.bookmyshow.com/plays/bengaluru-theatre-festival-season-3/etl9r88x9t": {
+  "eventName": "Bengaluru Theatre Festival Season 3",
+  "city": "bengaluru",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mahapeede-mahablu/ET00409528": {
+  "eventName": "Mahapeede Mahablu",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mahakaal-the-play/et7tk7hgy2": {
+  "eventName": "Mahakaal - The Play",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/porattu/ET00519818": {
+  "eventName": "Porattu",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Malayalam",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/once-upon-a-sunday/ET00523910": {
+  "eventName": "Once Upon a Sunday ",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/nangeli-the-play/ET00522857": {
+  "eventName": "Nangeli - The Play",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/baasinga-bala-gsr-sanchaya-uthsava-2026/ET00523514": {
+  "eventName": "Baasinga Bala - GSR Sanchaya Uthsava 2026 ",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama Bengaluru University: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/neenaanaadre-naaneenenaa/ET00388341": {
+  "eventName": "NeeNaaNaaDre NaaNeeNeNaa",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/stories-at-sunset-storytime-fo-adults/ET00327515": {
+  "eventName": "Stories at Sunset - Storytime for Adults",
+  "city": "bengaluru",
+  "feedVenue": "Beku Cafe Bakery Bookstore: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/the-night-of-january-16th/etr17xa8ky": {
+  "eventName": "The Night of January 16th",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/cockroach-and-comfort/ET00524064": {
+  "eventName": "Cockroach and Comfort",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/every-brilliant-thing/ET00522447": {
+  "eventName": "Every Brilliant Thing",
+  "city": "bengaluru",
+  "feedVenue": "The Caf at Saanchi: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/udhedbun/ET00382208": {
+  "eventName": "Udhedbun",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mahabharatha-dialogues-koramangala/ET00357289": {
+  "eventName": "Mahabharata Dialogues - Storytelling",
+  "city": "bengaluru",
+  "feedVenue": "Dialogues Cafe, Koramangala: Bengaluru",
+  "feedLanguage": "English/Hindi",
+  "status": "partial",
+  "listedIn": "bengaluru",
+  "flow": "general",
+  "tiersSeen": "I LOVE STORIES ₹299",
+  "note": "min: no_order_summary",
+  "capturedAt": "2026-10-30T14:06:13"
+ },
+ "https://in.bookmyshow.com/plays/neram-influencers-meet/ET00522746": {
+  "eventName": "neram Influencers meet",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "English/Hindi/Malayalam",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/masterpiece/ET00517723": {
+  "eventName": "MASTERPIECE ?",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/didi-i-a-s-pashmina/ET00364061": {
+  "eventName": "Didi I.A.S.",
+  "city": "bengaluru",
+  "feedVenue": "Alliance Francaise: Bengaluru",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/bacchon-ki-kahani-sirf-badon-ke-liye/ET00463740": {
+  "eventName": "Bacchon Ki Kahani Sirf Badon Ke Liye",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/back-to-2000s/ET00519510": {
+  "eventName": "Back to 2000s",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "English/Malayalam/Tamil",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mr-rao-and-associates/ET00448369": {
+  "eventName": "Mr Rao and Associates ",
+  "city": "bengaluru",
+  "feedVenue": "Dr.C Ashwath Kala Bhavana: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/chouboli-a-modern-folk-epic/ET00524180": {
+  "eventName": "Chouboli - a modern folk epic",
+  "city": "bengaluru",
+  "feedVenue": "Atta Galatta: Indiranagar",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mai-ab-bhi-wahin-hun/ET00520257": {
+  "eventName": "Main Ab Bhi Wahin Hun",
+  "city": "bengaluru",
+  "feedVenue": "Ministry Of Comedy: Koramangala",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/the-wiz-bethany-high-musical-2026/et3222j6b5": {
+  "eventName": "THE WIZ -  Bethany High Musical 2026",
+  "city": "bengaluru",
+  "feedVenue": "St. John`s Auditorium: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/prabhath-kalavidaru-s-shree-rama-prateeksha/ET00516919": {
+  "eventName": "Prabhath Kalavidaru's Shree Rama Prateeksha       ",
+  "city": "bengaluru",
+  "feedVenue": "Orion Mall, Rajajinagar: Bengaluru",
+  "feedLanguage": "Kannada/English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/halloween-costume-after-party/ET00523013": {
+  "eventName": "Halloween Costume After-Party",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "English/Malayalam/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/amritaballi-kashaaya/ET00524246": {
+  "eventName": "Amritaballi Kashaaya",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/the-thing-with-feathers-bengaluru-theatre-festival/et05z80fl1": {
+  "eventName": "The Thing with Feathers-Bengaluru Theatre Festival",
+  "city": "bengaluru",
+  "feedVenue": "Jnana Jyoti Auditorium: Bengaluru",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/read-aloud-a-halloween-storytelling-session/ET00524031": {
+  "eventName": "Read Aloud: A Halloween Storytelling Session",
+  "city": "bengaluru",
+  "feedVenue": "Dialogues Cafe, Koramangala: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mini-matchbox-a-theatre-play/ET00516277": {
+  "eventName": "Mini Matchbox - A Theatre Play",
+  "city": "bengaluru",
+  "feedVenue": "Vyoma ArtSpace and Studio Theatre: Bengaluru",
+  "feedLanguage": "English/Hindi/Hinglish",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/lores-of-bangalore-and-beyond/ET00523868": {
+  "eventName": "Lores of Bangalore and Beyond ",
+  "city": "bengaluru",
+  "feedVenue": "Beku Cafe Bakery Bookstore: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/orpheus/ET00522489": {
+  "eventName": "Orpheus",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/neeru-kudisida-neereyaru/ET00321004": {
+  "eventName": "Neeru Kudisida Neereyaru",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/the-gods-the-gods-the-gods/ET00522483": {
+  "eventName": "The Gods The Gods The Gods",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mukhyamantri/ET00319101": {
+  "eventName": "Mukhyamantri",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mia-and-the-fish/ET00519578": {
+  "eventName": "MIA AND THE FISH",
+  "city": "bengaluru",
+  "feedVenue": "Bangalore International Centre: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/kucch-bhi-ho-sakta-hai/et0412ud7m": {
+  "eventName": "KUCCH BHI HO SAKTA HAI",
+  "city": "bengaluru",
+  "feedVenue": "Chowdiah Memorial Hall: Bengaluru",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00516675": {
+  "eventName": "Kahanibaaz By Ashish Vidyarthi",
+  "city": "bengaluru",
+  "feedVenue": "Mother Tekla Auditorium: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/tala-maddale/ET00523500": {
+  "eventName": "Tala Maddale",
+  "city": "bengaluru",
+  "feedVenue": "Kassia Auditorium: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/khaali-havaa/ET00523281": {
+  "eventName": "Khaali Havaa ",
+  "city": "bengaluru",
+  "feedVenue": "Dr.C Ashwath Kala Bhavana: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/improv-acting-social-mixer/ET00508039": {
+  "eventName": "Improv Acting Social Mixer",
+  "city": "bengaluru",
+  "feedVenue": "Tealogy Cafe (Neo): Bengaluru.",
+  "feedLanguage": "₹ 399",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/solo-travelers/ET00522747": {
+  "eventName": "Solo Travelers ",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "English/Hindi/Malayalam",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/d-for-drama-s-patna-ka-superhero/ET00351324": {
+  "eventName": "D for Drama's PATNA KA SUPERHERO",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/baybadki-comedy-drama/ET00448592": {
+  "eventName": "BAYBADKI (COMEDY DRAMA)",
+  "city": "bengaluru",
+  "feedVenue": "Dr.C Ashwath Kala Bhavana: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/nala-damayanti/et5243r6e9": {
+  "eventName": "Nala Damayanti",
+  "city": "bengaluru",
+  "feedVenue": "Samarthanam Auditorium-TheatreNama: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/crazy-mohan-s-meesai-analum-manavai/etbp9d9tx1": {
+  "eventName": "CRAZY MOHAN'S Meesai Analum Manavai",
+  "city": "bengaluru",
+  "feedVenue": "Indira Nagar Sangeet Sabha",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/hearts-unfiltered/ET00509365": {
+  "eventName": "Hearts Unfiltered",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "Malayalam/English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/ashant-prashant/ET00520160": {
+  "eventName": "Ashant Prashant",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/oorubanga/ET00522712": {
+  "eventName": "Urubanga",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama (Backside Bangalore University)",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/anumanada-avanthara-comedy-drama/ET00458921": {
+  "eventName": "ANUMANADA AVANTHARA ( COMEDY DRAMA)",
+  "city": "bengaluru",
+  "feedVenue": "Shankaraa Foundation: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/no-phone-evening/ET00509364": {
+  "eventName": "No Phones, Just People",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "Malayalam/English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/crazy-mohan-s-chocolate-krishna/etawhn4q6k": {
+  "eventName": "CRAZY MOHAN'S CHOCOLATE KRISHNA",
+  "city": "bengaluru",
+  "feedVenue": "Indira Nagar Sangeet Sabha",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/a-story-walk-through-indiranagar-bangalore/ET00387939": {
+  "eventName": "A Story walk through INDIRANAGAR (Bangalore)",
+  "city": "bengaluru",
+  "feedVenue": "Atta Galatta: Indiranagar",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/macbeth-whats-done-is-done-by-rajat-kapoor/ET00502748": {
+  "eventName": "Macbeth: Whats Done is Done by Rajat Kapoor",
+  "city": "bengaluru",
+  "feedVenue": "Chowdiah Memorial Hall: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/nin-hanebara-neene-barako/ET00512965": {
+  "eventName": "Nin Hanebara Neene Barako",
+  "city": "bengaluru",
+  "feedVenue": "Dr.C Ashwath Kala Bhavana: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/neram-unfiltered/ET00519506": {
+  "eventName": "Neram Unfiltered",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "Malayalam/Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/kanta-mattu-kanta/et231mw791": {
+  "eventName": "KANTA MATTU KANTA",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/hence-proven/ET00519585": {
+  "eventName": "HENCE PROVEN",
+  "city": "bengaluru",
+  "feedVenue": "Bangalore International Centre: Bengaluru",
+  "feedLanguage": "English/Hindi/Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/chippi-the-chipkali/ET00385790": {
+  "eventName": "Chippi, The Chipkali",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "₹ 200",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/king-lear-nothing-like-lear-by-rajat-kapoor/ET00494416": {
+  "eventName": "Nothing Like Lear Based on Shakespeare King Lear",
+  "city": "bengaluru",
+  "feedVenue": "Chowdiah Memorial Hall: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/kaifi-aur-main-bengaluru-theatre-festival/et0w56qipx": {
+  "eventName": "Kaifi Aur Main - Bengaluru Theatre Festival",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mattaya-22-39-gsr-sanchayothsava-2026/ET00522259": {
+  "eventName": "Mattaya 22:39 - GSR Sanchaya Uthsava 2026",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama Bengaluru University: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mahabali/etk0wh4cxj": {
+  "eventName": "Mahabali",
+  "city": "bengaluru",
+  "feedVenue": "Phoenix Market City, Whitefield: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/santhyaaga-ninthaana-kabira/ET00524487": {
+  "eventName": "Santhyaaga Ninthaana Kabira",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/botc/ET00510734": {
+  "eventName": "BOTC",
+  "city": "bengaluru",
+  "feedVenue": "The Plot Twist Cafe, HSR Layout: Bengaluru",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/ee-pattanake-yenagide/ET00515695": {
+  "eventName": "Ee Pattanakke Enagide",
+  "city": "bengaluru",
+  "feedVenue": "Chowdaia Memorial Hall: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/her-name-is-joy/ET00519584": {
+  "eventName": "HER NAME IS JOY",
+  "city": "bengaluru",
+  "feedVenue": "Bangalore International Centre: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/mukhyamantri/ET00316520": {
+  "eventName": "Mukhyamantri",
+  "city": "bengaluru",
+  "feedVenue": "Ravindra Kalakshetra: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/one-on-one-dhamaal-bengaluru-theatre-festival/et73l0bkie": {
+  "eventName": "One On One Dhamaal - Bengaluru Theatre Festival",
+  "city": "bengaluru",
+  "feedVenue": "Jnana Jyoti Auditorium: Bengaluru",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/malla-gimple/ET00523938": {
+  "eventName": "Malla Gimple",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama (Backside Bangalore University)",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/level-up/ET00519588": {
+  "eventName": "LEVEL UP",
+  "city": "bengaluru",
+  "feedVenue": "Bangalore International Centre: Bengaluru",
+  "feedLanguage": "Kannada/English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/crazy-mohan-s-madhil-mel-maadhu/etik3frbs5": {
+  "eventName": "CRAZY MOHAN'S MADHIL MEL MAADHU",
+  "city": "bengaluru",
+  "feedVenue": "Indira Nagar Sangeet Sabha",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/dhumrapaan/ET00106947": {
+  "eventName": "Dhumrapaan",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/apne-ghar-jaisa/ET00385811": {
+  "eventName": "Apne Ghar Jaisa",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/the-silliest-show-tonight-with-improv-lore/ET00494118": {
+  "eventName": " The Silliest Show Tonight with Improv Lore ",
+  "city": "bengaluru",
+  "feedVenue": "Underline Center: Bengaluru",
+  "feedLanguage": "₹ 249",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/hayavadana/eto725x7bf": {
+  "eventName": "Hayavadana",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/27-seconds-bengaluru-theatre-festival/et550030zn": {
+  "eventName": "27 Seconds - Bengaluru Theatre Festival",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/salaam-noni-appa-bengaluru-theatre-festival/et6r0l4l18": {
+  "eventName": "Salaam Noni Appa - Bengaluru Theatre Festival",
+  "city": "bengaluru",
+  "feedVenue": "Jnana Jyoti Auditorium: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/love-letters-ninna-preetiya-naanu/ET00444194": {
+  "eventName": "Love Letters - Ninna Preetiya, Naanu!",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/masterpiece/ET00514051": {
+  "eventName": "Masterpiece ?",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/agatha-christie-s-witness-for-the-prosecution/et357n62o3": {
+  "eventName": "Agatha Christie's Witness for the Prosecution",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/jnataparwa-gsr-sanchaya-uthsava-2026/ET00523515": {
+  "eventName": "Jnataparwa - GSR Sanchaya Uthsava 2026",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama Bengaluru University: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/level-up/ET00519583": {
+  "eventName": "LEVEL UP",
+  "city": "bengaluru",
+  "feedVenue": "Bangalore International Centre: Bengaluru",
+  "feedLanguage": "English/Tamil",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/parallel/etd1846c94": {
+  "eventName": "Parallel",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/pukkate-salahe-comedy-drama/ET00105263": {
+  "eventName": "Pukkate Salahe (Comedy Drama)",
+  "city": "bengaluru",
+  "feedVenue": "Dr.C Ashwath Kala Bhavana: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/gk-maastarara-pranaya-prasanga/ET00364231": {
+  "eventName": "GK Maastarara Pranaya Prasanga",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama Bengaluru University: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/kaakadosha/ET00384678": {
+  "eventName": "Kaakadosha",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/theaolitt-theatre-festival-2026/ET00508912": {
+  "eventName": "Theaolitt Theatre Festival 2026",
+  "city": "bengaluru",
+  "feedVenue": "Sri Krishnadevaraya Kalamandira: Bengaluru",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/bag-dancing/ET00407160": {
+  "eventName": "Bag Dancing ",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/navayana-fresh-air/ET00519587": {
+  "eventName": "NAVAYANA (FRESH AIR)",
+  "city": "bengaluru",
+  "feedVenue": "Bangalore International Centre: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/human-library/ET00519501": {
+  "eventName": "Human Library",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "₹ 300 onwards",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/famagusta/et35kh37o4": {
+  "eventName": "Famagusta",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/crazy-mohan-s-maadhu-plus-two/et4f27w107": {
+  "eventName": "CRAZY MOHAN'S MAADHU PLUS TWO",
+  "city": "bengaluru",
+  "feedVenue": "Indira Nagar Sangeet Sabha",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/aaparadhi-nanalla/etto824qyl": {
+  "eventName": "AAPARADHI NANALLA",
+  "city": "bengaluru",
+  "feedVenue": "Suchitra Cinema & Cultural Academy: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/nanagyako-doutu/ET00521909": {
+  "eventName": "NanagyakO Doutu",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/simantini-by-smarannik/etuhc544xi": {
+  "eventName": "SIMANTINI by Smarannik",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/dirty-biryani/ET00523638": {
+  "eventName": "Dirty Biryani",
+  "city": "bengaluru",
+  "feedVenue": "Sabha Blr: Bengaluru",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/ballalarayana-durga/ET00509692": {
+  "eventName": "Ballalarayana Durga ",
+  "city": "bengaluru",
+  "feedVenue": "Karachi Bakery - Indiranagar: Bengaluru.",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/ghost-story-night/ET00511882": {
+  "eventName": "Ghost Story Night",
+  "city": "bengaluru",
+  "feedVenue": "Shoonya - Centre for Art and Somatic Practices",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/strangers-with-stories/ET00519502": {
+  "eventName": "Strangers With Stories",
+  "city": "bengaluru",
+  "feedVenue": "Boba Tree - Bubble Tea Cafe: Bengaluru",
+  "feedLanguage": "English/Malayalam/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/vagina-monologues-by-dolly-thakore/ET00507153": {
+  "eventName": "Vagina Monologues by Dolly Thakore",
+  "city": "bengaluru",
+  "feedVenue": "Chowdiah Memorial Hall: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/connections-india-year-4/et4p9009zj": {
+  "eventName": "Connections India - Bangalore Festival",
+  "city": "bengaluru",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English/Hindi/Kannada/Tamil",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/ranga-shankara-theatre-festival-2026/et610014u2": {
+  "eventName": "Ranga Shankara Theatre Festival 2026",
+  "city": "bengaluru",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Multi Language",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/in-other-news/etq63xy1hq": {
+  "eventName": "In Other News",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/all-that-matters/et387kuups": {
+  "eventName": "All that Matters",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/once-upon-a-light/ET00523368": {
+  "eventName": "Once Upon A Light",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/sadarame/ET00353895": {
+  "eventName": "Sadarame ",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/privacy-settings/ET00524579": {
+  "eventName": "Privacy Settings",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama Bengaluru University: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/sifar-s-almost-flawless/ET00358313": {
+  "eventName": "Sifar's ALMOST FLAWLESS",
+  "city": "bengaluru",
+  "feedVenue": "Vyoma ArtSpace and Studio Theatre: Bengaluru",
+  "feedLanguage": "English/Hindustani/Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru, hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/a-thousand-splendid-suns/et1992678l": {
+  "eventName": "A Thousand Splendid Suns",
+  "city": "bengaluru",
+  "feedVenue": "Prestige Centre for Performing Arts: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/a-fish-ate-my-cat/ET00519743": {
+  "eventName": "A Fish Ate My Cat",
+  "city": "bengaluru",
+  "feedVenue": "Ranga Shankara: Bengaluru",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/gaampara-gumpu/ET00464820": {
+  "eventName": "Gaampara Gumpu ",
+  "city": "bengaluru",
+  "feedVenue": "Kalagrama Bengaluru University: Bengaluru",
+  "feedLanguage": "Kannada",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ET00501198": {
+  "eventName": "Farewell : An Entropy of Separation",
+  "city": "bengaluru",
+  "feedVenue": "Jagriti Theatre: Whitefield, Bengaluru",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "bengaluru"
+ },
+ "https://in.bookmyshow.com/plays/blind-men-club/ET00389078": {
+  "eventName": "Blind Men Club",
+  "city": "hyderabad",
+  "feedVenue": "Rangbhoomi Spaces & Events:Hyderabad",
+  "feedLanguage": "Telugu",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/nayi-dosti/ET00440114": {
+  "eventName": "Nayi Dosti",
+  "city": "hyderabad",
+  "feedVenue": "Locale Cafe and Bistro: Hyderabad",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/mai-ab-bhi-wahin-hun/ET00519227": {
+  "eventName": "Main Ab Bhi Wahin Hun",
+  "city": "hyderabad",
+  "feedVenue": "The Comedy Theatre: Hyderabad.",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/non-chalant/ET00513341": {
+  "eventName": "Non Chalant",
+  "city": "hyderabad",
+  "feedVenue": "Trailing Ivy Cafe: Hyderabad",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00516611": {
+  "eventName": "Kahanibaaz By Ashish Vidyarthi",
+  "city": "hyderabad",
+  "feedVenue": "KLN Prasad Auditorium - FTCCI: Hyderabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/hamlet-ya-nehi/ET00457582": {
+  "eventName": "Hamlet Ya Nahi",
+  "city": "hyderabad",
+  "feedVenue": "District 150: Hyderabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/12-angry-men/ET00513293": {
+  "eventName": "12 Angry Men",
+  "city": "hyderabad",
+  "feedVenue": "Rangbhoomi Spaces & Events:Hyderabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/ghost-story-night/ET00512131": {
+  "eventName": "Ghost Story Night",
+  "city": "hyderabad",
+  "feedVenue": "Aaromale - Cafe and Creative Community: Hyderabad",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/ek-aur-dronacharya/ET00514335": {
+  "eventName": "Ek Aur Dronacharya",
+  "city": "hyderabad",
+  "feedVenue": "Rangbhoomi Spaces & Events:Hyderabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/befikre/ET00513342": {
+  "eventName": "Befikre",
+  "city": "hyderabad",
+  "feedVenue": "Trailing Ivy Cafe: Hyderabad",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/hello-ajnabi/ET00513347": {
+  "eventName": "Hello Ajnabi",
+  "city": "hyderabad",
+  "feedVenue": "Trailing Ivy Cafe: Hyderabad",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/a-thousand-splendid-suns/ET00496836": {
+  "eventName": "A Thousand Splendid Suns",
+  "city": "hyderabad",
+  "feedVenue": "Rangbhoomi Spaces & Events:Hyderabad",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "hyderabad"
+ },
+ "https://in.bookmyshow.com/plays/shubham-karoti/etjnrq2moe": {
+  "eventName": "Shubham Karoti ",
+  "city": "pune",
+  "feedVenue": "Ram Krishna More Auditorium: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/hich-khari-family-chi-gammat-ahe/ET00443494": {
+  "eventName": "Hich Khari Family Chi Gammat Ahe ",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/kathakaar-a-storytelling-show/ET00504764": {
+  "eventName": "KATHAKAAR - A Storytelling Show",
+  "city": "pune",
+  "feedVenue": "The Box: Pune",
+  "feedLanguage": "Marathi/Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/shri-v-sou-chi-chavat-sandhyakal/et4v7xy3p8": {
+  "eventName": "Shri V Sou Chi Chavat Sandhyakal",
+  "city": "pune",
+  "feedVenue": "Bharat Natya Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/funtoos-family/ET00467434": {
+  "eventName": "FUNTOOS FAMILY",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/varvarche-vadhu-var/ET00407021": {
+  "eventName": "Varvarche Vadhu Var",
+  "city": "pune",
+  "feedVenue": "Yashwantrao Chavan Natyagruha: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/sudamenche-kande-pohe/et4qes9iow": {
+  "eventName": "Sudamenche Kande Pohe",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/ishq-jale-to-jale-aesa/ET00384176": {
+  "eventName": "Ishq Jale To Jale Aesa",
+  "city": "pune",
+  "feedVenue": "Sudarshan Rangmanch: Pune",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/waiting-for-godot/ET00445792": {
+  "eventName": "Waiting For Godot",
+  "city": "pune",
+  "feedVenue": "The Box Hub: Pune",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/jyacha-tyacha-vitthal/ET00437010": {
+  "eventName": "JYACHA TYACHA VITTHAL",
+  "city": "pune",
+  "feedVenue": "Yashwantrao Chavan Natyagruha: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/grizzi-chya-guhet-chintuchi-dhammal/et84wll203": {
+  "eventName": "Grizzi Chya Guhet Chintuchi Dhammal",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/asa-mi-asa-mi/et1dyeq8va": {
+  "eventName": "Asa Mi Asa Mi",
+  "city": "pune",
+  "feedVenue": "Ram Krishna More Auditorium: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/a-lub-story/ET00499353": {
+  "eventName": "A Lub Story",
+  "city": "pune",
+  "feedVenue": "The Box (The Box Too): Pune",
+  "feedLanguage": "Hindi/Bengali/English",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/aadab-main-premchand-hoon/ET00360643": {
+  "eventName": "Aadaab Main Premchand Hoon",
+  "city": "pune",
+  "feedVenue": "Sudarshan Rangmanch: Pune",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/chakravyuh/ET00466494": {
+  "eventName": "Chakravyuh feat.Nitish Bharadwaj as Krishna",
+  "city": "pune",
+  "feedVenue": "Buntara Bhavana: Pune",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/pu-lancha-vyakti-valli-aani-gangot/ET00089171": {
+  "eventName": "PuLancha Vyakti Valli Aani Gangot",
+  "city": "pune",
+  "feedVenue": "Yashwantrao Chavan Natyagruha: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/katha-saptakachi/et66ru5cf1": {
+  "eventName": "Katha Saptakachi",
+  "city": "pune",
+  "feedVenue": "Yashwantrao Chavan Natyagruha: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/mrs-sankalak-mukkam-post-chittarwadi/ET00521771": {
+  "eventName": "Mrs. Sankalak: Mukkam Post Chittarwadi",
+  "city": "pune",
+  "feedVenue": "The Box: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/ashvin-gidwani-s-barff/ET00415508": {
+  "eventName": "Ashvin Gidwani's Barff - Pune",
+  "city": "pune",
+  "feedVenue": "Jawaharlal Nehru Memorial Hall: Pune",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/mai-ab-bhi-wahin-hun/ET00519231": {
+  "eventName": "Main Ab Bhi Wahin Hun",
+  "city": "pune",
+  "feedVenue": "24K Kraft Brewzz, Platinum Square: Pune",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/shanpana-ruke-na/ET00510468": {
+  "eventName": "Shanpana Ruke Na",
+  "city": "pune",
+  "feedVenue": "Yashwantrao Chavan Natyagruha: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/sambhavami-yugey-yugey/ET00477161": {
+  "eventName": "Sambhavami Yugey Yugey",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/the-jurors/ET00448696": {
+  "eventName": "The Jurors",
+  "city": "pune",
+  "feedVenue": "Lokshahir Anna Bhau Sathe Rang mandir, Yerwada",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/kahaniyan-sunaata-hun/ET00523502": {
+  "eventName": "Kahaniyan Sunaata Hun",
+  "city": "pune",
+  "feedVenue": "Jawaharlal Nehru Memorial Hall: Pune",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/red/ET00523712": {
+  "eventName": "RED",
+  "city": "pune",
+  "feedVenue": "Shreeram Lagoo Rang Avakash: Pune",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/sangeet-ekach-pyala/et5z2g3qe8": {
+  "eventName": "Sangeet Ekach Pyala",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/marry-go-round/ET00492126": {
+  "eventName": "Marry Go Round - Lets Blame It On Bollywood",
+  "city": "pune",
+  "feedVenue": "Buntara Bhavana: Pune",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/carry-on-spygiri/ET00492130": {
+  "eventName": "Hergiri Chalu Aahe - A Marathi Play",
+  "city": "pune",
+  "feedVenue": "Tilak Smarak Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted"
+ },
+ "https://in.bookmyshow.com/plays/subhedar-guest-house/ET00476718": {
+  "eventName": "Subhedar Guest House",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/tottochan/ET00440119": {
+  "eventName": "Tottochan ",
+  "city": "pune",
+  "feedVenue": "The Box: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/agp-world/ET00488183": {
+  "eventName": "AGP World",
+  "city": "pune",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/ashvin-gidwani-s-barff-all-cities/ET00418849": {
+  "eventName": "Ashvin Gidwani's Barff All cities",
+  "city": "pune",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/animal-marathi-play/et7ti5f406": {
+  "eventName": "Animal - Marathi Play",
+  "city": "pune",
+  "feedVenue": "Bal Gandharva Rang Mandir: Pune",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/offside/ET00524620": {
+  "eventName": "Offside",
+  "city": "pune",
+  "feedVenue": "The Box: Pune",
+  "feedLanguage": "Konkani/English",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/the-world-of-chekov/ET00524220": {
+  "eventName": "The World of Chekhov",
+  "city": "pune",
+  "feedVenue": "The Box (The Box Too): Pune",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ET00481604": {
+  "eventName": "Farewell : An Entropy of Separation",
+  "city": "pune",
+  "feedVenue": "The Box: Pune",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "pune"
+ },
+ "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00516888": {
+  "eventName": "Kahanibaaz By Ashish Vidyarthi",
+  "city": "chennai",
+  "feedVenue": "Vani Mahal: Chennai",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "chennai"
+ },
+ "https://in.bookmyshow.com/plays/the-bookworm-bunch-story-telling-for-kids/ET00447805": {
+  "eventName": "The Bookworm Bunch - Story telling for kids",
+  "city": "chennai",
+  "feedVenue": "Leto Centre for Health and Scans: Chennai",
+  "feedLanguage": "English/Tamil",
+  "status": "not_attempted",
+  "listedIn": "chennai"
+ },
+ "https://in.bookmyshow.com/plays/crazy-mohan-madhil-mel-maadhu/et98gss834": {
+  "eventName": " Crazy Mohan (Madhil mel Maadhu)",
+  "city": "chennai",
+  "feedVenue": "Rajah Annamalai Mandram: Chennai",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "chennai"
+ },
+ "https://in.bookmyshow.com/plays/crazy-premier-league-cpl-2-0/et7ub48037": {
+  "eventName": "Crazy premier league CPL .. 2.0",
+  "city": "chennai",
+  "feedVenue": "Sree Sairam Hall: Chennai",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "chennai"
+ },
+ "https://in.bookmyshow.com/plays/ponniyin-selvanum-abaya-ranga-thilagavum/ET00339777": {
+  "eventName": "Abayarangathilaga! An Epic from the Chozha Empire",
+  "city": "chennai",
+  "feedVenue": "Alliance Francaise of Madras: Chennai",
+  "feedLanguage": "Tamil",
+  "status": "not_attempted",
+  "listedIn": "chennai"
+ },
+ "https://in.bookmyshow.com/plays/rajadhiraaj-yatra-krishna-leela-aapke-dwar/ET00514971": {
+  "eventName": "Rajadhiraaj Yatra : Krishna Leela Aapke Dwar",
+  "city": "kolkata",
+  "feedVenue": "Dhono Dhanyo Auditorium: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/ek-radha-an-epic-love-story-in-broadway-style/ET00515671": {
+  "eventName": "Ek Radha - An Epic Love Story In Broadway Style",
+  "city": "kolkata",
+  "feedVenue": "Kala Mandir Auditorium: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/narayani/ET00521194": {
+  "eventName": "NARAYANI",
+  "city": "kolkata",
+  "feedVenue": "GD Birla Sabhaghar: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/something-like-truth/ET00520009": {
+  "eventName": "Something Like Truth",
+  "city": "kolkata",
+  "feedVenue": "Kolkata Centre for Creativity: Kolkata",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/daastaan-e-jaun/ET00524284": {
+  "eventName": "DAASTAAN - E - JAUN",
+  "city": "kolkata",
+  "feedVenue": "Dramads Studio: Kolkata",
+  "feedLanguage": "Hindi/Urdu",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/macbeth-2-0-by-kaushik-sen/ET00469440": {
+  "eventName": "Macbeth 2.0 by Koushik Sen",
+  "city": "kolkata",
+  "feedVenue": "GD Birla Sabhaghar: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/ghasiram-kotwal/ET00520007": {
+  "eventName": "Ghasiram Kotwal",
+  "city": "kolkata",
+  "feedVenue": "Kala Mandir Auditorium: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/charulata/ET00524289": {
+  "eventName": "CHARULATA",
+  "city": "kolkata",
+  "feedVenue": "Dramads Studio: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/chapter-two/ET00522301": {
+  "eventName": "CHAPTER TWO ",
+  "city": "kolkata",
+  "feedVenue": "Kala Mandir Auditorium: Kolkata",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/kuch-panne/ET00521423": {
+  "eventName": "Kuch Panne",
+  "city": "kolkata",
+  "feedVenue": "Gyan Manch",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/hamlet/ET00518588": {
+  "eventName": "Hamlet",
+  "city": "kolkata",
+  "feedVenue": "Gyan Manch",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/with-love-aap-ki-saiyaara/ET00522092": {
+  "eventName": "With Love, Aap ki Saiyaara",
+  "city": "kolkata",
+  "feedVenue": "Kolkata Centre for Creativity: Kolkata",
+  "feedLanguage": "₹ 700",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/papa-painter/ET00519309": {
+  "eventName": "Papa Painter ",
+  "city": "kolkata",
+  "feedVenue": "Kolkata Centre for Creativity: Kolkata",
+  "feedLanguage": "₹ 500",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/raghunath/ET00519212": {
+  "eventName": "Raghunath",
+  "city": "kolkata",
+  "feedVenue": "Kolkata Centre for Creativity: Kolkata",
+  "feedLanguage": "₹ 250",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/oedipus/ET00520672": {
+  "eventName": "OEDIPUS",
+  "city": "kolkata",
+  "feedVenue": "Padatik Theatre: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/jaane-pehchane-anjane/ET00519445": {
+  "eventName": "Jaane Pehchane Anjane",
+  "city": "kolkata",
+  "feedVenue": "GD Birla Sabhaghar: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/my-name-is-jaan/ET00464882": {
+  "eventName": "My Name Is Jaan - Kolkata",
+  "city": "kolkata",
+  "feedVenue": "GD Birla Sabhaghar: Kolkata",
+  "feedLanguage": "English/Hindi/Multi Language/Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/noti-binodinis-binodini-opera/ET00396723": {
+  "eventName": "Noti Binodini's Binodini Opera",
+  "city": "kolkata",
+  "feedVenue": "GD Birla Sabhaghar: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/obanchito-golpoguchcho-by-nandikar/ET00509459": {
+  "eventName": "Abanchito Sobdoguchho by Nandikar",
+  "city": "kolkata",
+  "feedVenue": "GD Birla Sabhaghar: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/montu-o-marx/ET00522097": {
+  "eventName": "Montu O Marx",
+  "city": "kolkata",
+  "feedVenue": "Kolkata Centre for Creativity: Kolkata",
+  "feedLanguage": "₹ 400",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/macbeth-by-gaurav-chakrabarty/et360v9p31": {
+  "eventName": "Macbeth by Gaurav Chakrabarty",
+  "city": "kolkata",
+  "feedVenue": "Kala Mandir Auditorium: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00516891": {
+  "eventName": "Kahanibaaz By Ashish Vidyarthi",
+  "city": "kolkata",
+  "feedVenue": "Kala Kunj Auditorium: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/berajaal-a-story-of-the-lines/ET00524254": {
+  "eventName": "Berajaal: A Story of the Lines",
+  "city": "kolkata",
+  "feedVenue": "Tapan Theatre: Kolkata",
+  "feedLanguage": "Bengali/Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/siraj-ebong-by-shaheb-bhattacherjee/etn84p9029": {
+  "eventName": "Siraj Ebong by Shaheb Bhattacherjee",
+  "city": "kolkata",
+  "feedVenue": "Academy of Fine Arts: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/meghnad-badh-kavya-by-michael-madhusudan-dutt/ET00511946": {
+  "eventName": "Meghnad Badh Kavya by Michael Madhusudan Dutt",
+  "city": "kolkata",
+  "feedVenue": "Kala Mandir Auditorium: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/besharam-aadmi/ET00519306": {
+  "eventName": "Besharam Aadmi",
+  "city": "kolkata",
+  "feedVenue": "Kolkata Centre for Creativity: Kolkata",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/dance-like-a-man/ET00521304": {
+  "eventName": "Dance Like a Man",
+  "city": "kolkata",
+  "feedVenue": "Gyan Manch",
+  "feedLanguage": "₹ 400 onwards",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/andhon-ka-haathi/ET00382612": {
+  "eventName": "ANDHON KA HAATHI",
+  "city": "kolkata",
+  "feedVenue": "Padatik Little Theatre: Kolkata",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/mozel-and-dream-children/ET00524544": {
+  "eventName": "Mozel and Dream Children",
+  "city": "kolkata",
+  "feedVenue": "Gyan Manch",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/angan-natya-sanstha-nirbasito-swachchotoya/ET00524189": {
+  "eventName": "Angan Natya Sanstha: NIRBASITO & SWACHCHOTOYA",
+  "city": "kolkata",
+  "feedVenue": "Girish Mancha: Kolkata",
+  "feedLanguage": "Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/ami-arts-festival-2026/et71ot6s53": {
+  "eventName": "AMI Arts Festival 2026",
+  "city": "kolkata",
+  "feedVenue": "Multiple Venues",
+  "feedLanguage": "English/Hindi/Bengali",
+  "status": "not_attempted",
+  "listedIn": "kolkata"
+ },
+ "https://in.bookmyshow.com/plays/halloween-horror-circle/ET00523342": {
+  "eventName": "Halloween Horror Circle",
+  "city": "ahmedabad",
+  "feedVenue": "Madhyantar Films: Ahmedabad",
+  "feedLanguage": "English/Hindi/Gujarati",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/autobiography-natarani-theatre-festival/ET00515849": {
+  "eventName": "AUTOBIOGRAPHY - NATARANI THEATRE FESTIVAL",
+  "city": "ahmedabad",
+  "feedVenue": "Natarani Amphitheatre: Ahmedabad",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/bansuri-jab-gaane-lage/ET00483149": {
+  "eventName": "Bansuri Jab Gaane Lage",
+  "city": "ahmedabad",
+  "feedVenue": "Tagore Memorial Hall: Ahmedabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/laagni-rj-viraj/ET00390806": {
+  "eventName": "Laagni : RJ Viraj",
+  "city": "ahmedabad",
+  "feedVenue": "Thakorbhai Desai Hall: Ahmedabad",
+  "feedLanguage": "Gujarati",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/amrita-sher-gil-a-life-lived-six-and-the-city/ET00515869": {
+  "eventName": "AMRITA SHER-GIL: A LIFE LIVED - NATARANI THEATRE F",
+  "city": "ahmedabad",
+  "feedVenue": "Natarani Amphitheatre: Ahmedabad",
+  "feedLanguage": "English",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/don-t-angry-me-a-comedy-play/ET00520523": {
+  "eventName": "DON'T ANGRY ME! - A Comedy Play",
+  "city": "ahmedabad",
+  "feedVenue": "Prayogshala: Ahmedabad",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/alag-is-not-galat/ET00504031": {
+  "eventName": "Alag Is Not Galat",
+  "city": "ahmedabad",
+  "feedVenue": "Kanoria Centre for Arts: Ahmedabad",
+  "feedLanguage": "English/Hindi",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/selfishq-a-musical-storytelling-poetry-show/ET00516818": {
+  "eventName": "SelfishQ- A Musical Storytelling & Poetry show",
+  "city": "ahmedabad",
+  "feedVenue": "Mishty Studio: Ahmedabad",
+  "feedLanguage": "Hindi/English",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/thet-tumchya-gharatun/ET00514279": {
+  "eventName": "Thet Tumchya Gharatun",
+  "city": "ahmedabad",
+  "feedVenue": "Thakorbhai Desai Hall: Ahmedabad",
+  "feedLanguage": "Marathi",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/sampradayam/ET00516272": {
+  "eventName": "SAMPRADAYAM",
+  "city": "ahmedabad",
+  "feedVenue": "Natarani Amphitheatre: Ahmedabad",
+  "feedLanguage": "₹ 750 onwards",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/swayamsiddha-kunti/ET00508626": {
+  "eventName": "Swayamsiddha KUNTI",
+  "city": "ahmedabad",
+  "feedVenue": "Dinesh Hall: Ahmedabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/yeh-kaisi-democracy/ET00515784": {
+  "eventName": "Yeh Kaisi Democracy",
+  "city": "ahmedabad",
+  "feedVenue": "Natarani Amphitheatre: Ahmedabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/montu-master-a-hindi-play-by-anuj-purani/ET00523941": {
+  "eventName": "Montu Master - A Hindi Play by Anuj Purani",
+  "city": "ahmedabad",
+  "feedVenue": "Doozer Club: Ahmedabad",
+  "feedLanguage": "Hindi",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ },
+ "https://in.bookmyshow.com/plays/the-old-man-and-the-sea-natarani-theatre-festival/ET00515427": {
+  "eventName": "The OLD MAN AND THE SEA -NATARANI THEATRE FESTIVAL",
+  "city": "ahmedabad",
+  "feedVenue": "Natarani Amphitheatre: Ahmedabad",
+  "feedLanguage": "Malayalam/Sanskrit",
+  "status": "not_attempted",
+  "listedIn": "ahmedabad"
+ }
+}

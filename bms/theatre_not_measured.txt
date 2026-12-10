@@ -1,0 +1,375 @@
+[skipped_booking_refused] Traasadi BY MANAV KAUL | min: booking_refused (HTTP 424) (gave up after 3 attempts) | https://in.bookmyshow.com/plays/traasadi-by-manav-kaul/ET00467785
+[skipped_registration] Haunted Walk: Mehrauli Archaeological Park | min: registration_required | https://in.bookmyshow.com/plays/heritage-walk-mehrauli-archaeological-park/ET00435705
+[skipped_registration]  Raat Ke Afsane : Safdarjung Tomb | min: registration_required | https://in.bookmyshow.com/plays/heritage-walk-safdarjung-tomb-raat-ke-afsane/ET00497562
+[skipped_wrong_city] Mukul Sharma Live - A Poetry & Storytelling Show | wrong_city | https://in.bookmyshow.com/plays/mukul-sharma-live-a-poetry-storytelling-show/ET00468163
+[skipped_consent] Manoj Muntashir's  Krishna - Radha Se Ranbhumi Tak | min: consent_required | https://in.bookmyshow.com/plays/manoj-muntashir-s-krishna-radha-se-ranbhumi-tak/ET00506270
+[skipped_wrong_city] Kamyab Zindagi : Storytelling show by Ranmal Jain | wrong_city | https://in.bookmyshow.com/plays/kamyab-zindagi-storytelling-show-by-ranmal-jain/ET00523095
+[skipped_registration] Poetry Storytelling Open Mic by The Social House | max: registration_required | https://in.bookmyshow.com/plays/ibtidaa-poetry-event-for-new-budding-poets/ET00308477
+[skipped_registration] Bazm -i- Havelis : Exploring Chandni Chowk | min: registration_required | https://in.bookmyshow.com/plays/bazm-i-havelis-exploring-chandni-chowk/ET00455217
+[skipped_wrong_city] Bacchon Ki Kahani Sirf Badon Ke Liye | wrong_city | https://in.bookmyshow.com/plays/bacchon-ki-kahani-sirf-badon-ke-liye/ET00463577
+[skipped_wrong_city] Bhumika | wrong_city | https://in.bookmyshow.com/plays/bhumika/etmf0xo76o
+[skipped_no_book_now] Delhi events you cannot miss ft. EIH Heritage Walk | no_book_now (gave up after 4 attempts) | https://in.bookmyshow.com/plays/delhi-events-you-cannot-miss-ft-eih-heritage-walk/ET00461179
+[skipped_no_book_now] Delhi Theatre Festival Season 7 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/delhi-theatre-festival-season-7/etfag93s6y
+[skipped_no_book_now] Unmask Theatre Festival | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/unmask-winter-theatre-festival/ET00383604
+[skipped_no_book_now] Aavran Theatre Group | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/aavran-theatre-group/ET00356121
+[skipped_no_book_now] NATYA KUMBH 2026 - Delhi | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/natya-kumbh-2026-delhi/ET00512805
+[skipped_no_book_now] Pierrots Troupe | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/pierrots-troupe/ET00374595
+[skipped_no_book_now] Theatreleela Acting Studio | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/theatreleela-acting-studio/ET00378377
+[skipped_no_book_now] StillAStory Theatre | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/stillastory-theatre/ET00414698
+[skipped_no_book_now] Ek Shaam, Ek Script | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ek-shaam-ek-script/ET00487301
+[skipped_no_date] Don't Give Your Best by Rahul Subramanian | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/don-t-give-your-best-by-rahul-subramanian/ET00516148
+[skipped_registration] CULT LEADER - DEVESH DIXIT | min: registration_required | https://in.bookmyshow.com/events/cult-leader-devesh-dixit/ET00495448
+[skipped_registration] Anurag singh Live ! | min: registration_required | https://in.bookmyshow.com/events/anurag-singh-live/ET00468365
+[skipped_wrong_city] Kullu Being Kullu by Aaditya Kulshreshth | wrong_city | https://in.bookmyshow.com/events/kullu-on-tour-by-aaditya-kulshreshth/ET00513409
+[skipped_registration] I AM WORTH IT ft. Rajat Sood  | min: registration_required | https://in.bookmyshow.com/events/rajat-sood-rajasthan-tour/ET00460486
+[skipped_wrong_city] Almost Famous by Ashish Malhotra -  A Comedy Show | wrong_city | https://in.bookmyshow.com/events/2-good-by-ashish-malhotra-a-stand-comedy-show/ET00450819
+[skipped_wrong_city] Finding Love : Standup Comedy Solo By Vaibhav Karn | wrong_city | https://in.bookmyshow.com/events/vaibhav-karn-live-a-standup-comedy-solo/ET00467675
+[skipped_wrong_city] All Strings Attached: Vishal Tyagi Live | wrong_city | https://in.bookmyshow.com/events/vishal-tygai-live-standup-comedy-show/ET00468522
+[skipped_registration] Mamooli Mota by Karunesh Talwar | min: registration_required | https://in.bookmyshow.com/events/karunesh-talwar-live-2024/ET00397951
+[skipped_registration] Punit Pania Live in Delhi | min: registration_required | https://in.bookmyshow.com/events/punit-pania-live-in-guwahati/ET00503736
+[skipped_registration] Inder Sahani Live - A Standup Comedy Show | min: registration_required | https://in.bookmyshow.com/events/aap-manoge-nahi-ft-inder-sahani/ET00355585
+[skipped_registration] Vipul Goyal-Unleashed | min: registration_required | https://in.bookmyshow.com/events/vipul-goyal-live/ET00346737
+[skipped_registration] Namak Kam Hai By Vidit Sharma | min: registration_required | https://in.bookmyshow.com/events/namak-kam-hai-by-vidit-sharma/ET00429102
+[skipped_no_book_now] Kisi Ko Batana Mat By Anubhav Singh Bassi | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/kisi-ko-batana-mat-by-anubhav-singh-bassi/ET00402115
+[skipped_registration] Kaustubh Aggarwal Live  | min: registration_required | https://in.bookmyshow.com/events/banger-issues-ft-kaustubh-aggarwal/ET00427753
+[skipped_wrong_city] Allow Me!: A Standup Comedy Show by Rahul Dua | wrong_city | https://in.bookmyshow.com/events/allow-me-a-standup-comedy-show-by-rahul-dua/ET00461755
+[skipped_registration] Who Gives A Shit ft.Jeeveshu Ahluwalia  | min: registration_required | https://in.bookmyshow.com/events/who-gives-a-shit-ft-jeeveshu-ahluwalia/ET00367609
+[skipped_registration] Daru Badnaam - A Comedy Show by Inder Sahani  | min: registration_required | https://in.bookmyshow.com/events/daru-badnaam-a-comedy-show-by-inder-sahani/ET00484118
+[skipped_wrong_city] Pasandida Aurat | wrong_city | https://in.bookmyshow.com/events/pasandida-aurat/ET00515576
+[skipped_wrong_city] Rock Bottom - A Standup Solo By Shubham Pujari | wrong_city | https://in.bookmyshow.com/events/chhoti-soch-a-standup-solo-by-shubham-pujari/ET00479853
+[skipped_registration] Get on Stage - Perform Standup comedy | min: registration_required | https://in.bookmyshow.com/events/get-on-stage-perform-standup-comedy/ET00437328
+[skipped_registration] Shlok Oza Live | min: registration_required | https://in.bookmyshow.com/events/shlok-oza-live/ET00522116
+[skipped_wrong_city] Telling Lies -A Standup Solo by Aashish Solanki | wrong_city | https://in.bookmyshow.com/events/aashish-solanki-live/ET00447106
+[skipped_no_date] NOT THIS AGAIN BY KANAN GILL | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/not-this-again-by-kanan-gill/ET00515095
+[skipped_wrong_city] Married Bachelor ft. Gourav Mahna | wrong_city | https://in.bookmyshow.com/events/married-bachelor-ft-gourav-mahna/ET00518873
+[skipped_registration] AIR 1: Standup Comedy by Harshit Mahawar | min: registration_required | https://in.bookmyshow.com/events/linkedin-park/ET00428344
+[skipped_registration] Pratyush Chaubey Live | min: registration_required | https://in.bookmyshow.com/events/papa-under-training-by-pratyush-chaubey/ET00397655
+[skipped_no_book_now] The Laugh Casa | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-laugh-casa/ET00458182
+[skipped_no_book_now] Inder Sahani Live - India Tour | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/inder-sahani-live-india-tour/ET00482824
+[skipped_no_book_now] Rajat Sood India Tour | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/rajat-sood-india-tour/ET00512520
+[skipped_no_book_now] Oriole Entertainment Live | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/oriole-entertainment-live/ET00316295
+[skipped_no_book_now] StillAStory | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/stillastory/ET00447152
+[skipped_no_book_now] The Laugh Store | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-laugh-store/ET00301197
+[skipped_no_book_now] Vikas Kush Sharma India Tour | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/halki-halki-fati-by-vikas-kush-sharma/ET00459017
+[skipped_no_book_now] Underground Comedy Festival | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/underground-comedy-festival/ET00420390
+[skipped_no_book_now] Fukra Entertainment | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/fukra-entertainment/ET00460013
+[skipped_no_book_now] Hideout Comedy Carnival | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/hideout-comedy-carnival/ET00477217
+[skipped_no_book_now] The Comedy Theatre  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-grin-room/ET00349647
+[skipped_no_book_now] Daily Ka Kaam Hai By Aakash Gupta | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/daily-ka-kaam-hai-by-aakash-gupta/ET00420074
+[skipped_no_book_now] Guftagu Comedy Club | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/guftagu-comedy-club/ET00337435
+[skipped_no_book_now] House of AMP | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/house-of-amp/ET00453561
+[skipped_no_book_now] The Laugh Store: DLF Cyberhub | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-laugh-store-dlf-cyberhub/ET00398972
+[skipped_no_book_now] Don't Give Your Best by Rahul Subramanian | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/don-t-give-your-best-by-rahul-subramanian/ET00516223
+[skipped_no_book_now] Hideout originals | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/hideout-originals/ET00146453
+[skipped_no_book_now] Laughter Nation Comedy Club: Hauz Khas Village | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-comedy-club-hauz-khas-village/ET00340726
+[skipped_no_book_now] Chalta Hai Comedy | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/chalta-hai-comedy/ET00135461
+[skipped_no_book_now]  Vipul Goyal Unleashed - India Tour | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/vipul-goyal-unleashed-india-tour/ET00384043
+[skipped_no_book_now] OML Comedy Pit Stop | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/oml-comedy-show/ET00312421
+[skipped_wrong_city] Family Remote !! Ft. Harmeet Singh Kohli | wrong_city | https://in.bookmyshow.com/events/family-remote-ft-harmeet-singh-kohli/ET00523353
+[skipped_registration] ANDHA PYAAR Ft. Vivek Samtani & Kaustubh Aggarwal | min: registration_required | https://in.bookmyshow.com/events/vivek-samtani-pranav-sharma-live/ET00412450
+[skipped_no_book_now] Baat Ka Batangad : Improv Comedy Show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/baat-ka-batangad-improv-comedy-show/ET00523960
+[skipped_no_date] ANDHA PYAAR Ft Vivek Samtani & Kaustubh Aggarwal | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/andha-pyaar-ft-vivek-samtani-kaustubh-aggarwal/ET00522510
+[skipped_registration] Chirag Panjwani Live | min: registration_required | https://in.bookmyshow.com/events/chirag-panjwani-live/ET00420747
+[skipped_registration] Rupali Tyagi Live | min: registration_required | https://in.bookmyshow.com/events/rupali-tyagi-live/ET00472316
+[skipped_no_date] Over Confidence FT. Ravi Khurana | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/confidence-ft-ravi-khurana/ET00369543
+[skipped_wrong_city] The Lavari Show | wrong_city | https://in.bookmyshow.com/events/the-lavari-show/et963quqj0
+[skipped_registration] Storytellers Night | min: registration_required | https://in.bookmyshow.com/plays/storytellers-night/ET00433227
+[skipped_registration] The Poetry Lineup | min: registration_required | https://in.bookmyshow.com/plays/the-poetry-lineup/ET00438053
+[skipped_wrong_city] CHIRANJEEV PERFECT BIGHADALAY | wrong_city | https://in.bookmyshow.com/plays/chiranjeev-perfect-bighadalay/ET00467606
+[partial] ALADDIN - THE WORLD'S FIRST AI POWERED MUSICAL | min: no_order_summary (gave up after 3 attempts) | https://in.bookmyshow.com/plays/aladdin-the-world-s-first-ai-powered-musical/ET00455325
+[skipped_no_date] Ufff... Yellam Sari Agidum  | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ufff-yellam-sari-agidum/ET00490625
+[skipped_wrong_city] 23 VA MAJALA | wrong_city | https://in.bookmyshow.com/plays/23-va-majala/etu7vh5cx6
+[skipped_consent] Manoj Muntashir's  Krishna - Radha Se Ranbhumi Tak | min: consent_required | https://in.bookmyshow.com/plays/manoj-muntashir-s-krishna-radha-se-ranbhumi-tak/eteq4b2vm4
+[skipped_wrong_city] Lagna Panchami | wrong_city | https://in.bookmyshow.com/plays/lagna-panchami/ET00481344
+[skipped_registration] Mushaira Night | min: registration_required | https://in.bookmyshow.com/plays/mushaira-night/ET00491985
+[skipped_registration] In Darkness & In Death: A Supernatural Storytellin | min: registration_required | https://in.bookmyshow.com/plays/in-darkness-in-death-a-supernatural-storytellin/ET00521144
+[skipped_no_book_now] NCPA META Festival 2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ncpa-meta-festival-2026/ET00509541
+[skipped_no_book_now] Drama Utsav - Gujarati | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/tdu-gujarati/eta4r3a50t
+[skipped_no_book_now] Drama Utsav - Bengali | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/tdu-bengali/et0s4j7kn6
+[skipped_no_book_now] Prithvi Theatre Festival 2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/prithvi-theatre-festival-2026/et55r5p2g5
+[skipped_no_book_now] Drama Utsav - Marathi | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/tdu-marathi/et651x6bj0
+[skipped_no_book_now] Drama Utsav 2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/drama-utsav-2026/et8s149mau
+[skipped_no_book_now] SHIKAYLA GELO EK - Group Page  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/shikayla-gelo-ek/ET00421036
+[skipped_no_book_now] Drama Utsav - Hindi | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/tdu-hindi/et686u5zwe
+[skipped_no_book_now] Drama Utsav - English | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/tdu-english/etj5ic4e48
+[skipped_no_book_now] TDU Masterclasses | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/masterclasses/et4185e121
+[skipped_no_book_now] Death and the Maiden | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/death-and-the-maiden/ET00490467
+[skipped_no_book_now] Bawarchi Shayar by Uzair Raees | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/bawarchi-shayar-by-uzair-raees/ET00522137
+[skipped_no_book_now] Primetime Theatre's EVERYTHING WE FORGOT TO SAY | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/primetime-theatre-s-everything-we-forgot-to-say/et2j4up2p6
+[skipped_no_book_now] Motley's 27 SECONDS | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/motley-s-27-seconds/et00455jns
+[skipped_no_book_now] Mehfil@Prithvi | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/mehfil-prithvi/et2nt86o54
+[skipped_registration] Inventions by Biswa Kalyan Rath  | max: registration_required | https://in.bookmyshow.com/events/biswa-kalyan-rath-live/ET00415541
+[skipped_registration] Tonight In Juhu - A Live Standup Comedy Show | min: registration_required | https://in.bookmyshow.com/events/tonight-in-juhu/ET00469058
+[skipped_registration] Midnight In Juhu - A Live Standup Comedy Show | min: registration_required | https://in.bookmyshow.com/events/midnight-in-juhu/ET00469055
+[skipped_registration] Comedy Unplugged - A Live Standup Show | min: registration_required | https://in.bookmyshow.com/events/comedy-unplugged-a-live-standup-show/ET00469097
+[skipped_no_date] Comedy in Lower Parel | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/sobo-standup-nights/ET00453082
+[skipped_registration] Best Of Bombay - A live stand up comedy show  | min: registration_required | https://in.bookmyshow.com/events/best-of-bombay/ET00487006
+[skipped_registration] ALT COMEDY SHOW | min: registration_required | https://in.bookmyshow.com/events/alt-comedy-show/ET00508572
+[skipped_registration] Comedy Concert - A Live Standup Show | min: registration_required | https://in.bookmyshow.com/events/comedy-concert/ET00469054
+[skipped_registration] Sexy Naughty Bitchy | min: registration_required | https://in.bookmyshow.com/events/comedy-in-bandra-opening-week/ET00499198
+[skipped_registration] Thinking & Doing - Joel Dsouza | min: registration_required | https://in.bookmyshow.com/events/gift-joel-dsouza/ET00385418
+[skipped_registration] All Star Standup Comedy | min: registration_required | https://in.bookmyshow.com/events/all-star-standup-comedy-february-onwards/ET00429759
+[skipped_no_date] Not a Crowdwork Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/not-a-crowdwork-comedy-show-february-onwards/ET00429805
+[skipped_registration] Rajat Chauhan LIVE  | min: registration_required | https://in.bookmyshow.com/events/rajat-chauhan-live/ET00335553
+[skipped_no_date] Sexy Naughty Bitchy  | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/sexy-naughty-bitchy-by-backspace-lower-parel/ET00484948
+[skipped_registration] Pratyush Chaubey Live | min: registration_required | https://in.bookmyshow.com/events/pratyush-chaubey-live/ET00513439
+[skipped_registration] Don Pidhya Donhi Vedya  | min: registration_required | https://in.bookmyshow.com/events/don-pidhya-donhi-vedya/ET00522221
+[skipped_registration] Let Your Stories Meet Mine ft. Nishant Tanwar | min: registration_required | https://in.bookmyshow.com/events/ultimate-roast-by-nishant-tanwar/ET00493127
+[skipped_registration] Punit Pania Live In Goa | min: registration_required | https://in.bookmyshow.com/events/no-country-for-moderation-punit-pania/ET00130545
+[skipped_registration] Two Types of People - by Kenny Sebastian  | min: registration_required | https://in.bookmyshow.com/events/simple-ken-live/ET00450671
+[skipped_registration] Comedy In Bandra | min: registration_required | https://in.bookmyshow.com/events/comedy-in-bandra-by-backspace-bandra/ET00500217
+[skipped_registration] Karan Singh Magic : 13 | min: registration_required | https://in.bookmyshow.com/events/karan-singh-magic-13/ET00514327
+[skipped_no_date] Midnight All Stars | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/midnight-all-stars-february-onwards/ET00429710
+[skipped_registration] Daily Ka Kaam Hai By Aakash Gupta - Mumbai | min: registration_required | https://in.bookmyshow.com/events/daily-ka-kaam-hai-by-aakash-gupta-mumbai/ET00429299
+[skipped_registration] Vipul Goyal UNLEASHED! | min: registration_required | https://in.bookmyshow.com/events/vipul-goyal-live/ET00131881
+[skipped_registration] Sexy Jokes After Dark | min: registration_required | https://in.bookmyshow.com/events/sexy-jokes-after-dark/ET00520337
+[skipped_no_book_now] FULL LOCHA- A GUJARATI STANDUP SHOW | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/full-locha-a-gujarati-standup-show/ET00500921
+[skipped_registration] Comedy Riff: KCC | min: registration_required | https://in.bookmyshow.com/events/comedy-pop-up-kcc/ET00470395
+[skipped_no_date] That Was My Time | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/that-was-my-time/ET00513153
+[skipped_registration] Comedy in Thane | min: registration_required | https://in.bookmyshow.com/events/comedy-in-thane/ET00452838
+[skipped_registration] PHACK YOU AVACADO by Siddhartha Shetty | min: registration_required | https://in.bookmyshow.com/events/phack-you-avocado-standup-by-siddhartha-shetty/ET00479751
+[skipped_registration] OVERSMARTGIRI by Aditya Gundeti | min: registration_required | https://in.bookmyshow.com/events/oversmartgiri-by-aditya-gundeti/ET00515023
+[skipped_no_date] SOBO Comedy Nights | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/comedy-in-lower-parel-republic-day-special/ET00483286
+[skipped_registration] Aakash Mehta - The Wedding Show (Stand up Comedy) | min: registration_required | https://in.bookmyshow.com/events/aakash-mehta-the-wedding-show-stand-up-comedy/ET00335998
+[skipped_registration] Baddie Since the 90s by Harpriya Bains   | min: registration_required | https://in.bookmyshow.com/events/trial-show-by-harpriya-bains/ET00509742
+[skipped_registration] Silly Papa By Angad Singh Ranyal  | min: registration_required | https://in.bookmyshow.com/events/mid-life-ghabrahat-by-angad-singh-ranyal/ET00375682
+[skipped_registration] Son of Abish | min: registration_required | https://in.bookmyshow.com/events/son-of-abish/ET00509205
+[skipped_no_date] Almost All Stars- Standup Comedy | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/almost-all-stars-standup-comedy/ET00429762
+[skipped_registration] Mohd Suhel Live | min: registration_required | https://in.bookmyshow.com/events/dysfuntional-by-mohd-suhel/ET00458521
+[skipped_registration] Beta Male by Varun Nair | min: registration_required | https://in.bookmyshow.com/events/beta-male/ET00514711
+[skipped_registration] Gujarati All stars | min: registration_required | https://in.bookmyshow.com/events/gujarati-all-stars/ET00521804
+[skipped_registration] The Nathan Wants To Know - A Stand-up Comedy Show | min: registration_required | https://in.bookmyshow.com/events/the-nathan-wants-to-know-a-stand-up-comedy-show/ET00485696
+[skipped_no_date] Laugh It Off- Open Mic | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/laugh-it-off-open-mic/ET00503360
+[skipped_registration] Sexy Naughty Bitchy at Backspace Thane | min: registration_required | https://in.bookmyshow.com/events/sexy-naughty-bitchy-at-backspace-thane/ET00513134
+[skipped_registration] Abijit Ganguly Live | min: registration_required | https://in.bookmyshow.com/events/abijit-ganguly-live/ET00465243
+[skipped_no_book_now] Vinay Sharma Live | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/vinay-sharma-live/ET00494576
+[skipped_registration] FATHER OF NONE: ANKIT ARORA LIVE | min: registration_required | https://in.bookmyshow.com/events/feminist-a-stand-up-comedy-show-by-ankit-arora/ET00341017
+[skipped_registration] Kushal Bhanushali LIVE | min: registration_required | https://in.bookmyshow.com/events/kushal-bhanushali-live/ET00495904
+[skipped_no_date] Versova after hours comedy show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/versova-after-hours-comedy-show/ET00511688
+[skipped_registration] Vivek Samtani Live  | min: registration_required | https://in.bookmyshow.com/events/vivek-samtani-live/ET00349562
+[skipped_registration] New Jokes, Old Tricks ft. Punit Pania | min: registration_required | https://in.bookmyshow.com/events/new-jokes-old-tricks-ft-sumaira-kautuk/ET00320289
+[skipped_registration] Dirty Jokes After Dark | min: registration_required | https://in.bookmyshow.com/events/bandra-best-comedy-by-backspace-bandra/ET00516527
+[skipped_registration] Masoom Rajwani and Punit Pania: MAHAGATBANDHAN | min: registration_required | https://in.bookmyshow.com/events/new-year-satsang-ft-punit-pania/ET00379036
+[skipped_registration] The Boibhob Show | min: registration_required | https://in.bookmyshow.com/events/vaibhav-sethia-live/ET00366663
+[skipped_registration] Gaurav Aher's Adopted Opinions - A Stand-Up Solo | min: registration_required | https://in.bookmyshow.com/events/gaurav-aher-s-adopted-opinions-a-stand-up-solo/ET00510349
+[skipped_no_book_now] Khar Comedy Club | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/khar-comedy-club/ET00365892
+[skipped_no_book_now] Ministry of Jokes | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/ministry-of-jokes/ET00342782
+[skipped_no_book_now] Kopa Weekend | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/kopa-weekend/ET00392075
+[skipped_no_book_now] Hooted1ce | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/hooted1ce/ET00343459
+[skipped_no_book_now] The Habitat | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-habitat/ET00328846
+[skipped_no_book_now] The J Spot, Juhu | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/comedy-mela/ET00370547
+[skipped_no_book_now] The Comedy Factory | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-comedy-factory/ET00401844
+[skipped_no_book_now] Shramesh Betkar Show - Group Page | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/shramesh-betkar-show-thoda-naughty-thoda-thoughty/et643urln4
+[skipped_no_book_now] Goan Comedy Cartel | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/goan-comedy-cartel/et6282f90t
+[skipped_no_book_now] The Grin Club | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-grin-club/ET00349988
+[skipped_no_book_now] VIPUL GOYAL UNLEASHED Live in Mumbai | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/vipul-goyal-unleashed-live-in-navi-mumbai/ET00363307
+[skipped_no_book_now] Karunesh Talwar: Trial Show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/karunesh-talwar-trial-show/ET00521473
+[skipped_no_date] second-nature | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/second-nature/ET00503284
+[skipped_registration] navi-mumbai-comic-con | min: registration_required | https://in.bookmyshow.com/events/navi-mumbai-comic-con/ET00514272
+[skipped_no_book_now] Bengaluru Theatre Festival Season 3 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/bengaluru-theatre-festival-season-3/etl9r88x9t
+[skipped_no_date] Bacchon Ki Kahani Sirf Badon Ke Liye | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/plays/bacchon-ki-kahani-sirf-badon-ke-liye/ET00463740
+[skipped_registration] Once Upon a Sunday  | min: registration_required | https://in.bookmyshow.com/plays/once-upon-a-sunday/ET00523910
+[skipped_registration] Mahabharata Dialogues - Storytelling | min: registration_required | https://in.bookmyshow.com/plays/mahabharatha-dialogues-koramangala/ET00357289
+[skipped_registration] Stories at Sunset - Storytime for Adults | min: registration_required | https://in.bookmyshow.com/plays/stories-at-sunset-storytime-fo-adults/ET00327515
+[skipped_registration] MIA AND THE FISH | min: registration_required | https://in.bookmyshow.com/plays/mia-and-the-fish/ET00519578
+[skipped_registration] Lores of Bangalore and Beyond  | min: registration_required | https://in.bookmyshow.com/plays/lores-of-bangalore-and-beyond/ET00523868
+[skipped_registration] HENCE PROVEN | min: registration_required | https://in.bookmyshow.com/plays/hence-proven/ET00519585
+[skipped_no_date] Macbeth: Whats Done is Done by Rajat Kapoor | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/plays/macbeth-whats-done-is-done-by-rajat-kapoor/ET00502748
+[skipped_registration] HER NAME IS JOY | min: registration_required | https://in.bookmyshow.com/plays/her-name-is-joy/ET00519584
+[skipped_registration] Hayavadana | max: registration_required | https://in.bookmyshow.com/plays/hayavadana/eto725x7bf
+[skipped_registration] LEVEL UP | min: registration_required | https://in.bookmyshow.com/plays/level-up/ET00519583
+[skipped_no_date] Masterpiece ? | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/plays/masterpiece/ET00514051
+[skipped_registration] NAVAYANA (FRESH AIR) | min: registration_required | https://in.bookmyshow.com/plays/navayana-fresh-air/ET00519587
+[skipped_registration] Ballalarayana Durga  | min: registration_required | https://in.bookmyshow.com/plays/ballalarayana-durga/ET00509692
+[skipped_registration] LEVEL UP | min: registration_required | https://in.bookmyshow.com/plays/level-up/ET00519588
+[skipped_no_book_now] Connections India - Bangalore Festival | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/connections-india-year-4/et4p9009zj
+[skipped_no_book_now] A Thousand Splendid Suns | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/a-thousand-splendid-suns/et1992678l
+[skipped_no_book_now] Farewell : An Entropy of Separation | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ET00501198
+[skipped_registration] Anmol Garg presents Ankita's Brother | min: registration_required | https://in.bookmyshow.com/events/corporate-majdoor-by-anmol-garg/ET00427951
+[skipped_registration] Ilakathamafiliya. A Telugu Stand-up Comedy Show  | min: registration_required | https://in.bookmyshow.com/events/ilakathamafiliya/ET00373015
+[skipped_no_book_now] Comedy Nights at Indiranagar  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/friday-funnies/ET00327596
+[skipped_registration] Dil Se Gareeb : Standup Comedy Show by Haseeb Khan | min: registration_required | https://in.bookmyshow.com/events/dil-se-gareeb-standup-comedy-show-by-haseeb-khan/ET00147049
+[skipped_no_date] Full English & No Inglis  | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/full-english-no-inglis/ET00524493
+[skipped_registration] Rajat Chauhan live | min: registration_required | https://in.bookmyshow.com/events/rajat-chauhan-live/ET00336410
+[skipped_no_date] Kalyan Nagar Comedy Nights | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/friyay-comedy-nights/ET00316363
+[skipped_no_book_now] Own the Mic : 2 Hours to Transform Your Voice  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/own-the-mic-2-hours-to-transform-your-voice/ET00451999
+[skipped_registration] RADHIKA VAZ - LURKING, A STANDUP COMEDY SHOW | min: registration_required | https://in.bookmyshow.com/events/jaat-bahu-ft-radhika-vaz/ET00422034
+[skipped_no_date] Same Same But Diflent Standup Comedy | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/same-same-but-diflent-standup-comedy/ET00473082
+[skipped_no_date] Sai Kiran Checks In! | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/sai-kiran-checks-in/ET00524444
+[skipped_registration] Vishnu Pai Live | min: registration_required | https://in.bookmyshow.com/events/vishnu-pai-live/ET00500414
+[skipped_no_date] Late Night Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/weekend-bakar/ET00325287
+[skipped_registration] Retired NOT Hurt - A Tamil Stand up Show | min: registration_required | https://in.bookmyshow.com/events/retired-not-hurt-a-tamil-stand-up-show/ET00500967
+[skipped_no_date] Sapan Verma Live | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/sapan-verma-live/ET00514052
+[skipped_no_date] Same Same But Diflent Standup Comedy | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/same-same-but-diflent-standup-comedy/ET00505301
+[skipped_no_date] Kammanahalli Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/kammanahalli-comedy-show/ET00523748
+[skipped_registration] SWIPE RIGHT matchmaking | min: registration_required | https://in.bookmyshow.com/events/swipe-right-dating-comedy/ET00453622
+[skipped_registration] Shamik Chakrabarti Live | min: registration_required | https://in.bookmyshow.com/events/shamik-chakrabarti-live/ET00454812
+[skipped_registration] Do You Know Who I Am? - LIVE TAPING | min: registration_required | https://in.bookmyshow.com/events/do-you-know-who-i-am/ET00485277
+[skipped_no_date] Late Night Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/late-night-comedy-show/ET00523758
+[skipped_registration] BEEDI Ft. Munawar Faruqui | min: registration_required | https://in.bookmyshow.com/events/beedi-ft-munawar-faruqui/ET00518541
+[skipped_no_book_now] Corporate Majdoor By Anmol Garg | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/corporate-majdoor-by-anmol-garg/ET00521278
+[skipped_no_book_now]  Comedy Shots Everyday | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/comedy-shots-everyday/ET00315043
+[skipped_no_book_now] The Duo | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-duo/ET00493687
+[skipped_no_book_now] Ministry Of Comedy (Koramangala) | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/ministry-of-comedy-koramangala/ET00327807
+[skipped_no_book_now] Doozer Club | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/doozer-club/et03ey0a22
+[skipped_no_book_now] YAP GOD by Raunaq Rajani | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/yap-god-by-raunaq-rajani/ET00500083
+[skipped_no_book_now] Karunesh Talwar in and as Mamooli Mota | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/karunesh-talwar-in-and-as-mamooli-mota/et84y85l4b
+[skipped_no_book_now] rambo-circus-international-festival | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/rambo-circus-international-festival/ET00356723
+[skipped_no_book_now] Qadir Ali Baig Theatre Festival, 2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/qadir-ali-baig-theatre-festival-2026/eta0y0usmi
+[skipped_no_book_now] A Thousand Splendid Suns | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/a-thousand-splendid-suns/ET00496836
+[skipped_registration] Saikiran Checks In | min: registration_required | https://in.bookmyshow.com/events/saikiran-live/ET00515418
+[skipped_no_date] Comedy Night | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/comedy-night/ET00522174
+[skipped_no_date] Tuesday Punchlines | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/tuesday-punchlines/ET00524047
+[skipped_no_book_now] Saikiran LIVE in BENGALURU | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/saikiran-live-in-bengaluru/ET00416975
+[skipped_no_date] gymnastics | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/gymnastics/ET00449971
+[skipped_no_date] gymnastics | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/gymnastics/ET00449952
+[skipped_no_date] grade-school-gymnastics | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/grade-school-gymnastics/ET00524746
+[skipped_no_date] dance-class | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/dance-class/ET00449784
+[skipped_no_book_now] AGP World | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/agp-world/ET00488183
+[skipped_no_book_now] Ashvin Gidwani's Barff All cities | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ashvin-gidwani-s-barff-all-cities/ET00418849
+[skipped_wrong_city] Farewell : An Entropy of Separation | wrong_city | https://in.bookmyshow.com/plays/farewell-an-entropy-of-separation/ET00481604
+[skipped_no_date] Standup Comedy Tuesdays | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/standup-comedy-tuesdays/ET00510413
+[skipped_registration] Comedy chi Prayogshala - Marathi Open Mic by Waari | min: registration_required | https://in.bookmyshow.com/events/comedy-chi-prayogshala-open-mic-by-waari/ET00398869
+[skipped_no_date] Friday Night Show: Standup Comedy | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/weekend-shuru-near-westend-mall/ET00506187
+[skipped_no_date] The BIG Laugh Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/saturday-revival-near-westend-mall/ET00506183
+[skipped_no_date] Gapbaazi: Marathi Standup in Aundh | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/gapbaazi-marathi-standup-in-aundh/ET00498215
+[skipped_no_date] Weekend Laughs: Saturday Scene Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/saturday-scene-near-westend-mall/ET00506150
+[skipped_no_date] Pune Stand-Up Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/sunday-in-aundh-near-westend-mall/ET00506185
+[skipped_registration] Cry Daddy by Anirban Dasgupta | min: registration_required | https://in.bookmyshow.com/events/cry-daddy-by-anirban-dasgupta/ET00506612
+[skipped_registration] Rajat Chauhan Live | min: registration_required | https://in.bookmyshow.com/events/rajat-chauhan-live/ET00361163
+[skipped_no_date] Jokes and Laughs: Standup Comedy | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/sunday-laughs-near-westend-mall/ET00506181
+[skipped_no_date] Weekend Warm-Up: Thursday Standup Comedy | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/weekend-warm-up-thursday-standup-comedy/ET00510412
+[skipped_registration] Punit Pania Live at High Spirits | min: registration_required | https://in.bookmyshow.com/events/punit-pania-live-in-ahmedabad/ET00314086
+[skipped_no_date] Wednesday Trip: Standup Comedy Show | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/ladies-night-standup-comedy-wednesday/ET00510411
+[skipped_no_book_now] Laugh and Vibe | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/laugh-and-vibe/ET00494806
+[skipped_no_book_now] diljit-dosanjh-rupay-aura-india-tour | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/diljit-dosanjh-rupay-aura-india-tour/etgq32rofi
+[skipped_no_book_now] saregama-presents-carvaan-live | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/saregama-presents-carvaan-live/ET00497022
+[skipped_no_book_now] fred-again-india-tour-2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/fred-again-india-tour-2026/ET00503973
+[skipped_no_date] lohri-united-at-the-mills | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/lohri-united-at-the-mills/ET00524010
+[skipped_no_book_now] keinemusik-presents-adam-port-india-tour | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/keinemusik-presents-adam-port-india-tour/ET00506267
+[skipped_no_book_now] saregama-presents-carvaan-live-mumbai | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/saregama-presents-carvaan-live-mumbai/ET00501085
+[skipped_no_date] lollapalooza-india-2027 | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/lollapalooza-india-2027/ET00513740
+[partial] sunburn-festival-2026 | max: no_order_summary (gave up after 3 attempts) | https://in.bookmyshow.com/events/sunburn-festival-2026/ET00498558
+[skipped_registration] Rajasekhar Mamidanna Live | min: registration_required | https://in.bookmyshow.com/events/rajasekhar-mamidanna-live/ET00372739
+[skipped_no_book_now] Punit Pania Live in Chennai | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/punit-pania-live-in-kolkata/ET00457246
+[skipped_registration] BEEDI Ft. Munawar Faruqui | min: registration_required | https://in.bookmyshow.com/events/dongri-to-nowhere-munawar-faruqui/ET00358182
+[skipped_no_date] Survivor's Guilt | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/survivor-s-suilt/ET00441260
+[skipped_registration] VIKKALS COMEDY CAFE - A standup comedy mic  | min: registration_required | https://in.bookmyshow.com/events/madras-comedy-show/ET00375662
+[skipped_no_book_now] Punit Pania Live ft. 4 different shows | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/punit-pania-live-ft-4-different-shows/ET00370843
+[skipped_no_book_now] madhubanti-bagchi-india-tour-this-is-who-we-are | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/madhubanti-bagchi-india-tour-this-is-who-we-are/ET00515140
+[skipped_no_book_now] bismil-ki-mehfil | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/bismil-ki-mehfil/ET00515605
+[skipped_no_book_now] foo-fighters-india-tour-2027 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/foo-fighters-india-tour-2027/ET00502946
+[skipped_no_book_now] fred-again-india-tour-2026-bengaluru | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/fred-again-india-tour-2026-bengaluru/ET00503976
+[skipped_no_date] OEDIPUS | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/plays/oedipus/ET00520672
+[skipped_no_book_now] AMI Arts Festival 2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ami-arts-festival-2026/et71ot6s53
+[skipped_no_book_now] Noti Binodini's Binodini Opera | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/noti-binodinis-binodini-opera/ET00396723
+[skipped_wrong_city] OVERSMARTGIRI by Aditya Gundeti | wrong_city | https://in.bookmyshow.com/events/oversmartgiri-by-aditya-gundeti/ET00473415
+[skipped_no_tiers] canvas-painting-workshop | no priced tiers found (sold out or page not readable) (gave up after 5 attempts) | https://in.bookmyshow.com/events/canvas-painting-workshop/ET00463901
+[skipped_wrong_city] Alag Is Not Galat | wrong_city | https://in.bookmyshow.com/plays/alag-is-not-galat/ET00504031
+[skipped_wrong_city] SelfishQ- A Musical Storytelling & Poetry show | wrong_city | https://in.bookmyshow.com/plays/selfishq-a-musical-storytelling-poetry-show/ET00516818
+[skipped_wrong_city] Thet Tumchya Gharatun | wrong_city | https://in.bookmyshow.com/plays/thet-tumchya-gharatun/ET00514279
+[skipped_registration] Montu Master - A Hindi Play by Anuj Purani | min: registration_required | https://in.bookmyshow.com/plays/montu-master-a-hindi-play-by-anuj-purani/ET00523941
+[skipped_registration] Doozer Roast Battle | min: registration_required | https://in.bookmyshow.com/events/doozer-roast-battle/ET00522820
+[skipped_registration] The Experimental Game Show | min: registration_required | https://in.bookmyshow.com/events/the-experimental-game-show/ET00519740
+[skipped_registration] Best of Ahmedabad - curated standup comedy show | min: registration_required | https://in.bookmyshow.com/events/the-funny-show/ET00345173
+[skipped_registration] Only Sex Jokes | min: registration_required | https://in.bookmyshow.com/events/laugh-at-skryf-comedy-open-mic/ET00328839
+[skipped_registration] The Big Game Night - A Live Team Game Experience  | min: registration_required | https://in.bookmyshow.com/events/the-big-game-night-a-live-team-game-experience/ET00522628
+[skipped_registration] Ahmedabads Funniest - A Lineup Comedy Showcase | min: registration_required | https://in.bookmyshow.com/events/kuch-bhi-bolta-hai-trial-show-by-sunil-regar/ET00324954
+[skipped_registration] Public Prayog - Gujarati Stand-up Trial by Om Bhat | min: registration_required | https://in.bookmyshow.com/events/public-prayog-gujarati-stand-up-trial-by-om-bhat/ET00523947
+[skipped_registration] Spoiler Alert - A Standup Comedy Solo by Anshu Mor | min: registration_required | https://in.bookmyshow.com/events/spoiler-alert-a-standup-comedy-solo-by-anshu-mor/ET00523173
+[skipped_registration] DALALIYO - A Gujarati Comedy Show by Hardik Butani | min: registration_required | https://in.bookmyshow.com/events/dalaliyo-a-gujarati-comedy-show-by-hardik-butani/ET00518947
+[skipped_registration] Pasandida Aurat by Abhishek Sharma | min: registration_required | https://in.bookmyshow.com/events/pasandida-aurat-by-abhishek-sharma/ET00522225
+[skipped_registration] Doozer Comedy Showcase | min: registration_required | https://in.bookmyshow.com/events/doozer-comedy-showcase-standup-comedy-lineup-show/ET00518172
+[skipped_registration] Doozer Curated Open Mic | min: registration_required | https://in.bookmyshow.com/events/doozer-curated-open-mic/ET00517029
+[skipped_no_book_now] Narhar Kurundkar - The Story of a Thinker | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/narhar-kurundkar-the-story-of-a-thinker/et0kf473py
+[skipped_no_book_now] Katkon Trikon | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/katkon-trikon/etuh4s64ac
+[skipped_no_book_now] Vhay! I am Savitribai Phule | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/vhay-i-am-savitribai-phule/ett84szz5g
+[skipped_registration] Kahanibaaz By Ashish Vidyarthi | min: registration_required | https://in.bookmyshow.com/plays/kahanibaaz-by-ashish-vidyarthi/ET00514063
+[skipped_no_book_now] The Mohan Rakesh Experience:Era of Disillusionment | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/the-mohan-rakesh-experience-era-of-disillusionment/ET00523320
+[skipped_no_book_now] Neem Hakeem Khatra-e-Jaan | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/neem-hakeem-khatra-e-jaan/etaogg3jee
+[skipped_no_book_now] Dastan-E-Gurudut | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/dastan-e-gurudut/etc9y5t8p1
+[skipped_no_book_now] Friday Improv Theatre | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/friday-improv-theatre/ET00509059
+[skipped_no_book_now] Park  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/park-by-manav-kaul/ET00470633
+[skipped_no_book_now] Ghalib In New Delhi (Hindi Comedy) | no_book_now (gave up after 4 attempts) | https://in.bookmyshow.com/plays/ghalib-in-new-delhi-hindi-comedy/ET00085401
+[skipped_registration] Haunted Walk : Purana Qila | min: registration_required | https://in.bookmyshow.com/plays/haunted-walk-purana-qila/ET00460166
+[skipped_registration]  Raat ke afsane: Heritage walk at Red Fort | min: registration_required | https://in.bookmyshow.com/plays/heritage-walk-red-fort/ET00514179
+[skipped_registration] Raat Ke Afsane : Qutub Minar  | min: registration_required | https://in.bookmyshow.com/plays/raat-ke-afsane-qutub-minar-heritage-walk/ET00455198
+[skipped_no_book_now] 2063: A Reunion  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/2063-a-reunion/ET00511450
+[skipped_no_book_now] Porattu | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/porattu/ET00519818
+[skipped_no_book_now] neram Influencers meet | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/neram-influencers-meet/ET00522746
+[skipped_no_book_now] Orpheus | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/orpheus/ET00522489
+[skipped_registration] The Gods The Gods The Gods | min: registration_required | https://in.bookmyshow.com/plays/the-gods-the-gods-the-gods/ET00522483
+[skipped_registration] A Story walk through INDIRANAGAR (Bangalore) | min: registration_required | https://in.bookmyshow.com/plays/a-story-walk-through-indiranagar-bangalore/ET00387939
+[skipped_no_book_now] Ee Pattanakke Enagide | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ee-pattanake-yenagide/ET00515695
+[skipped_no_book_now]  The Silliest Show Tonight with Improv Lore  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/the-silliest-show-tonight-with-improv-lore/ET00494118
+[skipped_no_book_now] Ranga Shankara Theatre Festival 2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ranga-shankara-theatre-festival-2026/et610014u2
+[skipped_no_book_now] A Fish Ate My Cat | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/a-fish-ate-my-cat/ET00519743
+[skipped_no_book_now] Ghost Story Night | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/ghost-story-night/ET00512131
+[skipped_no_book_now] Shubham Karoti  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/shubham-karoti/etjnrq2moe
+[skipped_no_book_now] Hergiri Chalu Aahe - A Marathi Play | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/carry-on-spygiri/ET00492130
+[skipped_no_book_now] Rajadhiraaj Yatra : Krishna Leela Aapke Dwar | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/rajadhiraaj-yatra-krishna-leela-aapke-dwar/ET00514971
+[skipped_no_book_now] Bansuri Jab Gaane Lage | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/bansuri-jab-gaane-lage/ET00483149
+[skipped_no_book_now] The OLD MAN AND THE SEA -NATARANI THEATRE FESTIVAL | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/plays/the-old-man-and-the-sea-natarani-theatre-festival/ET00515427
+[skipped_no_book_now] Grin Revolution's Twice as Good | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/grin-revolution-s-twice-as-good/ET00523703
+[skipped_registration] Abhishek Bhutwani LIVE | min: registration_required | https://in.bookmyshow.com/events/abhishek-bhutwani-live/ET00513946
+[skipped_no_book_now] Garda Maal by Anish Goregaonkar  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/halkat-in-indore/ET00473227
+[skipped_no_book_now] Friday Comedy Festival | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/friday-comedy-festival/ET00524042
+[skipped_no_book_now] Comedy Chi Dhadpad | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/comedy-chi-dhadpad-ft-anish-goregaonkar/ET00480329
+[skipped_registration] Banker OP in The House | min: registration_required | https://in.bookmyshow.com/events/piyush-sharma-live/ET00131954
+[skipped_no_book_now] Getting There ft. Rohan Joshi: KCC | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/getting-there-ft-rohan-joshi-kcc/ET00524239
+[skipped_no_book_now] Study Abroad | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/study-abroad/ET00508934
+[skipped_registration] Funny As Dead - A Halloween Special Comedy Show | min: registration_required | https://in.bookmyshow.com/events/funny-as-dead-a-haloween-special-comedy-show/ET00524386
+[skipped_no_book_now] Ghutne 2.0 ft. Shashwat Maheshwari: KCC | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/ghutne-2-0-ft-shashwat-maheshwari-kcc/ET00517177
+[skipped_no_book_now] Best in Marathi Standup - A Marathi Standup show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/anish-aani-mitra-mandal/ET00436976
+[skipped_no_book_now] Sumedh Shinde Live | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/first-copy-a-mimicry-musical-ft-sumedh-shinde/ET00504288
+[skipped_no_book_now] Vivek Samtani Live | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/vivek-samtani/ET00458358
+[skipped_no_book_now] Adult Comedy Show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/adult-comedy-show/ET00508318
+[skipped_no_book_now] NOC EXCLUSIVE : A STAND UP COMEDY LINEUP SHOW | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/pratyush-chaubey-live/ET00468268
+[skipped_no_book_now] Madhur ke Models | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/madhur-ke-models/ET00524003
+[skipped_registration] Inder Sahani & Friends  | min: registration_required | https://in.bookmyshow.com/events/inder-sahani-friends-astandupshowbyindersahani/ET00491558
+[skipped_no_book_now] Two of a Kind Ft. Shreya & Swati | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/two-of-a-kind-ft-shreya-swati/ET00523291
+[skipped_no_book_now] Prime Time Comedy ft. Swati and Shreya | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/prime-time-comedy-ft-shreya-and-swati/ET00469264
+[skipped_no_book_now] Daddy on Board - Standup by Manish Chaubey | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/faaltugiri-standup-by-manish-chaubey/ET00493631
+[skipped_registration] RISKY by Harman Preet Singh  | min: registration_required | https://in.bookmyshow.com/events/harman-live/ET00401265
+[skipped_no_book_now] Comedy Night@Brigade Road | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/just-tryin/ET00322590
+[skipped_no_book_now] Art + Comedy Show: Yuck | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/late-night-sexy-jokes/ET00393658
+[skipped_no_book_now] The Weekday Comedy Show@Brigade Road | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/kullubaazi-live/ET00343983
+[skipped_no_book_now] FUCK THE DEADLINE | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/friday-night-live-english-standup-comedy-show/ET00372568
+[skipped_no_book_now] Underground Comedy Habba | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/underground-comedy-habba/ET00471572
+[skipped_no_book_now] Trivial - A Trial Comedy Show by Akshat | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/trivial-a-trial-comedy-show-by-akshat/ET00504937
+[skipped_no_book_now] Rajasekhar Mamidanna Live  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/rajasekhar-mamidanna-live/ET00324508
+[skipped_no_book_now] Telugu Clean Comedy Night  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/clean-comedy-night/ET00435086
+[skipped_no_book_now] Friday Night Laughs  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/comedy-wave/ET00323063
+[skipped_no_book_now] Pratyush Chaubey Live Comedy Show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/pratyush-chaubey-live-comedy-show/ET00505994
+[skipped_no_book_now] Friday Night Special Standup Comedy @KoregaonPark  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/friday-night-special-standup-comedy-koregaon-park/ET00445686
+[skipped_no_book_now] 'Friday Night Live' @WAKAD FEELz COMEDY | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/friday-night-live-comedy-wakad-by-feelz-comedy/ET00412736
+[skipped_no_book_now] Befikar Shukr | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/friday-night-live/ET00503081
+[skipped_no_book_now] Slack Friday- Friday Stand-up Comedy Special | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/slack-friday-friday-stand-up-comedy-special/ET00473602
+[skipped_no_book_now] Kuch Bhi Mat Bol- Rohit Shah | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/kuch-bhi-mat-bol/ET00512615
+[skipped_no_book_now] Friday Adult Comedy Only (18+) @Koregaon Park | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/friday-adult-comedy-only-18/ET00482647
+[skipped_no_book_now] The Back Bencher show Pune  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/the-back-bencher-show/ET00508149
+[skipped_no_book_now] Best in Pune- Standup Comedy Show  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/dark-jokes-night/ET00456549
+[skipped_no_book_now] WEEKEND TAMASHA | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/weekend-tamasha/ET00357868
+[skipped_no_book_now] VIR DAS - SOUNDS OF INDIA - CHENNAI | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/vir-das-sounds-of-india-chennai/ET00500893
+[skipped_no_book_now] Adults Only - Unfiltered Stand Up  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/adults-only-stand-up-comedy/ET00354828
+[skipped_no_book_now] VIR DAS - SOUNDS OF INDIA | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/vir-das-sounds-of-india/ET00469095
+[skipped_no_book_now] MADRAS COMEDY CIRCUIT | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/madras-comedy-circuit/ET00393057
+[skipped_no_book_now] No Nonsense Stand Up Comedy Show  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/no-nonsense-stand-up-comedy-open-mic-3-0/ET00389335
+[skipped_no_book_now] NICE & NASTY - A Curated Lineup Comedy Show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/nice-nasty/ET00489775
+[skipped_no_book_now] UNCENSORED FRIDAY - Live Standup | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/feisty-friday-spiciest-standup/ET00451540
+[skipped_no_book_now] DIRTYYY LAUGHS  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/ashanti-at-la-shanti/ET00454112
+[skipped_no_book_now] MUTUAL NONSENSE - A Duo Standup Comedy Show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/mutual-nonsense-a-duo-standup-comedy-show/ET00524424
+[skipped_no_book_now] Double Dhamaka -  The Comedy Crowd work show | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/double-trouble-stand-up-comedy-show/ET00401257
+[skipped_no_book_now] diljit-dosanjh-rupay-aura-india-tour-chandigarh | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/diljit-dosanjh-rupay-aura-india-tour-chandigarh/et78u3755k
+[skipped_no_book_now] guns-n-roses-india-2026 | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/guns-n-roses-india-2026/ET00501961
+[skipped_registration] Guilty Bystander by Punit Pania  | min: registration_required | https://in.bookmyshow.com/events/no-country-for-moderation-by-punitpania/ET00301051
+[skipped_no_book_now] Unpredictable! A Stand-up Comedy Show by Abhishek  | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/unpredictable-a-stand-up-comedy-show-by-abhishek/ET00502893
+[skipped_registration] celebrate-block-play | min: registration_required | https://in.bookmyshow.com/events/celebrate-block-play/ET00341346
+[skipped_wrong_city] Akshay Srivastava Live Standup Comedy | wrong_city | https://in.bookmyshow.com/events/akshay-srivastava-live-standup-comedy/ET00430844
+[skipped_registration] tem-experience-like-never-before | min: registration_required | https://in.bookmyshow.com/events/tem-experience-like-never-before/ET00467415
+[skipped_no_date] waffle-making | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/waffle-making/ET00471928
+[skipped_registration] investment-options-conclave-2026-6th-edition | min: registration_required | https://in.bookmyshow.com/events/investment-options-conclave-2026-6th-edition/ET00524519
+[skipped_no_book_now] fred-again-india-tour-2026-mumbai | no_book_now (gave up after 3 attempts) | https://in.bookmyshow.com/events/fred-again-india-tour-2026-mumbai/ET00503975
+[skipped_no_date] navigate-your-career-success-strategies-by-abrar | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/navigate-your-career-success-strategies-by-abrar/ET00420159
+[skipped_no_date] beneath-trauma-you-remain-meetup-for-the-broken | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/beneath-trauma-you-remain-meetup-for-the-broken/ET00443839
+[skipped_no_date] real-talk-with-abrar | no_date (gave up after 3 attempts) | https://in.bookmyshow.com/events/real-talk-with-abrar/ET00410696

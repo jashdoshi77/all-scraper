@@ -36,7 +36,8 @@ HOME_EVENT = "https://thumpn.com/event/9QNJYP/dandiya-nights-2026-police-hockey-
 
 def open_page(ctx):
     """A thumpN tab that has passed Cloudflare's check (same-origin API calls work from it)."""
-    pg = ctx.new_page()
+    # reuse the one existing tab: opening a new tab/window makes macOS bring Chrome to the front
+    pg = next((x for x in ctx.pages if x.url.startswith("https://thumpn.com")), None) or (ctx.pages[0] if ctx.pages else ctx.new_page())
     pg.goto("https://thumpn.com/events", wait_until="domcontentloaded", timeout=60000)
     for _ in range(40):                       # wait for the Cloudflare check to finish
         txt = pg.evaluate("document.body ? document.body.innerText.slice(0, 300) : ''")
@@ -47,10 +48,14 @@ def open_page(ctx):
     return pg
 
 
+HOOK = lambda: None      # the scraper sets this to its heartbeat so a long discovery is not mistaken for a hang
+
+
 def api(pg, path, tries=5):
     """GET a thumpN API path from inside the page -> (status, parsed json or text)."""
     last = (0, "")
     for k in range(tries):
+        HOOK()
         r = pg.evaluate("async (u) => { try { const r = await fetch(u, {headers: {'Accept': 'application/json'}}); return {s: r.status, t: await r.text()}; } catch (e) { return {s: 0, t: String(e)}; } }", path)
         last = (r["s"], r["t"])
         if r["s"] == 200:
@@ -101,16 +106,94 @@ def pick_tiers(tickets):
     return [paid[0], paid[-1]]
 
 
-def build_scope(pg, log=print, now=None):
-    now = now or datetime.now(IST)
+def discover(pg, log=print):
+    """Every event thumpN knows, from three independent sources, until nothing new turns up:
+      1. /api/landing-page-events   only ~1/4 of the events (the homepage list)
+      2. /api/search?q=&city=       up to 20 per call; crawled for every city x a snowballing set of
+                                    search terms (letters, digits, categories, every word of every title seen)
+      3. /api/events/<id>/similar   walked from every event found
+    Returns {event_id: {"id","external_id","slug","name","url","sources":set}}."""
+    import re
+    found = {}
+
+    def add(eid, slug, name, src, city=""):
+        eid = eid if str(eid).startswith("evt-") else "evt-" + str(eid)
+        code = eid[4:]
+        e = found.get(eid)
+        if e is None:
+            e = found[eid] = {"id": eid, "external_id": code, "slug": slug or "", "name": name or "",
+                              "url": f"https://thumpn.com/event/{code}/{slug}" if slug else "", "sources": {src}, "city": city}
+            return True
+        e["sources"].add(src)
+        if slug and not e["slug"]:
+            e["slug"], e["url"] = slug, f"https://thumpn.com/event/{code}/{slug}"
+        return False
+
     st, land = api(pg, "/api/landing-page-events")
     if st != 200:
         raise RuntimeError(f"landing list failed: {st} {str(land)[:100]}")
-    log(f"{len(land)} events on thumpN")
-    # tags: walk the "similar events" feed
-    tagmap, seen, queue = {}, set(), [e["id"] for e in land]
+    for e in land:
+        add(e["id"], e.get("slug"), e.get("name"), "landing")
+        found[e["id"]]["sources"].add("landing")
+        found[e["id"]]["url"] = e.get("url") or found[e["id"]]["url"]
+    log(f"landing list: {len(land)} events")
+
+    # ---- search crawl (snowball)
+    cities_done_terms, queue, words = set(), [], set()
+    CATS = ["music", "comedy", "stand up", "workshop", "sports", "cricket", "nightlife", "party", "festival", "activities", "adventure",
+            "theatre", "play", "gaming", "art", "painting", "pottery", "food", "wellness", "yoga", "run", "marathon", "concert", "dj",
+            "live", "night", "fest", "open mic", "kids", "dance", "trek", "camp", "club", "brunch", "film", "class", "experience"]
+    seed = list("abcdefghijklmnopqrstuvwxyz0123456789") + CATS
+    cities = ["", "Mumbai", "Delhi", "Bengaluru", "Hyderabad", "Goa", "Pune", "Chennai", "Kolkata", "Ahmedabad", "Chandigarh", "Kochi"]
+    known_cities = set(cities)
+
+    def sweep(city, term):
+        key = (city, term)
+        if key in cities_done_terms:
+            return 0
+        cities_done_terms.add(key)
+        s, j = api(pg, f"/api/search?limit=20&q={term.replace(' ', '%20')}" + (f"&city={city.replace(' ', '%20')}" if city else ""), tries=3)
+        if s != 200 or not isinstance(j, dict):
+            return 0
+        new = 0
+        for it in j.get("items") or []:
+            if add(it.get("external_id"), it.get("slug"), it.get("title"), "search", it.get("city") or ""):
+                new += 1
+                for w in re.findall(r"[a-z0-9]{3,}", (it.get("title") or "").lower()):
+                    if w not in words:
+                        words.add(w)
+                        queue.append(w)
+                c = it.get("city") or ""
+                if c and c not in known_cities:
+                    known_cities.add(c)
+                    for sd in seed:
+                        queue.append(("@city", c, sd))
+        return new
+
+    for c in cities:
+        for sd in seed:
+            sweep(c, sd)
+    log(f"search seed sweep: {len(found)} events so far")
+    n = 0
     while queue:
-        eid = queue.pop(0)
+        item = queue.pop(0)
+        if isinstance(item, tuple):
+            sweep(item[1], item[2])
+        else:
+            sweep("", item)
+            # a title word also tried in the city it came from keeps city-capped (20) result lists complete
+        n += 1
+        if n % 200 == 0:
+            log(f"  search crawl: {n} calls, {len(found)} events, {len(queue)} queued")
+        if n > 8000:
+            log("search crawl call cap reached"); break
+    log(f"search crawl done: {len(found)} events ({n} snowball calls)")
+
+    # ---- similar walk from everything found (finds events search never returned)
+    seen, q = set(), list(found)
+    tagmap = {}
+    while q:
+        eid = q.pop()
         if eid in seen:
             continue
         seen.add(eid)
@@ -118,12 +201,20 @@ def build_scope(pg, log=print, now=None):
         if s == 200 and isinstance(j, dict):
             for e in j.get("events") or []:
                 k = e.get("core_event_external_id")
-                if k and k not in tagmap:
-                    tagmap[k] = e
-                    if k not in seen:
-                        queue.append(k)
+                if not k:
+                    continue
+                tagmap.setdefault(k, e)
+                if add(k, e.get("slug"), e.get("title"), "similar", e.get("city") or ""):
+                    q.append(k)
         time.sleep(0.1)
-    log(f"tags found for {sum(1 for e in land if e['id'] in tagmap)} of {len(land)} events")
+    log(f"after similar walk: {len(found)} events; tags known for {sum(1 for k in found if k in tagmap)}")
+    return found, tagmap
+
+
+def build_scope(pg, log=print, now=None):
+    now = now or datetime.now(IST)
+    found, tagmap = discover(pg, log)
+    land = [{"id": e["id"], "external_id": e["external_id"], "slug": e["slug"], "name": e["name"], "url": e["url"]} for e in found.values()]
     scope, dropped = [], []
     for i, e in enumerate(land, 1):
         eid = e["id"]
@@ -148,7 +239,7 @@ def build_scope(pg, log=print, now=None):
             "event_type": ev.get("event_type") or "", "status": ev.get("status") or "", "n_shows": len(shows),
             "start": start.isoformat(timespec="minutes") if start else "", "end": end.isoformat(timespec="minutes") if end else "",
             "tags": " | ".join(tg.get("tags") or []), "tag": (tg.get("tags") or [""])[0], "tag_source": "similar-events feed" if tg else "none on thumpN",
-            "price_label": tg.get("price_label") or "",
+            "price_label": tg.get("price_label") or "", "sources": " | ".join(sorted(found[eid]["sources"])),
         })
         time.sleep(0.1)
         if i % 50 == 0:
@@ -159,7 +250,7 @@ def build_scope(pg, log=print, now=None):
 
 
 COLS = ["event_id", "name", "city", "state", "venue", "organiser", "tag", "tags", "tag_source", "event_type", "status", "n_shows",
-        "start", "end", "price_label", "address", "url"]
+        "start", "end", "price_label", "sources", "address", "url"]
 
 
 def write_scope_csv(scope):
@@ -178,9 +269,10 @@ if __name__ == "__main__":
             print(f"!! No thumpN Chrome on {CDP}. Start launch_thumpn_chrome.ps1 first.")
             sys.exit(2)
         pg = open_page(browser.contexts[0])
-        scope, dropped = build_scope(pg)
-        pg.close()
+        scope, dropped = build_scope(pg)          # the tab is left open: closing the last tab would quit Chrome
     write_scope_csv(scope)
+    with open(os.path.join(HERE, "thumpn_dropped.csv"), "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f); w.writerow(["event", "reason"]); w.writerows(dropped)
     json.dump({"ts": time.time(), "scope": scope}, open(SCOPE_JSON, "w", encoding="utf-8"), ensure_ascii=False)
     print("\nby city:", dict(Counter(e["city"] for e in scope).most_common()))
     print("by main tag:", dict(Counter(e["tag"] or "(no tag)" for e in scope).most_common()))

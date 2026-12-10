@@ -1,0 +1,70 @@
+{
+ "at": "2026-11-01T12:18:06",
+ "unique_events": 1302,
+ "by_listing": {
+  "delhi/plays": {
+   "feed": 118,
+   "page_only": 0
+  },
+  "delhi/comedy-shows": {
+   "feed": 199,
+   "page_only": 23
+  },
+  "mumbai/plays": {
+   "feed": 218,
+   "page_only": 0
+  },
+  "mumbai/comedy-shows": {
+   "feed": 211,
+   "page_only": 8
+  },
+  "bengaluru/plays": {
+   "feed": 107,
+   "page_only": 0
+  },
+  "bengaluru/comedy-shows": {
+   "feed": 199,
+   "page_only": 2
+  },
+  "hyderabad/plays": {
+   "feed": 24,
+   "page_only": 0
+  },
+  "hyderabad/comedy-shows": {
+   "feed": 84,
+   "page_only": 10
+  },
+  "pune/plays": {
+   "feed": 66,
+   "page_only": 0
+  },
+  "pune/comedy-shows": {
+   "feed": 137,
+   "page_only": 8
+  },
+  "chennai/plays": {
+   "feed": 9,
+   "page_only": 0
+  },
+  "chennai/comedy-shows": {
+   "feed": 40,
+   "page_only": 9
+  },
+  "kolkata/plays": {
+   "feed": 35,
+   "page_only": 0
+  },
+  "kolkata/comedy-shows": {
+   "feed": 42,
+   "page_only": 10
+  },
+  "ahmedabad/plays": {
+   "feed": 17,
+   "page_only": 0
+  },
+  "ahmedabad/comedy-shows": {
+   "feed": 83,
+   "page_only": 10
+  }
+ }
+}

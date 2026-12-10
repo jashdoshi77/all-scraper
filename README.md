@@ -63,6 +63,19 @@ $env:BMS_JOB='gigs'; .venv\Scripts\python.exe -u bms\automate_events.py     # or
 Results: `bms\convenience_fees_export_*.csv`, progress in `bms\processed_*.json`.
 `bms\scratch\` holds old debugging scripts and screenshots.
 
+**BookMyShow theatre, on Mac** (`bms/theatre_fees.py`, port 9222)
+```
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt     # once
+bms/launch_automation_chrome.sh                  # opens the BMS Chrome profile; sign in to BookMyShow once
+.venv/bin/python -u bms/theatre_fees.py --limit 3     # smoke test on 3 events
+.venv/bin/python -u bms/theatre_fees.py               # all events (BMS_CITIES=mumbai,delhi to narrow)
+```
+Results: `bms/theatre_fees.csv` - one row per discovered event (even ones that could not be measured, with the
+reason in `status`/`note`), with the cheapest and priciest tier's price, convenience fee and order total.
+Progress is in `bms/processed_theatre.json`; rerun to resume. Seat-map events: the seat is chosen by clicking
+the map and checking the footer "Total" equals the tier price. The fee is read off the order-summary page, so
+the browser extension is not needed on Mac (Chrome 137+ ignores `--load-extension`).
+
 ## Every scraper
 - Saves progress after each event, so it can be stopped and resumed without repeats.
 - Writes one row per event and ticket tier (cheapest and priciest), with tags and city.
