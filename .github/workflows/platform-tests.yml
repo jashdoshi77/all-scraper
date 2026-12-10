@@ -1,0 +1,22 @@
+name: Cloud reachability + thumpN login tests
+on:
+  workflow_dispatch: {}
+jobs:
+  reach:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Install Google Chrome + Xvfb
+        run: |
+          wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          sudo apt-get update && sudo apt-get install -y ./google-chrome-stable_current_amd64.deb xvfb
+      - name: Platform reachability (offlyn, sortmyscene, skillbox, swiggy, BMS)
+        run: xvfb-run --auto-servernum python tools/platform_reach_test.py
+      - name: thumpN saved-login test (one cart/fee/clear cycle)
+        env:
+          THUMPN_COOKIES: ${{ secrets.THUMPN_COOKIES }}
+        run: xvfb-run --auto-servernum python tools/thumpn_login_test.py
