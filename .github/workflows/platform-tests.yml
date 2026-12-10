@@ -20,3 +20,5 @@ jobs:
         env:
           THUMPN_COOKIES: ${{ secrets.THUMPN_COOKIES }}
         run: xvfb-run --auto-servernum python tools/thumpn_login_test.py
+      - name: Swiggy event pages + BMS repeat test
+        run: xvfb-run --auto-servernum python tools/reach_followup.py
