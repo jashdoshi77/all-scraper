@@ -3,7 +3,12 @@ name: Daily scrape (all platforms except BMS)
 on:
   schedule:
     - cron: "30 20 * * *"        # 20:30 UTC = 02:00 IST, so every run starts and finishes the same IST day
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test_limit:
+        description: "Test run: only measure this many events on SortMyScene / Skillbox / Swiggy (leave empty for a normal full run)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -18,6 +23,7 @@ env:
 
 jobs:
   thumpn:
+    if: ${{ inputs.test_limit == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 345
     steps:
@@ -43,6 +49,7 @@ jobs:
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
 
   offlyn:
+    if: ${{ inputs.test_limit == '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -58,4 +65,70 @@ jobs:
           git config user.name "daily-scrape-bot"; git config user.email "actions@users.noreply.github.com"
           git add offlyn/offlyn_master.csv
           git diff --cached --quiet || git commit -m "offlyn daily: $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
+
+  sortmyscene:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: SortMyScene - list every event, measure fees for the new ones, append to the master
+        env:
+          SORTMYSCENE_AUTH: ${{ secrets.SORTMYSCENE_AUTH }}
+          SMS_HOURS: "5"
+          SMS_LIMIT: ${{ inputs.test_limit }}
+        run: python -u daily/sortmyscene_daily.py
+      - name: Commit the master back
+        if: always()
+        run: |
+          git config user.name "daily-scrape-bot"; git config user.email "actions@users.noreply.github.com"
+          git add sortmyscene/sortmyscene_master.csv
+          git diff --cached --quiet || git commit -m "sortmyscene daily: $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
+
+  skillbox:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Skillbox - list every event, measure fees for the new ones, append to the master
+        env:
+          SKILLBOX_AUTH: ${{ secrets.SKILLBOX_AUTH }}
+          SB_HOURS: "5"
+          SB_LIMIT: ${{ inputs.test_limit }}
+        run: python -u daily/skillbox_daily.py
+      - name: Commit the master back
+        if: always()
+        run: |
+          git config user.name "daily-scrape-bot"; git config user.email "actions@users.noreply.github.com"
+          git add skillbox/skillbox_master.csv
+          git diff --cached --quiet || git commit -m "skillbox daily: $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
+
+  swiggy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Swiggy Scenes - read the sitemap, measure fees for the new events, append to the master
+        env:
+          SWIGGY_AUTH: ${{ secrets.SWIGGY_AUTH }}
+          SW_HOURS: "5"
+          SW_LIMIT: ${{ inputs.test_limit }}
+        run: python -u daily/swiggy_daily.py
+      - name: Commit the master back
+        if: always()
+        run: |
+          git config user.name "daily-scrape-bot"; git config user.email "actions@users.noreply.github.com"
+          git add swiggy/swiggy_master.csv
+          git diff --cached --quiet || git commit -m "swiggy daily: $(TZ=Asia/Kolkata date +%F)"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
