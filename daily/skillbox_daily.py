@@ -19,13 +19,14 @@ sys.path.insert(0, os.path.join(ROOT, "daily"))
 import master  # noqa: E402
 import skillbox_events as sb  # noqa: E402
 import skillbox_fees as sf  # noqa: E402
+import skillbox_seats as ss  # noqa: E402
 
 MASTER = os.path.join(ROOT, "skillbox", "skillbox_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "tags", "event_start", "event_end", "event_url", "fee_status",
         "ticket_name", "quantity", "ticket_price_each", "ticket_total", "ticket_gst", "handling_fee", "handling_fee_base", "handling_fee_gst",
         "total_payable", "fee_pct_of_ticket", "ticket_note", "order_no", "captured_at"]
-SEAT_NOTE = "not measured (seat-map event: a seat must be picked, the order is refused without one)"
-FINAL = ("measured", "not measured (free ticket)", SEAT_NOTE)
+SEAT_PENDING = "seat-map event (seat pass pending)"
+FINAL = ("measured", "not measured (free ticket)")
 is_done = lambda r: r.get("fee_status") in FINAL
 
 
@@ -88,7 +89,7 @@ def measure(auth, e):
         parsed, why2 = sf.parse_booking(body, t, qty) if body else (None, why)
         if parsed is None:
             seated = bool(d.get("seating_enabled") or d.get("enable_seat"))
-            rows.append({**base_row(e, d, SEAT_NOTE if seated else f"not measured ({why2})"), "ticket_name": t["name"], "ticket_price_each": t["price"]})
+            rows.append({**base_row(e, d, SEAT_PENDING if seated else f"not measured ({why2})"), "ticket_name": t["name"], "ticket_price_each": t["price"]})
             if seated:
                 break                                           # every tier of a seat-map event needs a seat: do not retry the other tier
             continue
@@ -104,12 +105,57 @@ def measure(auth, e):
     return rows
 
 
+def seat_pass(auth, events, deadline):
+    """After the normal run: the seat-map events, measured by picking seats on the canvas in a real browser. -> rows."""
+    from playwright.sync_api import sync_playwright
+    rows = []
+    with sync_playwright() as p:
+        try:
+            pg, close = ss.get_page(p, auth)
+        except Exception as ex:
+            print(f"seat pass skipped: no browser ({str(ex)[:120]}) - the events stay pending for tomorrow", flush=True)
+            return rows
+        try:
+            for i, e in enumerate(events, 1):
+                if time.time() > deadline:
+                    print("-- deadline reached: remaining seat-map events wait for tomorrow --")
+                    break
+                d = {}
+                try:
+                    d = sb.details_of(e["slug"])
+                except Exception:
+                    pass
+                try:
+                    res = ss.measure_seat_event(pg, sb, sf, e)
+                except Exception as ex:
+                    why = f"{type(ex).__name__}: {str(ex)[:80]}"
+                    rows.append({**base_row(e, d, f"not measured (seat pass failed: {why})")})
+                    print(f"[seat {i}/{len(events)}] {str(e.get('event_display_name'))[:50]} -> failed ({why})", flush=True)
+                    continue
+                for name, price, qty, parsed, seats in res:
+                    sub = parsed["sub_total"] - parsed["ticket_gst"]
+                    rows.append({**base_row(e, d, "measured"), "ticket_name": name, "quantity": qty, "ticket_price_each": price, "ticket_total": sub,
+                                 "ticket_gst": parsed["ticket_gst"], "handling_fee": parsed["fee"], "handling_fee_base": parsed["fee_base"],
+                                 "handling_fee_gst": parsed["fee_gst"], "total_payable": parsed["pay"],
+                                 "fee_pct_of_ticket": round(100 * parsed["fee"] / sub, 2) if sub else "",
+                                 "ticket_note": f"seat-map event: cheapest seats picked on the seat map ({seats}); min {qty} seats per order",
+                                 "order_no": parsed["order_no"], "captured_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})
+                print(f"[seat {i}/{len(events)}] {str(e.get('event_display_name'))[:50]} -> " + ", ".join(
+                    f"{n}: fee {pr['fee']} on {qty}x{price:g}" for n, price, qty, pr, _ in res), flush=True)
+                time.sleep(random.uniform(3, 6))
+        finally:
+            close()
+    return rows
+
+
 def main():
     t0 = time.time()
     auth = json.loads(os.environ["SKILLBOX_AUTH"])
     allev = sb.list_all_events()
     done = master.done_keys(master.read(MASTER), "event_id", is_done)
     todo = [e for e in allev.values() if str(e["EventId"]) not in done and e.get("slug")]
+    if os.environ.get("SB_SLUG"):
+        todo = [e for e in allev.values() if e.get("slug") == os.environ["SB_SLUG"]]
     if os.environ.get("SB_LIMIT"):
         todo = todo[:int(os.environ["SB_LIMIT"])]
     print(f"\nSkillbox today: {len(allev)} upcoming events | already final in master: {len(allev) - len([e for e in allev.values() if str(e['EventId']) not in done])} | to measure: {len(todo)}", flush=True)
@@ -137,6 +183,17 @@ def main():
         if batch:
             master.merge(MASTER, COLS, batch, "event_id", is_done)
         sys.exit(3)
+    seat_ids = {r["event_id"] for r in batch if r.get("fee_status") == SEAT_PENDING}
+    if seat_ids:                                                # seat-map events: second pass, after everything else is done
+        seat_events = [e for e in todo if str(e["EventId"]) in seat_ids]
+        print(f"\nSeat pass: {len(seat_events)} seat-map event(s)", flush=True)
+        try:
+            got = seat_pass(auth, seat_events, t0 + float(os.environ.get("SB_HOURS", "5")) * 3600 + 1800)
+        except Exception as ex:
+            print(f"seat pass failed: {type(ex).__name__}: {str(ex)[:150]}")
+            got = []
+        done_ids = {r["event_id"] for r in got}
+        batch = [r for r in batch if r["event_id"] not in done_ids] + got
     master.merge(MASTER, COLS, batch, "event_id", is_done)
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "

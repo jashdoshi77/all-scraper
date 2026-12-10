@@ -7,7 +7,9 @@ with sync_playwright() as p:
     pg = p.chromium.connect_over_cdp("http://localhost:9224").contexts[0].pages[0]
     pg.on("request", lambda q: got.setdefault("a", q.headers.get("authorization")) if "/servers/" in q.url and q.headers.get("authorization") else None)
     pg.goto("https://www.skillboxes.com/events", wait_until="domcontentloaded"); pg.wait_for_timeout(5000)
-    pg.goto("https://www.skillboxes.com/", wait_until="domcontentloaded")
+    pg.goto("https://www.skillboxes.com/", wait_until="domcontentloaded"); pg.wait_for_timeout(1500)
+    # the site keeps its login in localStorage ("ng-*"): needed by the seat-map pass, which drives a real browser
+    ls = pg.evaluate("Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('ng-currentUser')||k.startsWith('ng-login')||k==='sb_device_id').map(k=>[k,localStorage.getItem(k)]))")
 if not got.get("a"):
     sys.exit("no authorization header seen - is Skillbox logged in?")
-print(json.dumps({"token": got["a"]}))
+print(json.dumps({"token": got["a"], "ls": ls}))

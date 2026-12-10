@@ -9,6 +9,10 @@ on:
         description: "Test run: only measure this many events on SortMyScene / Skillbox / Swiggy (leave empty for a normal full run)"
         required: false
         default: ""
+      skillbox_slug:
+        description: "Test run (with test_limit set): measure only this one Skillbox event, e.g. a seat-map event"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -97,11 +101,13 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
       - name: Skillbox - list every event, measure fees for the new ones, append to the master
         env:
           SKILLBOX_AUTH: ${{ secrets.SKILLBOX_AUTH }}
           SB_HOURS: "5"
           SB_LIMIT: ${{ inputs.test_limit }}
+          SB_SLUG: ${{ inputs.skillbox_slug }}
         run: python -u daily/skillbox_daily.py
       - name: Commit the master back
         if: always()
