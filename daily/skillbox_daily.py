@@ -24,7 +24,8 @@ MASTER = os.path.join(ROOT, "skillbox", "skillbox_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "tags", "event_start", "event_end", "event_url", "fee_status",
         "ticket_name", "quantity", "ticket_price_each", "ticket_total", "ticket_gst", "handling_fee", "handling_fee_base", "handling_fee_gst",
         "total_payable", "fee_pct_of_ticket", "ticket_note", "order_no", "captured_at"]
-FINAL = ("measured", "not measured (free ticket)")
+SEAT_NOTE = "not measured (seat-map event: a seat must be picked, the order is refused without one)"
+FINAL = ("measured", "not measured (free ticket)", SEAT_NOTE)
 is_done = lambda r: r.get("fee_status") in FINAL
 
 
@@ -86,7 +87,10 @@ def measure(auth, e):
         body, why = book_call(auth, e["slug"], t, qty)
         parsed, why2 = sf.parse_booking(body, t, qty) if body else (None, why)
         if parsed is None:
-            rows.append({**base_row(e, d, f"not measured ({why2})"), "ticket_name": t["name"], "ticket_price_each": t["price"]})
+            seated = bool(d.get("seating_enabled") or d.get("enable_seat"))
+            rows.append({**base_row(e, d, SEAT_NOTE if seated else f"not measured ({why2})"), "ticket_name": t["name"], "ticket_price_each": t["price"]})
+            if seated:
+                break                                           # every tier of a seat-map event needs a seat: do not retry the other tier
             continue
         sub = parsed["sub_total"] - parsed["ticket_gst"]
         note = (t["note"] + " | " + parsed["note"]).strip(" |")

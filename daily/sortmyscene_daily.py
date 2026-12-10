@@ -103,10 +103,13 @@ def measure(auth, e):
             rows.append({**base_row(e, f"not measured ({why2})"), "ticket_name": t["name"], "ticket_type": t["type"], "ticket_price_each": t["price"]})
             continue
         pct = round(100 * parsed["fee"] / parsed["sales"], 2) if parsed["sales"] else ""
+        note = t["note"]
+        if abs(parsed["sales"] - t["price"]) > 1:        # e.g. a Table / advance booking: the order (and the fee) is on the advance, not the listed price
+            note = (note + f" | order is for {parsed['sales']:.0f} vs listed {t['price']:.0f} (table / advance booking: the fee is on the order amount)").strip(" |")
         rows.append({**base_row(e, "measured"), "ticket_name": t["name"], "ticket_type": t["type"], "quantity": 1, "ticket_price_each": t["price"],
                      "ticket_total": parsed["sales"], "booking_fee": parsed["fee"], "booking_fee_base": parsed["base"], "booking_fee_gst": parsed["gst"],
                      "discount": parsed["discount"], "total_payable": parsed["amount"], "pay_at_venue": parsed["offline"], "fee_pct_of_ticket": pct,
-                     "fee_setting_pct": fee_pct, "ticket_note": t["note"], "order_id": parsed["order_id"],
+                     "fee_setting_pct": fee_pct, "ticket_note": note, "order_id": parsed["order_id"],
                      "captured_at": datetime.now(timezone.utc).isoformat(timespec="seconds")})
     return rows
 
