@@ -163,16 +163,18 @@ def build_tables(raw):
         live_slots = [s for s in sl if s.get("status") != "cancelled"]
 
         def started(s):
-            return parse_dt(s["startDate"]) <= now
+            d = parse_dt(s.get("startDate"))             # a slot without dates is treated as not started
+            return bool(d) and d <= now
 
         def ended(s):
-            return parse_dt(s["endDate"]) < now
+            d = parse_dt(s.get("endDate"))
+            return bool(d) and d < now
 
         if any(started(s) and not ended(s) for s in live_slots):
             state = "Live now"
         else:
             state = "Upcoming"
-        future = sorted((s for s in live_slots if not started(s)), key=lambda s: s["startDate"])
+        future = sorted((s for s in live_slots if not started(s) and s.get("startDate")), key=lambda s: s["startDate"])
         nxt = future[0] if future else None
 
         tiers = [{"ticketName": e.get("ticketName"), "ticketDescription": e.get("ticketDescription"),
@@ -183,9 +185,9 @@ def build_tables(raw):
         ref = {"Event ID": eid, "Event Name": ename, "Event URL": url}
 
         for i, s in enumerate(sl, 1):
-            slots.append({**ref, "Slot #": i, "Start (IST)": to_ist(s["startDate"]),
-                          "End (IST)": to_ist(s["endDate"]), "Start (UTC)": s["startDate"],
-                          "End (UTC)": s["endDate"], "Status": s.get("status")})
+            slots.append({**ref, "Slot #": i, "Start (IST)": to_ist(s.get("startDate")),
+                          "End (IST)": to_ist(s.get("endDate")), "Start (UTC)": s.get("startDate"),
+                          "End (UTC)": s.get("endDate"), "Status": s.get("status")})
         for i, t in enumerate(tiers, 1):
             tickets.append({**ref, "Tier #": i, "Ticket Name": t.get("ticketName"),
                             "Description": clip(t.get("ticketDescription") or ""),

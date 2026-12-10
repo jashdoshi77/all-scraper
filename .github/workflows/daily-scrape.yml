@@ -1,0 +1,61 @@
+name: Daily scrape (all platforms except BMS)
+
+on:
+  schedule:
+    - cron: "30 20 * * *"        # 20:30 UTC = 02:00 IST, so every run starts and finishes the same IST day
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scrape
+  cancel-in-progress: false
+
+env:
+  CI: "true"
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  thumpn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Install Google Chrome + Xvfb
+        run: |
+          wget -q https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+          sudo apt-get update && sudo apt-get install -y ./google-chrome-stable_current_amd64.deb xvfb
+      - name: thumpN - discover every event, measure fees for the new ones, append to the master
+        env:
+          THUMPN_COOKIES: ${{ secrets.THUMPN_COOKIES }}
+          THUMPN_HOURS: "5"
+        run: xvfb-run --auto-servernum python -u daily/thumpn_daily.py
+      - name: Commit the master back
+        if: always()
+        run: |
+          git config user.name "daily-scrape-bot"; git config user.email "actions@users.noreply.github.com"
+          git add thumpn/thumpn_master.csv thumpn/thumpn_events_scope.csv
+          git diff --cached --quiet || git commit -m "thumpn daily: $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
+
+  offlyn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - name: Offlyn - list every event, add the new ones to the master
+        run: python -u daily/offlyn_daily.py
+      - name: Commit the master back
+        if: always()
+        run: |
+          git config user.name "daily-scrape-bot"; git config user.email "actions@users.noreply.github.com"
+          git add offlyn/offlyn_master.csv
+          git diff --cached --quiet || git commit -m "offlyn daily: $(TZ=Asia/Kolkata date +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done

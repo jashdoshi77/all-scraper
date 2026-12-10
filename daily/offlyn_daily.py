@@ -1,0 +1,67 @@
+"""Offlyn daily job: list every live/upcoming event (global feed + every city feed), fetch the detail of the ones not yet in
+offlyn/offlyn_master.csv, append one row per event x ticket tier (with scrape_date).
+
+Offlyn's public API publishes no booking/convenience fee (it appears only at checkout, behind a login), so the fee columns are
+marked 'not captured' for now - see fee_status."""
+import datetime as dt
+import os
+import sys
+import time
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "offlyn"))
+sys.path.insert(0, os.path.join(ROOT, "daily"))
+import master  # noqa: E402
+import scrape_offlyn as so  # noqa: E402
+
+MASTER = os.path.join(ROOT, "offlyn", "offlyn_master.csv")
+COLS = ["scrape_date", "event_id", "short_id", "event_name", "event_url", "live_or_upcoming", "event_status", "app_city", "venue_city", "venue_address",
+        "start_ist", "end_ist", "n_slots", "category_tags", "host_name", "host_instagram", "host_rating", "free_event", "tier_no", "ticket_name",
+        "ticket_description", "price_inr", "capacity", "fee_status", "booking_fee", "total_payable"]
+
+
+def main():
+    t0 = time.time()
+    cities, listing = so.collect_listing()
+    have = {r["event_id"] for r in master.read(MASTER)}
+    new = [e for e in listing if e["_id"] not in have]
+    print(f"\nOfflyn today: {len(listing)} events | already in master: {len(listing) - len(new)} | to add: {len(new)}")
+    details = []
+    for i, e in enumerate(new, 1):
+        details.append(so.fetch_detail(e))
+        time.sleep(0.7)                                     # gentle: one detail request at a time
+        if i % 25 == 0:
+            print(f"  details {i}/{len(new)}")
+    rows = []
+    if details:
+        raw = {"scraped_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "events": details}
+        events, tickets = [], []
+        for d in details:                                   # one event at a time: a malformed one must not cost the others
+            try:
+                ev1, _, tk1, _, _, _ = so.build_tables({**raw, "events": [d]})
+                events += ev1
+                tickets += tk1
+            except Exception as ex:
+                print(f"  could not parse {d.get('_id')} ({type(ex).__name__}: {ex}) - will retry tomorrow")
+        ev = {x["Event ID"]: x for x in events}
+        for t in tickets:
+            x = ev[t["Event ID"]]
+            rows.append({"event_id": x["Event ID"], "short_id": x["Short ID"], "event_name": x["Event Name"], "event_url": x["Event URL"],
+                         "live_or_upcoming": x["Live / Upcoming"], "event_status": x["Event Status"], "app_city": x["App City"],
+                         "venue_city": x["Venue City"], "venue_address": x["Venue / Address"], "start_ist": x["Start (IST)"], "end_ist": x["End (IST)"],
+                         "n_slots": x["# Slots"], "category_tags": x["Category Tags"], "host_name": x["Host Name"], "host_instagram": x["Host Instagram"],
+                         "host_rating": x["Host Rating"], "free_event": x["Free Event"], "tier_no": t["Tier #"], "ticket_name": t["Ticket Name"],
+                         "ticket_description": (t["Description"] or "")[:300], "price_inr": t["Price (INR)"], "capacity": t["Capacity"],
+                         "fee_status": "not captured (Offlyn publishes no fee before checkout)", "booking_fee": "", "total_payable": ""})
+        seen = {r["event_id"] for r in rows}
+        for e in details:                                   # an event whose detail failed still gets a row, so it is retried tomorrow
+            if e["_id"] not in seen:
+                rows.append({"event_id": e["_id"], "event_name": e.get("name", ""), "fee_status": "detail fetch failed"})
+    add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, rows, "event_id", lambda r: r.get("fee_status") != "detail fetch failed")
+    all_rows = master.read(MASTER)
+    print(f"master updated: +{add} rows | {n_new} new events, {n_retry} retried | master now {len(all_rows)} rows, "
+          f"{len({r['event_id'] for r in all_rows})} events | took {int(time.time() - t0)}s")
+
+
+if __name__ == "__main__":
+    main()

@@ -59,9 +59,13 @@ def beat(event=None):
         _beat["event"] = event
 
 
+PACE_SCALE = float(os.environ.get("THUMPN_PACE_SCALE", "1"))        # >1 = gentler (the daily cloud job uses 2)
+DEADLINE = float(os.environ.get("THUMPN_DEADLINE_EPOCH", "0"))      # stop starting new events after this time (0 = never)
+
+
 def pace(a=1.0, b=2.5):
     beat()
-    time.sleep(random.uniform(a, b))
+    time.sleep(random.uniform(a, b) * PACE_SCALE)
     beat()
 
 
@@ -500,6 +504,9 @@ def main():
         def run_list(items, label):
             consecutive = 0
             for i, ev in enumerate(items, 1):
+                if DEADLINE and time.time() > DEADLINE:
+                    print(f"\n-- deadline reached: {len(items) - i + 1} event(s) left unmeasured; tomorrow's run picks them up --")
+                    return True
                 print(f"[{label} {i}/{len(items)}] {ev['city']} / {ev['tag'] or 'no tag'} / {ev['name'][:60]} ({ev['event_id']})")
                 beat(ev["event_id"])
                 try:
