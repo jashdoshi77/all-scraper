@@ -27,3 +27,4 @@ thumpn_profile/
 *.log
 .DS_Store
 thumpn/discovery.log
+offlyn/offlyn_profile/

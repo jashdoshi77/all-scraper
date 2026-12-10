@@ -1,8 +1,10 @@
 """Offlyn daily job: list every live/upcoming event (global feed + every city feed), fetch the detail of the ones not yet in
 offlyn/offlyn_master.csv, append one row per event x ticket tier (with scrape_date).
 
-Offlyn's public API publishes no booking/convenience fee (it appears only at checkout, behind a login), so the fee columns are
-marked 'not captured' for now - see fee_status."""
+Offlyn's public API publishes no fee, but its checkout page (offlyn.life/e/<id>/signup) computes it with a fixed formula in the site's own
+JavaScript: platform fee = 5% of the ticket price, GST = 18% of that fee (so 5.9% in all), total = price + fee + GST. This was verified against the
+live checkout page (Rs1,500 -> Rs75 + Rs13.50; Rs3,999 -> Rs199.95 + Rs35.99), so the fee columns are computed with the same formula and marked
+accordingly in fee_status. Free tickets have no fee. (Offlyn has no per-event fee setting in its API.)"""
 import datetime as dt
 import os
 import sys
@@ -15,13 +17,43 @@ import master  # noqa: E402
 import scrape_offlyn as so  # noqa: E402
 
 MASTER = os.path.join(ROOT, "offlyn", "offlyn_master.csv")
+FEE_NOTE = "computed (Offlyn checkout formula: 5% platform fee + 18% GST on it)"
+FREE_NOTE = "no fee (free ticket)"
+
+
+def fee_fields(price):
+    """Offlyn's own checkout formula (same rounding): fee = 5% of the price, GST = 18% of the fee."""
+    try:
+        p = float(price)
+    except (TypeError, ValueError):
+        return {"fee_status": "not computed (no price)"}
+    if p <= 0:
+        return {"fee_status": FREE_NOTE, "platform_fee": 0, "gst_on_fee": 0, "booking_fee": 0, "fee_pct_of_ticket": 0, "total_payable": 0}
+    f = round(p * 0.05 + 1e-9, 2)
+    g = round(f * 0.18 + 1e-9, 2)
+    return {"fee_status": FEE_NOTE, "platform_fee": f, "gst_on_fee": g, "booking_fee": round(f + g, 2), "fee_pct_of_ticket": round(100 * (f + g) / p, 2),
+            "total_payable": round(p + f + g, 2)}
+
+
+def backfill():
+    """Rows written before the fee formula was added get their fee columns filled in."""
+    rows = master.read(MASTER)
+    n = 0
+    for r in rows:
+        if str(r.get("fee_status", "")).startswith("not captured"):
+            r.update(fee_fields(r.get("price_inr")))
+            n += 1
+    if n:
+        master.write(MASTER, COLS, rows)
+        print(f"backfilled the fee for {n} existing rows")
 COLS = ["scrape_date", "event_id", "short_id", "event_name", "event_url", "live_or_upcoming", "event_status", "app_city", "venue_city", "venue_address",
         "start_ist", "end_ist", "n_slots", "category_tags", "host_name", "host_instagram", "host_rating", "free_event", "tier_no", "ticket_name",
-        "ticket_description", "price_inr", "capacity", "fee_status", "booking_fee", "total_payable"]
+        "ticket_description", "price_inr", "capacity", "fee_status", "platform_fee", "gst_on_fee", "booking_fee", "fee_pct_of_ticket", "total_payable"]
 
 
 def main():
     t0 = time.time()
+    backfill()
     cities, listing = so.collect_listing()
     have = {r["event_id"] for r in master.read(MASTER)}
     new = [e for e in listing if e["_id"] not in have]
@@ -52,7 +84,7 @@ def main():
                          "n_slots": x["# Slots"], "category_tags": x["Category Tags"], "host_name": x["Host Name"], "host_instagram": x["Host Instagram"],
                          "host_rating": x["Host Rating"], "free_event": x["Free Event"], "tier_no": t["Tier #"], "ticket_name": t["Ticket Name"],
                          "ticket_description": (t["Description"] or "")[:300], "price_inr": t["Price (INR)"], "capacity": t["Capacity"],
-                         "fee_status": "not captured (Offlyn publishes no fee before checkout)", "booking_fee": "", "total_payable": ""})
+                         **fee_fields(t["Price (INR)"])})
         seen = {r["event_id"] for r in rows}
         for e in details:                                   # an event whose detail failed still gets a row, so it is retried tomorrow
             if e["_id"] not in seen:
