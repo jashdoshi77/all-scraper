@@ -1,0 +1,24 @@
+name: district-snapshot
+on:
+  schedule: [{cron: "30 20 * * *"}]   # 20:30 UTC, before SupplyGap's 22:00 UTC run
+  workflow_dispatch: {}
+permissions: {contents: write}
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r district_snapshot/requirements.txt
+      - run: python district_snapshot/snapshot.py
+        working-directory: district_snapshot
+        env: {OUT: ../district/district_master.csv}
+      - name: Commit CSV
+        run: |
+          git config user.name "district-snapshot-bot"
+          git config user.email "district-snapshot-bot@users.noreply.github.com"
+          git add district/district_master.csv
+          git diff --cached --quiet || git commit -m "district snapshot $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 7; done
