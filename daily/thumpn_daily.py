@@ -25,7 +25,7 @@ MASTER = os.path.join(TP, "thumpn_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "city", "state", "venue", "address", "organiser", "tag", "tags", "tag_source", "sources",
         "event_type", "n_shows", "event_start", "event_end", "price_label", "event_url", "image_url", "fee_status", "show_start", "ticket_name",
         "price_name", "quantity", "ticket_price_each", "ticket_subtotal", "ticket_tax", "booking_fee", "booking_fee_base",
-        "booking_fee_gst", "fee_pct_of_ticket", "discount", "total_payable", "fee_note", "cart_id", "captured_at"]
+        "booking_fee_gst", "fee_pct_of_ticket", "discount", "total_payable", "fee_note", "fee_flag", "cart_id", "captured_at"]
 # a row is FINAL (never re-measured) when the fee was measured, or the only tickets are free / need a minimum quantity
 FINAL = ("measured", "not measured (free ticket)", "not measured (ticket needs minimum quantity per order)")
 is_done = lambda r: r.get("fee_status") in FINAL
@@ -127,6 +127,7 @@ def main():
         print(f"master updated: +{add} rows | {n_new} new events, {n_retry} retried, {n_skip} already final")
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {e["event_id"]: e.get("image") for e in scope})
     print(f"flyer image added to {k} existing rows")
+    print(f"zero-fee rows flagged: {master.flag_zero_fee(MASTER, COLS, 'booking_fee', 'ticket_price_each')}")
     rows = master.read(MASTER)
     print(f"master now: {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")

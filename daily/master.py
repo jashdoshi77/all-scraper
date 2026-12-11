@@ -98,3 +98,18 @@ def parallel(items, fn, workers, deadline, chunk=None):
             part = items[s:s + chunk]
             for k, res in enumerate(ex.map(fn, part)):
                 yield s + k + 1, part[k], res
+
+
+def flag_zero_fee(path, cols, fee_col, price_col):
+    """Measured rows whose fee is 0 although the ticket is paid get fee_flag = 'zero fee' (so a reader does not mistake them for a miss)."""
+    rows = read(path)
+    n = 0
+    for r in rows:
+        try:
+            z = r.get("fee_status") == "measured" and float(r.get(price_col) or 0) > 0 and not float(r.get(fee_col) or 0)
+        except ValueError:
+            z = False
+        r["fee_flag"] = "zero fee (site charged no fee on this ticket)" if z else ""
+        n += z
+    write(path, cols, rows)
+    return n

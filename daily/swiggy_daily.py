@@ -23,7 +23,7 @@ import swiggy_scenes_events as ev_lib  # noqa: E402
 MASTER = os.path.join(ROOT, "swiggy", "swiggy_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "category", "city", "tags", "venue", "area", "address", "start_ist", "end_ist", "from_price", "cta",
         "event_url", "image_url", "fee_status", "ticket_name", "quantity", "ticket_price_each", "ticket_total", "booking_fee", "total_to_pay", "discount",
-        "fee_pct_of_ticket", "captured_at"]
+        "fee_pct_of_ticket", "fee_flag", "captured_at"]
 FINAL = ("measured", "not measured (free ticket)", "not measured (event over)")   # an ended event never comes back: no daily retry
 is_done = lambda r: r.get("fee_status") in FINAL
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
@@ -219,6 +219,7 @@ def main():
         print(f"-- deadline reached: {len(todo) - last} event(s) left for tomorrow --")
     master.merge(MASTER, COLS, batch, "event_id", is_done)
     backfill_images(float(os.environ.get("SW_IMG_MIN", "20")) * 60)
+    print(f"zero-fee rows flagged: {master.flag_zero_fee(MASTER, COLS, 'booking_fee', 'ticket_price_each')}")
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")

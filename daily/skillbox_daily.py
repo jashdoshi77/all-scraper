@@ -24,7 +24,7 @@ import skillbox_seats as ss  # noqa: E402
 MASTER = os.path.join(ROOT, "skillbox", "skillbox_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "tags", "event_start", "event_end", "event_url", "image_url", "fee_status",
         "ticket_name", "quantity", "ticket_price_each", "ticket_total", "ticket_gst", "handling_fee", "handling_fee_base", "handling_fee_gst",
-        "total_payable", "fee_pct_of_ticket", "ticket_note", "order_no", "captured_at"]
+        "total_payable", "fee_pct_of_ticket", "ticket_note", "fee_flag", "order_no", "captured_at"]
 SEAT_PENDING = "seat-map event (seat pass pending)"
 FINAL = ("measured", "not measured (free ticket)")
 is_done = lambda r: r.get("fee_status") in FINAL
@@ -201,6 +201,7 @@ def main():
     master.merge(MASTER, COLS, batch, "event_id", is_done)
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {str(e["EventId"]): master.first_url(e.get("image_path") or e.get("image_path_app")) for e in allev.values()})
     print(f"flyer image added to {k} existing rows")
+    print(f"zero-fee rows flagged: {master.flag_zero_fee(MASTER, COLS, 'handling_fee', 'ticket_price_each')}")
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")

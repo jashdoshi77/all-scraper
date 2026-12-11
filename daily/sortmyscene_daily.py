@@ -24,7 +24,7 @@ import sortmyscene_fees as sf  # noqa: E402
 MASTER = os.path.join(ROOT, "sortmyscene", "sortmyscene_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "tags", "event_start", "event_end", "event_url", "image_url", "price_label", "fee_status",
         "ticket_name", "ticket_type", "quantity", "ticket_price_each", "ticket_total", "booking_fee", "booking_fee_base", "booking_fee_gst",
-        "discount", "total_payable", "pay_at_venue", "fee_pct_of_ticket", "fee_setting_pct", "ticket_note", "order_id", "captured_at"]
+        "discount", "total_payable", "pay_at_venue", "fee_pct_of_ticket", "fee_setting_pct", "ticket_note", "fee_flag", "order_id", "captured_at"]
 FINAL = ("measured", "not measured (free ticket)", "not measured (pay at venue / offline payment)", "not measured (no tickets on SortMyScene)")
 is_done = lambda r: r.get("fee_status") in FINAL
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
@@ -159,6 +159,7 @@ def main():
     add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, batch, "event_id", is_done)
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {i: e.get("event_img") for i, e in allev.items()})
     print(f"flyer image added to {k} existing rows")
+    print(f"zero-fee rows flagged: {master.flag_zero_fee(MASTER, COLS, 'booking_fee', 'ticket_price_each')}")
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")
