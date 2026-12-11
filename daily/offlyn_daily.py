@@ -46,7 +46,7 @@ def backfill():
     if n:
         master.write(MASTER, COLS, rows)
         print(f"backfilled the fee for {n} existing rows")
-COLS = ["scrape_date", "event_id", "short_id", "event_name", "event_url", "live_or_upcoming", "event_status", "app_city", "venue_city", "venue_address",
+COLS = ["scrape_date", "event_id", "short_id", "event_name", "event_url", "image_url", "live_or_upcoming", "event_status", "app_city", "venue_city", "venue_address",
         "start_ist", "end_ist", "n_slots", "category_tags", "host_name", "host_instagram", "host_rating", "free_event", "tier_no", "ticket_name",
         "ticket_description", "price_inr", "capacity", "fee_status", "platform_fee", "gst_on_fee", "booking_fee", "fee_pct_of_ticket", "total_payable"]
 
@@ -64,6 +64,7 @@ def main():
         time.sleep(0.7)                                     # gentle: one detail request at a time
         if i % 25 == 0:
             print(f"  details {i}/{len(new)}")
+    covers = {e["_id"]: (e.get("coverImage") or "") for e in listing}
     rows = []
     if details:
         raw = {"scraped_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "events": details}
@@ -78,7 +79,7 @@ def main():
         ev = {x["Event ID"]: x for x in events}
         for t in tickets:
             x = ev[t["Event ID"]]
-            rows.append({"event_id": x["Event ID"], "short_id": x["Short ID"], "event_name": x["Event Name"], "event_url": x["Event URL"],
+            rows.append({"event_id": x["Event ID"], "short_id": x["Short ID"], "event_name": x["Event Name"], "event_url": x["Event URL"], "image_url": covers.get(x["Event ID"], ""),
                          "live_or_upcoming": x["Live / Upcoming"], "event_status": x["Event Status"], "app_city": x["App City"],
                          "venue_city": x["Venue City"], "venue_address": x["Venue / Address"], "start_ist": x["Start (IST)"], "end_ist": x["End (IST)"],
                          "n_slots": x["# Slots"], "category_tags": x["Category Tags"], "host_name": x["Host Name"], "host_instagram": x["Host Instagram"],
@@ -90,6 +91,8 @@ def main():
             if e["_id"] not in seen:
                 rows.append({"event_id": e["_id"], "event_name": e.get("name", ""), "fee_status": "detail fetch failed"})
     add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, rows, "event_id", lambda r: r.get("fee_status") != "detail fetch failed")
+    k = master.backfill_column(MASTER, COLS, "event_id", "image_url", covers)
+    print(f"flyer image added to {k} existing rows")
     all_rows = master.read(MASTER)
     print(f"master updated: +{add} rows | {n_new} new events, {n_retry} retried | master now {len(all_rows)} rows, "
           f"{len({r['event_id'] for r in all_rows})} events | took {int(time.time() - t0)}s")

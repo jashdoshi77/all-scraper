@@ -23,7 +23,7 @@ import thumpn_events as te  # noqa: E402
 
 MASTER = os.path.join(TP, "thumpn_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "city", "state", "venue", "address", "organiser", "tag", "tags", "tag_source", "sources",
-        "event_type", "n_shows", "event_start", "event_end", "price_label", "event_url", "fee_status", "show_start", "ticket_name",
+        "event_type", "n_shows", "event_start", "event_end", "price_label", "event_url", "image_url", "fee_status", "show_start", "ticket_name",
         "price_name", "quantity", "ticket_price_each", "ticket_subtotal", "ticket_tax", "booking_fee", "booking_fee_base",
         "booking_fee_gst", "fee_pct_of_ticket", "discount", "total_payable", "fee_note", "cart_id", "captured_at"]
 # a row is FINAL (never re-measured) when the fee was measured, or the only tickets are free / need a minimum quantity
@@ -68,7 +68,7 @@ def build_rows(scope_new, fees_rows, status):
         s = next((e for e in scope_new if e["event_id"] == f["event_id"]), {})
         have.add(f["event_id"])
         rows.append({**f, "address": s.get("address", ""), "tag_source": s.get("tag_source", ""), "sources": s.get("sources", ""),
-                     "n_shows": s.get("n_shows", ""), "price_label": s.get("price_label", ""),
+                     "n_shows": s.get("n_shows", ""), "price_label": s.get("price_label", ""), "image_url": s.get("image", ""),
                      "event_name": f["event_name"] or s.get("name", ""),
                      "fee_status": "measured" if f["booking_fee"] else "not measured (free ticket)"})
     for s in scope_new:
@@ -81,7 +81,7 @@ def build_rows(scope_new, fees_rows, status):
         rows.append({"event_id": s["event_id"], "event_name": s["name"], "city": s["city"], "state": s["state"], "venue": s["venue"], "address": s["address"],
                      "organiser": s["organiser"], "tag": s["tag"], "tags": s["tags"], "tag_source": s["tag_source"], "sources": s["sources"],
                      "event_type": s["event_type"], "n_shows": s["n_shows"], "event_start": s["start"], "event_end": s["end"],
-                     "price_label": s["price_label"], "event_url": s["url"], "fee_status": why})
+                     "price_label": s["price_label"], "event_url": s["url"], "image_url": s.get("image", ""), "fee_status": why})
     return rows
 
 
@@ -125,6 +125,8 @@ def main():
         st = json.load(open(os.path.join(TP, "thumpn_events_status.json"), encoding="utf-8")) if os.path.exists(os.path.join(TP, "thumpn_events_status.json")) else {}
         add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, build_rows(new, fees, st), "event_id", is_done)
         print(f"master updated: +{add} rows | {n_new} new events, {n_retry} retried, {n_skip} already final")
+    k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {e["event_id"]: e.get("image") for e in scope})
+    print(f"flyer image added to {k} existing rows")
     rows = master.read(MASTER)
     print(f"master now: {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")

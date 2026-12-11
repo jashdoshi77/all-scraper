@@ -59,3 +59,26 @@ def merge(path, cols, new_rows, key_col, is_done, date=None):
             add.append({**r, "scrape_date": date})
     write(path, cols, kept + add)
     return len(add), len(take) - len(retried), len(retried), skipped
+
+
+def first_url(v):
+    """The first http(s) URL inside a value that may be a string, a list or a list of dicts (as some APIs return images)."""
+    import re
+    m = re.search(r"https?://[^\s'\"\]\[,}{]+", str(v or ""))
+    return m.group(0) if m else ""
+
+
+def backfill_column(path, cols, key_col, col, mapping):
+    """Fill the blank `col` of existing rows from {key: value}, and rewrite the file with the current column list (so a newly
+    added column appears in old files). Never overwrites a value that is already there. Returns the number of cells filled."""
+    rows = read(path)
+    if not rows:
+        return 0
+    n = 0
+    for r in rows:
+        v = mapping.get(r.get(key_col))
+        if v and not r.get(col):
+            r[col] = v
+            n += 1
+    write(path, cols, rows)
+    return n

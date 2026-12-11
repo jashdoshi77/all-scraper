@@ -22,7 +22,7 @@ import skillbox_fees as sf  # noqa: E402
 import skillbox_seats as ss  # noqa: E402
 
 MASTER = os.path.join(ROOT, "skillbox", "skillbox_master.csv")
-COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "tags", "event_start", "event_end", "event_url", "fee_status",
+COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "tags", "event_start", "event_end", "event_url", "image_url", "fee_status",
         "ticket_name", "quantity", "ticket_price_each", "ticket_total", "ticket_gst", "handling_fee", "handling_fee_base", "handling_fee_gst",
         "total_payable", "fee_pct_of_ticket", "ticket_note", "order_no", "captured_at"]
 SEAT_PENDING = "seat-map event (seat pass pending)"
@@ -61,7 +61,8 @@ def base_row(e, d, status):
             "venue": (d or {}).get("venue_name") or e.get("venue_name"), "address": (d or {}).get("venue_address") or e.get("venue_address"),
             "tags": " | ".join([e.get("category") or ""] + [s.get("name") for s in (e.get("subcategories") or []) if s.get("name")]),
             "event_start": (d or {}).get("date_from") or "", "event_end": (d or {}).get("date_to") or "",
-            "event_url": f"https://www.skillboxes.com/events/{e['slug']}", "fee_status": status}
+            "event_url": f"https://www.skillboxes.com/events/{e['slug']}", "image_url": master.first_url(e.get("image_path") or e.get("image_path_app")),
+            "fee_status": status}
 
 
 def measure(auth, e):
@@ -195,6 +196,8 @@ def main():
         done_ids = {r["event_id"] for r in got}
         batch = [r for r in batch if r["event_id"] not in done_ids] + got
     master.merge(MASTER, COLS, batch, "event_id", is_done)
+    k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {str(e["EventId"]): master.first_url(e.get("image_path") or e.get("image_path_app")) for e in allev.values()})
+    print(f"flyer image added to {k} existing rows")
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")

@@ -22,7 +22,7 @@ import swiggy_scenes_events as ev_lib  # noqa: E402
 
 MASTER = os.path.join(ROOT, "swiggy", "swiggy_master.csv")
 COLS = ["scrape_date", "event_id", "event_name", "category", "city", "tags", "venue", "area", "address", "start_ist", "end_ist", "from_price", "cta",
-        "event_url", "fee_status", "ticket_name", "quantity", "ticket_price_each", "ticket_total", "booking_fee", "total_to_pay", "discount",
+        "event_url", "image_url", "fee_status", "ticket_name", "quantity", "ticket_price_each", "ticket_total", "booking_fee", "total_to_pay", "discount",
         "fee_pct_of_ticket", "captured_at"]
 FINAL = ("measured", "not measured (free ticket)", "not measured (event over)")   # an ended event never comes back: no daily retry
 is_done = lambda r: r.get("fee_status") in FINAL
@@ -86,7 +86,7 @@ def cart_bill(venue, show_id, ticket_id, H):
 def base_row(ev, status, url):
     return {"event_id": ev.get("event_id"), "event_name": ev.get("name"), "category": ev.get("category"), "city": ev.get("city"), "tags": ev.get("tags"),
             "venue": ev.get("venue"), "area": ev.get("area"), "address": ev.get("address"), "start_ist": ev.get("start_ist"), "end_ist": ev.get("end_ist"),
-            "from_price": ev.get("from_price"), "cta": ev.get("cta"), "event_url": url, "fee_status": status}
+            "from_price": ev.get("from_price"), "cta": ev.get("cta"), "event_url": url, "image_url": ev.get("image") or "", "fee_status": status}
 
 
 def measure(url, category, city, eid, H):
@@ -139,8 +139,35 @@ def measure(url, category, city, eid, H):
     return rows
 
 
+def backfill_images(budget_s):
+    """Rows measured before the image column existed: read each event page's flyer (hero_image_url), within a time budget."""
+    t_end = time.time() + budget_s
+    rows = master.read(MASTER)
+    todo = {}
+    for r in rows:
+        if r.get("event_id") and r.get("event_url") and not r.get("image_url"):
+            todo.setdefault(r["event_id"], r["event_url"])
+    got, tried = {}, 0
+    for eid, url in todo.items():
+        if time.time() > t_end:
+            break
+        tried += 1
+        try:
+            status, raw = ev_lib.http_get(url)
+            if status == 200:
+                img = ev_lib.parse_event_page(raw.decode("utf-8", "replace"), url, "", "", eid).get("image")
+                if img:
+                    got[eid] = img
+        except Exception:
+            pass
+        time.sleep(random.uniform(0.8, 1.5))
+    n = master.backfill_column(MASTER, COLS, "event_id", "image_url", got)
+    print(f"flyer images: {len(todo)} events lacked one, tried {tried}, filled {n} rows (rest tomorrow)", flush=True)
+
+
 def main():
     t0 = time.time()
+    backfill_images(float(os.environ.get("SW_IMG_MIN", "40")) * 60)
     ck = {c["name"]: c["value"] for c in json.loads(os.environ["SWIGGY_AUTH"])}
     H = make_headers(ck)
     entries = []

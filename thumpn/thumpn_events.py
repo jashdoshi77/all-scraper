@@ -116,15 +116,17 @@ def discover(pg, log=print):
     import re
     found = {}
 
-    def add(eid, slug, name, src, city=""):
+    def add(eid, slug, name, src, city="", image=""):
         eid = eid if str(eid).startswith("evt-") else "evt-" + str(eid)
         code = eid[4:]
         e = found.get(eid)
         if e is None:
             e = found[eid] = {"id": eid, "external_id": code, "slug": slug or "", "name": name or "",
-                              "url": f"https://thumpn.com/event/{code}/{slug}" if slug else "", "sources": {src}, "city": city}
+                              "url": f"https://thumpn.com/event/{code}/{slug}" if slug else "", "sources": {src}, "city": city, "image": image or ""}
             return True
         e["sources"].add(src)
+        if image and not e.get("image"):
+            e["image"] = image
         if slug and not e["slug"]:
             e["slug"], e["url"] = slug, f"https://thumpn.com/event/{code}/{slug}"
         return False
@@ -133,7 +135,7 @@ def discover(pg, log=print):
     if st != 200:
         raise RuntimeError(f"landing list failed: {st} {str(land)[:100]}")
     for e in land:
-        add(e["id"], e.get("slug"), e.get("name"), "landing")
+        add(e["id"], e.get("slug"), e.get("name"), "landing", image=((e.get("cover_image_urls") or [""])[0]))
         found[e["id"]]["sources"].add("landing")
         found[e["id"]]["url"] = e.get("url") or found[e["id"]]["url"]
     log(f"landing list: {len(land)} events")
@@ -157,7 +159,7 @@ def discover(pg, log=print):
             return 0
         new = 0
         for it in j.get("items") or []:
-            if add(it.get("external_id"), it.get("slug"), it.get("title"), "search", it.get("city") or ""):
+            if add(it.get("external_id"), it.get("slug"), it.get("title"), "search", it.get("city") or "", image=it.get("image_url") or ""):
                 new += 1
                 for w in re.findall(r"[a-z0-9]{3,}", (it.get("title") or "").lower()):
                     if w not in words:
@@ -204,7 +206,7 @@ def discover(pg, log=print):
                 if not k:
                     continue
                 tagmap.setdefault(k, e)
-                if add(k, e.get("slug"), e.get("title"), "similar", e.get("city") or ""):
+                if add(k, e.get("slug"), e.get("title"), "similar", e.get("city") or "", image=e.get("image_url") or ((e.get("cover_image_urls") or [""])[0])):
                     q.append(k)
         time.sleep(0.1)
     log(f"after similar walk: {len(found)} events; tags known for {sum(1 for k in found if k in tagmap)}")
@@ -239,7 +241,7 @@ def build_scope(pg, log=print, now=None):
             "event_type": ev.get("event_type") or "", "status": ev.get("status") or "", "n_shows": len(shows),
             "start": start.isoformat(timespec="minutes") if start else "", "end": end.isoformat(timespec="minutes") if end else "",
             "tags": " | ".join(tg.get("tags") or []), "tag": (tg.get("tags") or [""])[0], "tag_source": "similar-events feed" if tg else "none on thumpN",
-            "price_label": tg.get("price_label") or "", "sources": " | ".join(sorted(found[eid]["sources"])),
+            "price_label": tg.get("price_label") or "", "image": found[eid].get("image") or "", "sources": " | ".join(sorted(found[eid]["sources"])),
         })
         time.sleep(0.1)
         if i % 50 == 0:
@@ -250,7 +252,7 @@ def build_scope(pg, log=print, now=None):
 
 
 COLS = ["event_id", "name", "city", "state", "venue", "organiser", "tag", "tags", "tag_source", "event_type", "status", "n_shows",
-        "start", "end", "price_label", "sources", "address", "url"]
+        "start", "end", "price_label", "sources", "address", "url", "image"]
 
 
 def write_scope_csv(scope):

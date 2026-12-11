@@ -22,7 +22,7 @@ import sortmyscene_events as sm  # noqa: E402
 import sortmyscene_fees as sf  # noqa: E402
 
 MASTER = os.path.join(ROOT, "sortmyscene", "sortmyscene_master.csv")
-COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "tags", "event_start", "event_end", "event_url", "price_label", "fee_status",
+COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "tags", "event_start", "event_end", "event_url", "image_url", "price_label", "fee_status",
         "ticket_name", "ticket_type", "quantity", "ticket_price_each", "ticket_total", "booking_fee", "booking_fee_base", "booking_fee_gst",
         "discount", "total_payable", "pay_at_venue", "fee_pct_of_ticket", "fee_setting_pct", "ticket_note", "order_id", "captured_at"]
 FINAL = ("measured", "not measured (free ticket)", "not measured (pay at venue / offline payment)", "not measured (no tickets on SortMyScene)")
@@ -72,7 +72,7 @@ def base_row(e, status):
     return {"event_id": e["_id"], "event_name": e.get("event_name"), "city": e.get("location"), "venue": e.get("club"),
             "tags": " | ".join(sm.tags_of(e)), "event_start": (sm.ms_to_dt(e.get("rawStartTime")) or "") and sm.ms_to_dt(e.get("rawStartTime")).isoformat(timespec="minutes"),
             "event_end": (sm.ms_to_dt(e.get("rawEndTime")) or "") and sm.ms_to_dt(e.get("rawEndTime")).isoformat(timespec="minutes"),
-            "event_url": f"{sm.BASE}/event/{e.get('event_url')}", "price_label": e.get("priceLabel"), "fee_status": status}
+            "event_url": f"{sm.BASE}/event/{e.get('event_url')}", "image_url": e.get("event_img") or "", "price_label": e.get("priceLabel"), "fee_status": status}
 
 
 def measure(auth, e):
@@ -154,6 +154,8 @@ def main():
             master.merge(MASTER, COLS, batch, "event_id", is_done)
         sys.exit(3)
     add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, batch, "event_id", is_done)
+    k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {i: e.get("event_img") for i, e in allev.items()})
+    print(f"flyer image added to {k} existing rows")
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")
