@@ -160,23 +160,24 @@ def main():
     if os.environ.get("SB_LIMIT"):
         todo = todo[:int(os.environ["SB_LIMIT"])]
     print(f"\nSkillbox today: {len(allev)} upcoming events | already final in master: {len(allev) - len([e for e in allev.values() if str(e['EventId']) not in done])} | to measure: {len(todo)}", flush=True)
-    deadline = t0 + float(os.environ.get("SB_HOURS", "5")) * 3600
+    deadline = t0 + float(os.environ.get("SB_HOURS", "2")) * 3600
     batch = []
+
+    def work(e):
+        try:
+            return measure(auth, e)
+        except SessionExpired:
+            raise
+        except Exception as ex:
+            return [base_row(e, {}, f"not measured (error: {type(ex).__name__})")]
+    last = 0
     try:
-        for i, e in enumerate(todo, 1):
-            if time.time() > deadline:
-                print(f"-- deadline reached: {len(todo) - i + 1} event(s) left for tomorrow --")
-                break
-            try:
-                rows = measure(auth, e)
-            except SessionExpired:
-                raise
-            except Exception as ex:
-                rows = [base_row(e, {}, f"not measured (error: {type(ex).__name__})")]
+        for i, e, rows in master.parallel(todo, work, int(os.environ.get("WORKERS", "4")), deadline):
+            last = i
             batch += rows
             print(f"[{i}/{len(todo)}] {e.get('city_name')} / {str(e.get('event_display_name'))[:50]} -> " + ", ".join(
                 (f"fee {r['handling_fee']} ({r['fee_pct_of_ticket']}%)" if r["fee_status"] == "measured" else r["fee_status"]) for r in rows), flush=True)
-            if i % 20 == 0:
+            if i % 20 < 4 and len(batch) >= 20:
                 master.merge(MASTER, COLS, batch, "event_id", is_done)
                 batch = []
     except SessionExpired as ex:
@@ -184,12 +185,14 @@ def main():
         if batch:
             master.merge(MASTER, COLS, batch, "event_id", is_done)
         sys.exit(3)
+    if last < len(todo):
+        print(f"-- deadline reached: {len(todo) - last} event(s) left for tomorrow --")
     seat_ids = {r["event_id"] for r in batch if r.get("fee_status") == SEAT_PENDING}
     if seat_ids:                                                # seat-map events: second pass, after everything else is done
         seat_events = [e for e in todo if str(e["EventId"]) in seat_ids]
         print(f"\nSeat pass: {len(seat_events)} seat-map event(s)", flush=True)
         try:
-            got = seat_pass(auth, seat_events, t0 + float(os.environ.get("SB_HOURS", "5")) * 3600 + 1800)
+            got = seat_pass(auth, seat_events, t0 + float(os.environ.get("SB_HOURS", "2")) * 3600 + 1800)
         except Exception as ex:
             print(f"seat pass failed: {type(ex).__name__}: {str(ex)[:150]}")
             got = []

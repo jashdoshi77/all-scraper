@@ -82,3 +82,19 @@ def backfill_column(path, cols, key_col, col, mapping):
             n += 1
     write(path, cols, rows)
     return n
+
+
+def parallel(items, fn, workers, deadline, chunk=None):
+    """Run fn(item) on a few threads at once (each call keeps its own pacing, so the request rate is `workers` times one
+    connection's - keep it small). Yields (position, item, result) in order. Stops taking new work after `deadline`
+    (checked every `chunk` items); an exception raised by fn is re-raised here. Used so a daily run ends in minutes."""
+    import time
+    from concurrent.futures import ThreadPoolExecutor
+    chunk = chunk or max(workers * 4, 8)
+    with ThreadPoolExecutor(workers) as ex:
+        for s in range(0, len(items), chunk):
+            if time.time() > deadline:
+                return
+            part = items[s:s + chunk]
+            for k, res in enumerate(ex.map(fn, part)):
+                yield s + k + 1, part[k], res

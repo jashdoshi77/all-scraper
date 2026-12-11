@@ -129,23 +129,24 @@ def main():
     if os.environ.get("SMS_LIMIT"):
         todo = todo[:int(os.environ["SMS_LIMIT"])]
     print(f"\nSortMyScene today: {len(live)} upcoming events | already final in master: {len(live) - len([e for e in live if e['_id'] not in done])} | to measure: {len(todo)}", flush=True)
-    deadline = t0 + float(os.environ.get("SMS_HOURS", "5")) * 3600
+    deadline = t0 + float(os.environ.get("SMS_HOURS", "2")) * 3600
     batch = []
+
+    def work(e):
+        try:
+            return measure(auth, e)
+        except SessionExpired:
+            raise
+        except Exception as ex:
+            return [base_row(e, f"not measured (error: {type(ex).__name__})")]
+    last = 0
     try:
-        for i, e in enumerate(todo, 1):
-            if time.time() > deadline:
-                print(f"-- deadline reached: {len(todo) - i + 1} event(s) left for tomorrow --")
-                break
-            try:
-                rows = measure(auth, e)
-            except SessionExpired:
-                raise
-            except Exception as ex:
-                rows = [base_row(e, f"not measured (error: {type(ex).__name__})")]
+        for i, e, rows in master.parallel(todo, work, int(os.environ.get("WORKERS", "4")), deadline):
+            last = i
             batch += rows
             print(f"[{i}/{len(todo)}] {e.get('location')} / {e.get('event_name')[:50]} -> " + ", ".join(
                 (f"fee {r['booking_fee']} ({r['fee_pct_of_ticket']}%)" if r["fee_status"] == "measured" else r["fee_status"]) for r in rows), flush=True)
-            if i % 20 == 0:                                         # save as we go: a crash loses at most 20 events
+            if i % 20 < 4 and len(batch) >= 20:                      # save as we go: a crash loses at most ~25 events
                 master.merge(MASTER, COLS, batch, "event_id", is_done)
                 batch = []
     except SessionExpired as ex:
@@ -153,6 +154,8 @@ def main():
         if batch:
             master.merge(MASTER, COLS, batch, "event_id", is_done)
         sys.exit(3)
+    if last < len(todo):
+        print(f"-- deadline reached: {len(todo) - last} event(s) left for tomorrow --")
     add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, batch, "event_id", is_done)
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {i: e.get("event_img") for i, e in allev.items()})
     print(f"flyer image added to {k} existing rows")

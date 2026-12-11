@@ -148,26 +148,28 @@ def backfill_images(budget_s):
         if r.get("event_id") and r.get("event_url") and not r.get("image_url"):
             todo.setdefault(r["event_id"], r["event_url"])
     got, tried = {}, 0
-    for eid, url in todo.items():
-        if time.time() > t_end:
-            break
-        tried += 1
+
+    def grab(t):
+        eid, url = t
         try:
             status, raw = ev_lib.http_get(url)
+            time.sleep(random.uniform(0.5, 1.0))
             if status == 200:
-                img = ev_lib.parse_event_page(raw.decode("utf-8", "replace"), url, "", "", eid).get("image")
-                if img:
-                    got[eid] = img
+                return ev_lib.parse_event_page(raw.decode("utf-8", "replace"), url, "", "", eid).get("image") or ""
         except Exception:
             pass
-        time.sleep(random.uniform(0.8, 1.5))
+        return ""
+    for _, (eid, url), img in master.parallel(list(todo.items()), grab, 4, t_end):
+        tried += 1
+        if img:
+            got[eid] = img
     n = master.backfill_column(MASTER, COLS, "event_id", "image_url", got)
     print(f"flyer images: {len(todo)} events lacked one, tried {tried}, filled {n} rows (rest tomorrow)", flush=True)
 
 
 def main():
     t0 = time.time()
-    backfill_images(float(os.environ.get("SW_IMG_MIN", "40")) * 60)
+    backfill_images(float(os.environ.get("SW_IMG_MIN", "20")) * 60)
     ck = {c["name"]: c["value"] for c in json.loads(os.environ["SWIGGY_AUTH"])}
     H = make_headers(ck)
     entries = []
@@ -180,23 +182,25 @@ def main():
     if os.environ.get("SW_LIMIT"):
         todo = todo[:int(os.environ["SW_LIMIT"])]
     print(f"\nSwiggy Scenes today: {len(entries)} events in the sitemap | already final in master: {len(entries) - len([e for e in entries if e[3] not in done])} | to measure: {len(todo)}", flush=True)
-    deadline = t0 + float(os.environ.get("SW_HOURS", "5")) * 3600
+    deadline = t0 + float(os.environ.get("SW_HOURS", "2")) * 3600
     batch = []
+
+    def work(t):
+        url, cat, city, eid = t
+        try:
+            return measure(url, cat, city, eid, H)
+        except SessionExpired:
+            raise
+        except Exception as ex:
+            return [{"event_id": eid, "category": cat, "city": city, "event_url": url, "fee_status": f"not measured (error: {type(ex).__name__})"}]
+    last = 0
     try:
-        for i, (url, cat, city, eid) in enumerate(todo, 1):
-            if time.time() > deadline:
-                print(f"-- deadline reached: {len(todo) - i + 1} event(s) left for tomorrow --")
-                break
-            try:
-                rows = measure(url, cat, city, eid, H)
-            except SessionExpired:
-                raise
-            except Exception as ex:
-                rows = [{"event_id": eid, "category": cat, "city": city, "event_url": url, "fee_status": f"not measured (error: {type(ex).__name__})"}]
+        for i, (url, cat, city, eid), rows in master.parallel(todo, work, int(os.environ.get("WORKERS", "4")), deadline):
+            last = i
             batch += rows
             print(f"[{i}/{len(todo)}] {city} / {cat} / {url.split('/')[-3][:40]} -> " + ", ".join(
                 (f"fee {r['booking_fee']} ({r['fee_pct_of_ticket']}%)" if r["fee_status"] == "measured" else r["fee_status"]) for r in rows), flush=True)
-            if i % 20 == 0:
+            if i % 20 < 4 and len(batch) >= 20:
                 master.merge(MASTER, COLS, batch, "event_id", is_done)
                 batch = []
     except SessionExpired as ex:
@@ -204,6 +208,8 @@ def main():
         if batch:
             master.merge(MASTER, COLS, batch, "event_id", is_done)
         sys.exit(3)
+    if last < len(todo):
+        print(f"-- deadline reached: {len(todo) - last} event(s) left for tomorrow --")
     master.merge(MASTER, COLS, batch, "event_id", is_done)
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
