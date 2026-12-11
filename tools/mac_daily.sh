@@ -10,7 +10,11 @@ PY=.venv/bin/python
 caffeinate -i -w $$ &
 for i in 1 2 3 4 5 6; do curl -s -m 5 -o /dev/null https://www.google.com && break; sleep 20; done   # wait for wifi after a wake
 $PY daily/district_daily.py || echo "district job exited with an error"
-[ -f daily/bms_daily.py ] && { $PY daily/bms_daily.py || echo "bms job exited with an error"; }
+# BMS: Monday-Friday only, with a hidden Google Chrome (never takes focus, closed again afterwards)
+if [ "$(date +%u)" -le 5 ]; then
+  bash bms/launch_bms_chrome.sh && { $PY daily/bms_daily.py || echo "bms job exited with an error"; }
+  pkill -f "user-data-dir=$PWD/bms/automation_profile" 2>/dev/null
+else echo "weekend: BMS skipped"; fi
 git add district bms/bms_master.csv 2>/dev/null
 if git diff --cached --quiet; then echo "nothing new to commit"; else
   git commit -qm "laptop daily (district/bms): $(date +%F)"
