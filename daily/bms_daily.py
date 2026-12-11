@@ -87,7 +87,16 @@ def run_feed(pg, city, feed, deadline):
     for page_no in range(120):
         if time.time() > deadline:
             break
-        j = pg.evaluate("async ([u,h])=>{const r=await fetch(u,{credentials:'include',headers:h});return {s:r.status,b:await r.text()}}", [url, hdr])
+        j = None
+        for attempt in range(3):                                   # a dropped connection must not end the run
+            try:
+                j = pg.evaluate("async ([u,h])=>{const r=await fetch(u,{credentials:'include',headers:h});return {s:r.status,b:await r.text()}}", [url, hdr])
+                break
+            except Exception as e:
+                print(f"    feed call failed ({str(e)[:60]}), retry {attempt + 1}", flush=True)
+                time.sleep(5 + attempt * 5)
+        if j is None:
+            break
         if j["s"] == 403:
             raise Blocked("feed 403")
         if j["s"] != 200:
@@ -175,21 +184,34 @@ def main():
     done = master.done_keys(old, "event_url", lambda r: r.get("fetch_status") in FINAL)
     found = {}
     blocked = None
-    rows, past, bad = [], 0, 0
+    rows, past, bad, flushed = [], 0, 0, 0
+    cache = os.path.join(ROOT, "bms", f".listing_{today}.json")
+    if os.path.exists(cache) and not CITY_LIMIT:
+        found = json.load(open(cache))
+        print(f"listing cache of today reused: {len(found)} events", flush=True)
     with sync_playwright() as p:
         pg = p.chromium.connect_over_cdp(CDP).contexts[0].pages[0]
         try:
-            cities = CITIES[:CITY_LIMIT] if CITY_LIMIT else CITIES
+            cities = [] if found else (CITIES[:CITY_LIMIT] if CITY_LIMIT else CITIES)
             for ci, city in enumerate(cities, 1):
                 before = len(found)
                 for feed in FEEDS:
                     if time.time() > deadline:
                         break
-                    for url, card in run_feed(pg, city, feed, deadline).items():
+                    try:
+                        got_cards = run_feed(pg, city, feed, deadline)
+                    except Blocked:
+                        raise
+                    except Exception as e:
+                        print(f"    feed {feed}-{city} skipped today: {str(e)[:80]}", flush=True)
+                        got_cards = {}
+                    for url, card in got_cards.items():
                         if url not in found:
                             found[url] = listing_row(url, card, city, feed)
                     time.sleep(1.5)
                 print(f"[city {ci}/{len(cities)}] {city}: +{len(found) - before} events (total {len(found)})", flush=True)
+            if cities and not CITY_LIMIT and found:
+                json.dump(found, open(cache, "w"))
             todo = [u for u in found if u not in done]
             if EVENT_LIMIT:
                 todo = todo[:EVENT_LIMIT]
@@ -205,6 +227,7 @@ def main():
                     if j["s"] == 403 or "Just a moment" in j["b"][:3000] or "Attention Required" in j["b"][:3000]:
                         raise Blocked("event page 403")
                     got = parse_page(j["b"])
+                    why = f"HTTP {j['s']}"
                     if got is None:                                   # not in the raw page: open it for real and wait for it to render
                         pg.goto(url, wait_until="domcontentloaded", timeout=45000)
                         check(pg)
@@ -213,6 +236,20 @@ def main():
                             got = parse_page(pg.content())
                             if got:
                                 break
+                    if got is None:                                   # slower second try: full load + longer wait
+                        pg.goto(url, wait_until="load", timeout=60000)
+                        check(pg)
+                        for _ in range(8):
+                            pg.wait_for_timeout(2000)
+                            got = parse_page(pg.content())
+                            if got:
+                                break
+                    if got is None:
+                        body = re.sub(r"\s+", " ", pg.inner_text("body"))[:160]
+                        why = f"title={pg.title()[:60]!r} body={body!r}"
+                        print("  PLACEHOLDER", url, why, flush=True)
+                        row["fetch_status"] = "no event data on page"
+                        row["description"] = why[:200]
                 except Blocked:
                     raise
                 except Exception as e:
@@ -229,10 +266,15 @@ def main():
                     if over(row, today):
                         past += 1
                         continue
+                elif row.get("fetch_status") == "no event data on page":
+                    bad += 1
                 elif not row.get("fetch_status"):
                     row["fetch_status"] = "no event data on page"
                     bad += 1
                 rows.append(row)
+                if len(rows) - flushed >= 100:                     # save as we go: a crash or a stop loses nothing
+                    master.merge(MASTER, COLS, rows[flushed:], "event_url", lambda r: r.get("fetch_status") in FINAL)
+                    flushed = len(rows)
                 if i % 50 == 0:
                     print(f"  [{i}/{len(todo)}] {len(rows)} kept, {past} already over, {bad} placeholders", flush=True)
                 time.sleep(0.8)
@@ -240,7 +282,7 @@ def main():
             blocked = str(e)
             print(f"BookMyShow showed a block page ({e}); stopping, keeping what was read so far.")
     # events found in listings but not read yet (time budget / block) are not stored, so tomorrow reads them
-    a, n, rt, sk = master.merge(MASTER, COLS, rows, "event_url", lambda r: r.get("fetch_status") in FINAL)
+    a, n, rt, sk = master.merge(MASTER, COLS, rows[flushed:], "event_url", lambda r: r.get("fetch_status") in FINAL)
     print(f"master updated: +{a} rows ({n} new, {rt} retried) | now {len(master.read(MASTER))} rows | took {time.time() - t0:.0f}s")
     return 2 if blocked else 0
 

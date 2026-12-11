@@ -28,3 +28,4 @@ thumpn_profile/
 .DS_Store
 thumpn/discovery.log
 offlyn/offlyn_profile/
+bms/.listing_*.json
