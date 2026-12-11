@@ -17,7 +17,7 @@ if [ "$(date +%u)" -le 5 ]; then
   bash bms/launch_bms_chrome.sh && { $PY daily/bms_daily.py || echo "bms job exited with an error"; }
   pkill -f "user-data-dir=$PWD/bms/automation_profile" 2>/dev/null
 else echo "weekend: BMS skipped"; fi
-git add district bms/bms_master.csv 2>/dev/null
+git add district; [ -f bms/bms_master.csv ] && git add bms/bms_master.csv
 if git diff --cached --quiet; then echo "nothing new to commit"; else
   git commit -qm "laptop daily (district/bms): $(date +%F)"
   ok=0; for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q "$REMOTE" main && git push -q "$REMOTE" main && ok=1 && break; sleep 15; done
