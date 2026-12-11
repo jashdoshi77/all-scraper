@@ -85,6 +85,30 @@ def build_rows(scope_new, fees_rows, status):
     return rows
 
 
+def page_image_fallback(limit=80):
+    """Events still without an image (e.g. no longer in today's list): read the share image of the event's own page, one at a time
+    through the Chrome tab (it must be the same thread as Playwright)."""
+    todo = {}
+    for r in master.read(MASTER):
+        if r.get("event_id") and r.get("event_url") and not r.get("image_url"):
+            todo.setdefault(r["event_id"], r["event_url"])
+    got = {}
+    if todo:
+        with sync_playwright() as p:
+            pg = te.open_page(p.chromium.connect_over_cdp(te.CDP).contexts[0])
+            for eid, url in list(todo.items())[:limit]:
+                try:
+                    html = pg.evaluate("async u => (await (await fetch(u)).text()).slice(0, 300000)", url)
+                    img = master.og_image(html)
+                    if img:
+                        got[eid] = img
+                except Exception:
+                    pass
+                time.sleep(0.5)
+    n = master.backfill_column(MASTER, COLS, "event_id", "image_url", got) if got else 0
+    print(f"thumpN image fallback (event page): {len(todo)} events lacked one, found {len(got)}, filled {n} rows", flush=True)
+
+
 def main():
     t0 = time.time()
     chrome = ensure_chrome()
@@ -127,6 +151,7 @@ def main():
         print(f"master updated: +{add} rows | {n_new} new events, {n_retry} retried, {n_skip} already final")
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {e["event_id"]: e.get("image") for e in scope})
     print(f"flyer image added to {k} existing rows")
+    page_image_fallback()
     print(f"zero-fee rows flagged: {master.flag_zero_fee(MASTER, COLS, 'booking_fee', 'ticket_price_each')}")
     rows = master.read(MASTER)
     print(f"master now: {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "

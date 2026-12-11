@@ -159,6 +159,16 @@ def main():
     add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, batch, "event_id", is_done)
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {i: e.get("event_img") for i, e in allev.items()})
     print(f"flyer image added to {k} existing rows")
+
+    def page_img(url):
+        try:
+            time.sleep(random.uniform(0.5, 1.0))
+            h = urllib.request.urlopen(urllib.request.Request(url, headers=sm.HEADERS), timeout=30).read().decode("utf-8", "replace")
+            img = master.og_image(h)
+            return img if "sortmyscene.com" in img else ""
+        except Exception:
+            return ""
+    master.backfill_by_fetch(MASTER, COLS, "event_id", "event_url", "image_url", page_img, 600, 2, "SortMyScene")
     print(f"zero-fee rows flagged: {master.flag_zero_fee(MASTER, COLS, 'booking_fee', 'ticket_price_each')}")
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "

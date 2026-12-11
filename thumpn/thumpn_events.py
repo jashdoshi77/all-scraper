@@ -213,6 +213,12 @@ def discover(pg, log=print):
     return found, tagmap
 
 
+def first_cover(det):
+    """The event's cover image from its own /api/events/<id> answer (the list calls miss it for some events)."""
+    c = ((det.get("event") or {}).get("cover_image_urls")) or []
+    return (c[0] if isinstance(c, list) and c else c) or ""
+
+
 def build_scope(pg, log=print, now=None):
     now = now or datetime.now(IST)
     found, tagmap = discover(pg, log)
@@ -241,7 +247,7 @@ def build_scope(pg, log=print, now=None):
             "event_type": ev.get("event_type") or "", "status": ev.get("status") or "", "n_shows": len(shows),
             "start": start.isoformat(timespec="minutes") if start else "", "end": end.isoformat(timespec="minutes") if end else "",
             "tags": " | ".join(tg.get("tags") or []), "tag": (tg.get("tags") or [""])[0], "tag_source": "similar-events feed" if tg else "none on thumpN",
-            "price_label": tg.get("price_label") or "", "image": found[eid].get("image") or "", "sources": " | ".join(sorted(found[eid]["sources"])),
+            "price_label": tg.get("price_label") or "", "image": found[eid].get("image") or first_cover(det), "sources": " | ".join(sorted(found[eid]["sources"])),
         })
         time.sleep(0.1)
         if i % 50 == 0:

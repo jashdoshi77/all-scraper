@@ -201,6 +201,15 @@ def main():
     master.merge(MASTER, COLS, batch, "event_id", is_done)
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", {str(e["EventId"]): master.first_url(e.get("image_path") or e.get("image_path_app")) for e in allev.values()})
     print(f"flyer image added to {k} existing rows")
+
+    def page_img(url):
+        try:
+            time.sleep(random.uniform(0.5, 1.0))
+            d = sb.details_of(url.rsplit("/", 1)[-1])
+            return master.first_url(d.get("event_cover_image")) or master.first_url(d.get("meta_event_cover_image")) or master.first_url(d.get("event_cover_image_app"))
+        except Exception:
+            return ""
+    master.backfill_by_fetch(MASTER, COLS, "event_id", "event_url", "image_url", page_img, 600, 2, "Skillbox")
     print(f"zero-fee rows flagged: {master.flag_zero_fee(MASTER, COLS, 'handling_fee', 'ticket_price_each')}")
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "

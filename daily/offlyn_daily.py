@@ -7,7 +7,9 @@ live checkout page (Rs1,500 -> Rs75 + Rs13.50; Rs3,999 -> Rs199.95 + Rs35.99), s
 accordingly in fee_status. Free tickets have no fee. (Offlyn has no per-event fee setting in its API.)"""
 import datetime as dt
 import os
+import re
 import sys
+import urllib.request
 import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -93,6 +95,16 @@ def main():
     add, n_new, n_retry, n_skip = master.merge(MASTER, COLS, rows, "event_id", lambda r: r.get("fee_status") != "detail fetch failed")
     k = master.backfill_column(MASTER, COLS, "event_id", "image_url", covers)
     print(f"flyer image added to {k} existing rows")
+
+    def page_img(url):
+        try:
+            time.sleep(0.5)
+            h = urllib.request.urlopen(urllib.request.Request(url, headers=so.HEADERS), timeout=25).read().decode("utf-8", "replace")
+            m = re.search(r"https://offlyn-storage[^\"\\ ]+", h)
+            return m.group(0) if m else master.og_image(h)
+        except Exception:
+            return ""
+    master.backfill_by_fetch(MASTER, COLS, "event_id", "event_url", "image_url", page_img, 600, 2, "Offlyn")
     all_rows = master.read(MASTER)
     print(f"master updated: +{add} rows | {n_new} new events, {n_retry} retried | master now {len(all_rows)} rows, "
           f"{len({r['event_id'] for r in all_rows})} events | took {int(time.time() - t0)}s")

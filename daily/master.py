@@ -113,3 +113,29 @@ def flag_zero_fee(path, cols, fee_col, price_col):
         n += z
     write(path, cols, rows)
     return n
+
+
+def og_image(html):
+    """The page's own share image (og:image), or ''."""
+    import re
+    m = re.search(r'og:image"[^>]*content="([^"]+)"', html) or re.search(r'content="([^"]+)"[^>]*og:image', html)
+    return m.group(1) if m else ""
+
+
+def backfill_by_fetch(path, cols, key_col, url_col, col, fetch, budget_s, workers=2, label=""):
+    """Rows whose `col` is still blank: call fetch(url) -> image URL ('' if none) for each such event (one call per event),
+    within `budget_s` seconds, and fill the column. This is the fallback for events the platform's list gives no image for."""
+    import time
+    rows = read(path)
+    todo = {}
+    for r in rows:
+        if r.get(key_col) and r.get(url_col) and not r.get(col):
+            todo.setdefault(r[key_col], r[url_col])
+    got, tried = {}, 0
+    for _, (k, url), img in parallel(list(todo.items()), lambda t: fetch(t[1]), workers, time.time() + budget_s):
+        tried += 1
+        if img:
+            got[k] = img
+    n = backfill_column(path, cols, key_col, col, got) if got else 0
+    print(f"{label} image fallback (event page): {len(todo)} events lacked one, tried {tried}, found {len(got)}, filled {n} rows", flush=True)
+    return n
