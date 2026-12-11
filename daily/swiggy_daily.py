@@ -149,27 +149,34 @@ def backfill_images(budget_s):
             todo.setdefault(r["event_id"], r["event_url"])
     got, tried = {}, 0
 
+    blocked = {"n": 0}                                         # consecutive 403/429: Swiggy is rate-limiting us -> stop at once
+
     def grab(t):
         eid, url = t
+        if blocked["n"] >= 3:
+            return ""
         try:
             status, raw = ev_lib.http_get(url)
-            time.sleep(random.uniform(0.5, 1.0))
+            time.sleep(random.uniform(1.5, 2.5))
+            blocked["n"] = blocked["n"] + 1 if status in (403, 429) else 0
             if status == 200:
                 return ev_lib.parse_event_page(raw.decode("utf-8", "replace"), url, "", "", eid).get("image") or ""
         except Exception:
             pass
         return ""
-    for _, (eid, url), img in master.parallel(list(todo.items()), grab, 4, t_end):
+    for _, (eid, url), img in master.parallel(list(todo.items()), grab, 2, t_end):
         tried += 1
         if img:
             got[eid] = img
+        if blocked["n"] >= 3:
+            print("flyer images: Swiggy is rate-limiting (403/429) - stopping the image fill for today", flush=True)
+            break
     n = master.backfill_column(MASTER, COLS, "event_id", "image_url", got)
     print(f"flyer images: {len(todo)} events lacked one, tried {tried}, filled {n} rows (rest tomorrow)", flush=True)
 
 
 def main():
     t0 = time.time()
-    backfill_images(float(os.environ.get("SW_IMG_MIN", "20")) * 60)
     ck = {c["name"]: c["value"] for c in json.loads(os.environ["SWIGGY_AUTH"])}
     H = make_headers(ck)
     entries = []
@@ -211,6 +218,7 @@ def main():
     if last < len(todo):
         print(f"-- deadline reached: {len(todo) - last} event(s) left for tomorrow --")
     master.merge(MASTER, COLS, batch, "event_id", is_done)
+    backfill_images(float(os.environ.get("SW_IMG_MIN", "20")) * 60)
     rows = master.read(MASTER)
     print(f"master updated | master now {len(rows)} rows, {len({r['event_id'] for r in rows})} events, "
           f"{len({r['event_id'] for r in rows if is_done(r)})} final | took {int(time.time() - t0)}s")
