@@ -6,6 +6,8 @@ LOG=tools/mac_daily.log
 exec >>"$LOG" 2>&1
 echo "=== $(date '+%Y-%m-%d %H:%M:%S') mac daily start ==="
 PY=.venv/bin/python
+REMOTE=$(git remote | grep -x all-scraper || git remote | head -1)
+git pull --rebase --autostash -q "$REMOTE" main || echo "pull failed (continuing with the local copy)"
 # keep the Mac awake for the length of the job (does not stop a lid-close sleep; see tools/install_mac_schedule.sh)
 caffeinate -i -w $$ &
 for i in 1 2 3 4 5 6; do curl -s -m 5 -o /dev/null https://www.google.com && break; sleep 20; done   # wait for wifi after a wake
@@ -18,7 +20,7 @@ else echo "weekend: BMS skipped"; fi
 git add district bms/bms_master.csv 2>/dev/null
 if git diff --cached --quiet; then echo "nothing new to commit"; else
   git commit -qm "laptop daily (district/bms): $(date +%F)"
-  ok=0; for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q all-scraper main && git push -q all-scraper main && ok=1 && break; sleep 15; done
+  ok=0; for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q "$REMOTE" main && git push -q "$REMOTE" main && ok=1 && break; sleep 15; done
   [ $ok = 1 ] && echo "pushed" || echo "PUSH FAILED"
 fi
 echo "=== done $(date '+%H:%M:%S') ==="
