@@ -13,7 +13,8 @@ caffeinate -i -w $$ &
 for i in 1 2 3 4 5 6; do curl -s -m 5 -o /dev/null https://www.google.com && break; sleep 20; done   # wait for wifi after a wake
 $PY daily/district_daily.py || echo "district job exited with an error"
 # BMS: Monday-Friday only, with a hidden Google Chrome (never takes focus, closed again afterwards)
-if [ "$(date +%u)" -le 5 ]; then
+if pgrep -f "daily/bms_daily.py" >/dev/null; then echo "a BMS run is already in progress: not starting a second one"
+elif [ "$(date +%u)" -le 5 ]; then
   bash bms/launch_bms_chrome.sh && { $PY daily/bms_daily.py || echo "bms job exited with an error"; }
   pkill -f "user-data-dir=$PWD/bms/automation_profile" 2>/dev/null
 else echo "weekend: BMS skipped"; fi
