@@ -15,7 +15,7 @@ $PY daily/district_daily.py || echo "district job exited with an error"
 # BMS: Monday-Friday only, with a hidden Google Chrome (never takes focus, closed again afterwards)
 if pgrep -f "daily/bms_daily.py" >/dev/null; then echo "a BMS run is already in progress: not starting a second one"
 elif [ "$(date +%u)" -le 5 ]; then
-  bash bms/launch_bms_chrome.sh && { $PY daily/bms_daily.py || echo "bms job exited with an error"; }
+  bash bms/launch_bms_chrome.sh && { BMS_WORKERS=2 bash tools/bms_run.sh tools/mac_daily.log || echo "bms job exited with an error"; }
   pkill -f "user-data-dir=$PWD/bms/automation_profile" 2>/dev/null
 else echo "weekend: BMS skipped"; fi
 git add district; [ -f bms/bms_master.csv ] && git add bms/bms_master.csv
