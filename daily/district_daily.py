@@ -24,9 +24,14 @@ MASTER = os.path.join(ROOT, "district", "district_master.csv")
 SITEMAP = "https://cdn.district.in/sitemap/event-detail-pages.xml"
 COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "latitude", "longitude", "category", "start_date", "end_date",
         "price_min", "price_max", "price_type", "availability", "is_live", "sale_valid", "available_shows", "event_url", "image_url",
-        "description", "organiser", "fetch_status"]
-FINAL = {"ok"}
-WORKERS = int(os.environ.get("DISTRICT_WORKERS", "4"))
+        "description", "organiser", "language", "duration", "age_limit", "show_count", "first_show", "last_show",
+        "tier_count", "tiers", "convenience_fee_pct", "gst_pct", "tiers_read", "fetch_status"]
+FINAL_OK = lambda r: r.get("fetch_status") == "ok" and r.get("tiers_read") == "yes"
+WORKERS = int(os.environ.get("DISTRICT_WORKERS", "2"))
+PAUSE = float(os.environ.get("DISTRICT_PAUSE", "0.4"))   # seconds each worker waits between pages (be gentle with the site)
+ENDED = os.path.join(ROOT, "district", ".ended.json")    # local cache of pages already read and found over (not re-read daily)
+# robots.txt (Disallow: /*test*, */sandbox-event*, /waterland/): pages matching these are not fetched
+ROBOTS_SKIP = re.compile(r"test|sandbox-event|waterland", re.I)
 HOURS = float(os.environ.get("DISTRICT_HOURS", "2"))
 LIMIT = int(os.environ.get("DISTRICT_LIMIT", "0"))      # test only
 
@@ -35,19 +40,36 @@ class Blocked(Exception):
     pass
 
 
+_pause_until = 0.0
+
+
 def get(url, timeout=40):
-    """-> (status, text) using curl (follows redirects). Retries a few times on network errors / 5xx."""
-    for attempt in range(3):
+    """-> (status, text) using curl (follows redirects). Retries on network errors / 5xx. A 403 means the site is rate-limiting us:
+    every worker waits (5, then 10, then 20 minutes) and tries again with no change to the request; still 403 -> Blocked (run stops)."""
+    global _pause_until
+    code, blocks = 0, 0
+    attempt = 0
+    while attempt < 3:
+        wait = _pause_until - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        time.sleep(PAUSE)
         p = subprocess.run(["curl", "-s", "-L", "--compressed", "-m", str(timeout), "-w", "\n%{http_code}", url], capture_output=True)
         out = p.stdout.decode("utf-8", "replace")
         body, _, code = out.rpartition("\n")
         code = int(code) if code.isdigit() else 0
         if code == 403:
-            raise Blocked(url)
+            blocks += 1
+            if blocks > 3:
+                raise Blocked(url)
+            _pause_until = time.time() + 300 * 2 ** (blocks - 1)
+            print(f"  [403] site is rate-limiting; every worker pauses {int(_pause_until - time.time())}s then continues", flush=True)
+            continue
         if code == 200:
             return code, body
         if code in (404, 410):
             return code, ""
+        attempt += 1
         time.sleep(2 + attempt * 3)
     return code, ""
 
@@ -106,6 +128,25 @@ def parse(url, html):
     if not city:
         m = re.search(r'"city_name":"([^"]+)"', s) or re.search(r'"city":"([^"]+)"', s)
         city = m.group(1) if m else ""
+    tiers, fees, gsts, seen = [], set(), set(), set()
+    for m in re.finditer(r'\{"__v":0,"_id":"[^"]+","name":"([^"]*)","price":(\d+(?:\.\d+)?),(.*?)"convenience_fee_percentage":([\d.]+)', s):
+        seg = m.group(3)
+        if len(seg) > 6000:
+            continue
+        name, price, fee = m.group(1), m.group(2), m.group(4)
+        gst = re.search(r'"gst":\[(.*?)\]', s[m.end():m.end() + 400])
+        gp = sum(float(x) for x in re.findall(r'"percent":([\d.]+)', gst.group(1))) if gst else 0
+        avail = re.search(r'"item_state":"(\w+)"', s[m.end():m.end() + 300])
+        key = (name, price, fee)
+        if key in seen:
+            continue
+        seen.add(key)
+        fees.add(fee)
+        gsts.add(f"{gp * 100:g}")
+        tiers.append(f"{name}|{price}|fee {float(fee) * 100:g}%|{avail.group(1) if avail else ''}")
+    stamps = sorted(int(x) for x in set(re.findall(r'"start_utc_timestamp":(\d{9,10})', s)))
+    fmt = lambda t: datetime.utcfromtimestamp(t).strftime("%Y-%m-%d %H:%M") + " UTC"
+    guide = lambda k: (re.search(r'\{"type":"' + k + r'","heading":"[^"]*","subheading":"([^"]*)"', s) or [None, ""])[1]
     img = ld.get("image")
     img = img[0] if isinstance(img, list) and img else (img or "")
     pmin = cfg.group(1) if cfg else off.get("lowPrice", off.get("price", ""))
@@ -119,7 +160,11 @@ def parse(url, html):
         "availability": str(off.get("availability", "")).rsplit("/", 1)[-1], "is_live": live.group(1) if live else "",
         "sale_valid": sale.group(1) if sale else "", "available_shows": shows.group(1) if shows else "", "event_url": url,
         "image_url": img, "description": re.sub(r"\s+", " ", ld.get("description", ""))[:500],
-        "organiser": (ld.get("organizer") or {}).get("name", ""), "fetch_status": "ok",
+        "organiser": (ld.get("organizer") or {}).get("name", ""),
+        "language": guide("language"), "duration": guide("event_duration"), "age_limit": guide("age"),
+        "show_count": len(stamps), "first_show": fmt(stamps[0]) if stamps else "", "last_show": fmt(stamps[-1]) if stamps else "",
+        "tier_count": len(tiers), "tiers": "; ".join(tiers), "convenience_fee_pct": "/".join(sorted(f"{float(f) * 100:g}" for f in fees)),
+        "gst_pct": "/".join(sorted(gsts)), "tiers_read": "yes", "fetch_status": "ok",
     }
 
 
@@ -143,7 +188,7 @@ def main():
     today = master.today()
     tdate = date.fromisoformat(today)
     old = master.read(MASTER)
-    done = master.done_keys(old, "event_url", lambda r: r.get("fetch_status") in FINAL)
+    done = master.done_keys(old, "event_url", FINAL_OK)
     old_urls = {r["event_url"] for r in old}
     try:
         urls = sitemap_urls()
@@ -151,17 +196,23 @@ def main():
         print(f"District refused the request ({e}); nothing changed.")
         return 1
     # the date in the page address is NOT reliable (many pages with a past address date are still upcoming), so every page is read
-    todo = [u for u in urls if u not in done]
+    try:
+        ended = set(json.load(open(ENDED)))
+    except Exception:
+        ended = set()
+    skipped = [u for u in urls if ROBOTS_SKIP.search(u.split("/events/")[-1])]
+    todo = [u for u in urls if u not in done and u not in ended and u not in set(skipped)]
     # events seen before only as past/no-data are not re-fetched every day: retry unseen ones first, then earlier placeholders
     todo.sort(key=lambda u: u in old_urls)
     if LIMIT:
         todo = todo[:LIMIT]
-    print(f"District sitemap: {len(urls)} event pages | already final in master: {len(done)} | to fetch today: {len(todo)}", flush=True)
+    print(f"District sitemap: {len(urls)} event pages | already final in master: {len(done)} | to fetch today: {len(todo)} | skipped by robots.txt: {len(skipped)} | known over: {len(ended)}", flush=True)
     rows, past, fails = [], 0, 0
     try:
         for i, url, r in master.parallel(todo, one, WORKERS, t0 + HOURS * 3600):
             if r["fetch_status"] == "ok" and not upcoming(r, tdate):
                 past += 1
+                ended.add(url)
                 continue
             if r["fetch_status"] != "ok":
                 fails += 1
@@ -170,7 +221,8 @@ def main():
                 print(f"  [{i}/{len(todo)}] {len(rows)} kept, {past} already over, {fails} placeholders", flush=True)
     except Blocked as e:
         print(f"District refused a page ({e}); stopping here and keeping what was read so far.")
-    a, n, rt, sk = master.merge(MASTER, COLS, rows, "event_url", lambda r: r.get("fetch_status") in FINAL)
+    json.dump(sorted(ended), open(ENDED, "w"))
+    a, n, rt, sk = master.merge(MASTER, COLS, rows, "event_url", FINAL_OK)
     allrows = master.read(MASTER)
     print(f"master updated: +{a} rows ({n} new, {rt} retried), {past} pages were for events already over | now {len(allrows)} rows | took {time.time() - t0:.0f}s")
     return 0

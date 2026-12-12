@@ -29,3 +29,4 @@ thumpn_profile/
 thumpn/discovery.log
 offlyn/offlyn_profile/
 bms/.listing_*.json
+district/.ended.json
