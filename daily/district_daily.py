@@ -150,8 +150,8 @@ def main():
     except Blocked as e:
         print(f"District refused the request ({e}); nothing changed.")
         return 1
-    # skip pages whose own address date is already past; keep undated ones (the page itself says if it is over)
-    todo = [u for u in urls if u not in done and not ((slug_date(u) or tdate) < tdate)]
+    # the date in the page address is NOT reliable (many pages with a past address date are still upcoming), so every page is read
+    todo = [u for u in urls if u not in done]
     # events seen before only as past/no-data are not re-fetched every day: retry unseen ones first, then earlier placeholders
     todo.sort(key=lambda u: u in old_urls)
     if LIMIT:
