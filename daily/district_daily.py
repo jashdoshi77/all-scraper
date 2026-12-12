@@ -25,7 +25,7 @@ SITEMAP = "https://cdn.district.in/sitemap/event-detail-pages.xml"
 COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "latitude", "longitude", "category", "start_date", "end_date",
         "price_min", "price_max", "price_type", "availability", "is_live", "sale_valid", "available_shows", "event_url", "image_url",
         "description", "organiser", "language", "duration", "age_limit", "show_count", "first_show", "last_show",
-        "tier_count", "tiers", "convenience_fee_pct", "gst_pct", "tiers_read", "fetch_status"]
+        "tier_count", "tiers", "convenience_fee_pct", "gst_pct", "tiers_read", "event_state", "fetch_status"]
 FINAL_OK = lambda r: r.get("fetch_status") == "ok" and r.get("tiers_read") == "yes"
 WORKERS = int(os.environ.get("DISTRICT_WORKERS", "2"))
 PAUSE = float(os.environ.get("DISTRICT_PAUSE", "0.4"))   # seconds each worker waits between pages (be gentle with the site)
@@ -89,6 +89,9 @@ def sitemap_urls():
     urls = re.findall(r"<loc>([^<]+)</loc>", xml)
     if code != 200 or len(urls) < 500:
         raise Blocked(f"sitemap gave {code}, {len(urls)} urls")
+    extra = os.environ.get("DISTRICT_EXTRA")           # optional file of additional event page URLs (one per line)
+    if extra and os.path.exists(extra):
+        urls += [l.strip() for l in open(extra) if l.strip() and l.strip() not in set(urls)]
     return urls
 
 
@@ -164,8 +167,15 @@ def parse(url, html):
         "language": guide("language"), "duration": guide("event_duration"), "age_limit": guide("age"),
         "show_count": len(stamps), "first_show": fmt(stamps[0]) if stamps else "", "last_show": fmt(stamps[-1]) if stamps else "",
         "tier_count": len(tiers), "tiers": "; ".join(tiers), "convenience_fee_pct": "/".join(sorted(f"{float(f) * 100:g}" for f in fees)),
-        "gst_pct": "/".join(sorted(gsts)), "tiers_read": "yes", "fetch_status": "ok",
+        "gst_pct": "/".join(sorted(gsts)), "tiers_read": "yes", "event_state": "", "fetch_status": "ok",
     }
+
+
+def state(row, today):
+    """live if the event, or its last show, is still to come (page dates alone are unreliable for multi-show events)"""
+    ds = [(row.get(k) or "")[:10] for k in ("end_date", "start_date", "last_show")]
+    ds = [d for d in ds if d]
+    return "live" if not ds or max(ds) >= today.isoformat() else "ended"
 
 
 def upcoming(row, today):
@@ -180,7 +190,14 @@ def one(url):
     code, html = get(url)
     if code != 200:
         return {"event_id": url.rsplit("/", 1)[-1].replace("-buy-tickets", ""), "event_url": url, "fetch_status": f"page {code or 'unreachable'}"}
-    return parse(url, html) or {"event_id": url.rsplit("/", 1)[-1].replace("-buy-tickets", ""), "event_url": url, "fetch_status": "no event data on page"}
+    r = parse(url, html)
+    if r:
+        m = re.search(r'<link rel="canonical" href="([^"]+)"', html)
+        if m and "/events/" in m.group(1):
+            r["event_url"] = m.group(1)
+            r["event_id"] = m.group(1).rsplit("/", 1)[-1].replace("-buy-tickets", "")
+        return r
+    return {"event_id": url.rsplit("/", 1)[-1].replace("-buy-tickets", ""), "event_url": url, "fetch_status": "no event data on page"}
 
 
 def main():
@@ -197,7 +214,7 @@ def main():
         return 1
     # the date in the page address is NOT reliable (many pages with a past address date are still upcoming), so every page is read
     try:
-        ended = set(json.load(open(ENDED)))
+        ended = set()      # ended events are kept in the master like any other, so nothing is skipped as "over"
     except Exception:
         ended = set()
     skipped = [u for u in urls if ROBOTS_SKIP.search(u.split("/events/")[-1])]
@@ -210,10 +227,9 @@ def main():
     rows, past, fails = [], 0, 0
     try:
         for i, url, r in master.parallel(todo, one, WORKERS, t0 + HOURS * 3600):
-            if r["fetch_status"] == "ok" and not upcoming(r, tdate):
-                past += 1
-                ended.add(url)
-                continue
+            if r["fetch_status"] == "ok":
+                r["event_state"] = state(r, tdate)
+                past += r["event_state"] == "ended"
             if r["fetch_status"] != "ok":
                 fails += 1
             rows.append(r)
@@ -221,10 +237,9 @@ def main():
                 print(f"  [{i}/{len(todo)}] {len(rows)} kept, {past} already over, {fails} placeholders", flush=True)
     except Blocked as e:
         print(f"District refused a page ({e}); stopping here and keeping what was read so far.")
-    json.dump(sorted(ended), open(ENDED, "w"))
     a, n, rt, sk = master.merge(MASTER, COLS, rows, "event_url", FINAL_OK)
     allrows = master.read(MASTER)
-    print(f"master updated: +{a} rows ({n} new, {rt} retried), {past} pages were for events already over | now {len(allrows)} rows | took {time.time() - t0:.0f}s")
+    print(f"master updated: +{a} rows ({n} new, {rt} retried), {past} stored rows are for events already over | now {len(allrows)} rows | took {time.time() - t0:.0f}s")
     return 0
 
 
