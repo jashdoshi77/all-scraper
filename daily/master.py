@@ -40,9 +40,21 @@ def done_keys(rows, key_col, is_done):
     return {r[key_col] for r in rows if r.get(key_col) and is_done(r)}
 
 
+def is_test(r):
+    """Obvious test listing: the page address ends in -test/-testing/-dummy AND the event name ends with the same word
+    (e.g. 'The Festival ... test' at .../the-event-of-club-test). Real shows such as 'Test Dose' or 'Sanity Testing - ...' do not match."""
+    slug = (r.get("event_url") or "").split("?")[0].rstrip("/").rsplit("/", 1)[-1].lower()
+    name = (r.get("event_name") or "").strip().lower()
+    for w in ("test", "testing", "dummy"):
+        if slug.endswith("-" + w) and name.endswith(w) and not name.startswith(w):
+            return True
+    return False
+
+
 def merge(path, cols, new_rows, key_col, is_done, date=None):
     """Append `new_rows` for events not yet done. Returns (appended_rows, new_events, retried_events, skipped_events)."""
     date = date or today()
+    new_rows = [r for r in new_rows if not is_test(r)]
     old = read(path)
     done = done_keys(old, key_col, is_done)
     by_key = {}
