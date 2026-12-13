@@ -20,12 +20,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "daily"))
 import master  # noqa: E402
 
-MASTER = os.path.join(ROOT, "district", "district_master.csv")
+MASTER = os.path.join(ROOT, "district", "district_master.csv")                 # live Events + Comedy (what the app lists as events)
+ACTIVITIES = os.path.join(ROOT, "district", "district_activities.csv")         # activities / attractions / workshops pages, kept apart
+IN_SCOPE = {"event", "comedy"}
 SITEMAP = "https://cdn.district.in/sitemap/event-detail-pages.xml"
 COLS = ["scrape_date", "event_id", "event_name", "city", "venue", "address", "latitude", "longitude", "category", "start_date", "end_date",
         "price_min", "price_max", "price_type", "availability", "is_live", "sale_valid", "available_shows", "event_url", "image_url",
         "description", "organiser", "language", "duration", "age_limit", "show_count", "first_show", "last_show",
-        "tier_count", "tiers", "convenience_fee_pct", "gst_pct", "tiers_read", "event_state", "fetch_status"]
+        "tier_count", "tiers", "convenience_fee_pct", "gst_pct", "tiers_read", "tab_type", "is_searchable", "event_state", "fetch_status"]
 FINAL_OK = lambda r: r.get("fetch_status") == "ok" and r.get("tiers_read") == "yes"
 WORKERS = int(os.environ.get("DISTRICT_WORKERS", "2"))
 PAUSE = float(os.environ.get("DISTRICT_PAUSE", "0.4"))   # seconds each worker waits between pages (be gentle with the site)
@@ -95,6 +97,22 @@ def sitemap_urls():
     return urls
 
 
+def discover(known):
+    """Event pages linked from District's public city / weekend / genre listing pages but missing from the sitemap."""
+    pages = []
+    for m in ("event-upcoming-city-pages", "event-weekend-city-pages", "event-genre-city-pages"):
+        code, xml = get(f"https://cdn.district.in/sitemap/{m}.xml", 120)
+        pages += re.findall(r"<loc>([^<]+)</loc>", xml)
+    def links(p):
+        code, h = get(p)
+        h = h.replace("\\u002F", "/").replace("\\/", "/").replace('\\"', '"')
+        return set("https://www.district.in/events/" + x for x in re.findall(r"/events/([a-z0-9\-]+-buy-tickets)", h))
+    found = set()
+    for i, p, l in master.parallel(pages, links, WORKERS, time.time() + 3600):
+        found |= (l if isinstance(l, set) else set())
+    return sorted(u for u in found if u not in known)
+
+
 def parse(url, html):
     """One row for an event page, or None if the page has no Event data."""
     ld = None
@@ -132,11 +150,11 @@ def parse(url, html):
         m = re.search(r'"city_name":"([^"]+)"', s) or re.search(r'"city":"([^"]+)"', s)
         city = m.group(1) if m else ""
     tiers, fees, gsts, seen = [], set(), set(), set()
-    for m in re.finditer(r'\{"__v":0,"_id":"[^"]+","name":"([^"]*)","price":(\d+(?:\.\d+)?),(.*?)"convenience_fee_percentage":([\d.]+)', s):
+    for m in re.finditer(r'\{(?:"__v":\d+,)?"_id":"[^"]+",(?:"id":"[^"]+",)?(?:"name":"([^"]*)",)?"price":(\d+(?:\.\d+)?),(.*?)"convenience_fee_percentage":([\d.]+)', s):
         seg = m.group(3)
-        if len(seg) > 6000:
+        if len(seg) > 60000:
             continue
-        name, price, fee = m.group(1), m.group(2), m.group(4)
+        name, price, fee = m.group(1) or "", m.group(2), m.group(4)
         gst = re.search(r'"gst":\[(.*?)\]', s[m.end():m.end() + 400])
         gp = sum(float(x) for x in re.findall(r'"percent":([\d.]+)', gst.group(1))) if gst else 0
         avail = re.search(r'"item_state":"(\w+)"', s[m.end():m.end() + 300])
@@ -146,7 +164,9 @@ def parse(url, html):
         seen.add(key)
         fees.add(fee)
         gsts.add(f"{gp * 100:g}")
-        tiers.append(f"{name}|{price}|fee {float(fee) * 100:g}%|{avail.group(1) if avail else ''}")
+        tiers.append((bool(name), f"{(name or 'Ticket').replace('|', '/')}|{price}|fee {float(fee) * 100:g}%|{avail.group(1) if avail else ''}"))
+    named = [t for ok_, t in tiers if ok_]      # unnamed entries are District's placeholders for recurring shows: used only if nothing else
+    tiers = named or [t for _, t in tiers]
     stamps = sorted(int(x) for x in set(re.findall(r'"start_utc_timestamp":(\d{9,10})', s)))
     fmt = lambda t: datetime.utcfromtimestamp(t).strftime("%Y-%m-%d %H:%M") + " UTC"
     guide = lambda k: (re.search(r'\{"type":"' + k + r'","heading":"[^"]*","subheading":"([^"]*)"', s) or [None, ""])[1]
@@ -167,7 +187,8 @@ def parse(url, html):
         "language": guide("language"), "duration": guide("event_duration"), "age_limit": guide("age"),
         "show_count": len(stamps), "first_show": fmt(stamps[0]) if stamps else "", "last_show": fmt(stamps[-1]) if stamps else "",
         "tier_count": len(tiers), "tiers": "; ".join(tiers), "convenience_fee_pct": "/".join(sorted(f"{float(f) * 100:g}" for f in fees)),
-        "gst_pct": "/".join(sorted(gsts)), "tiers_read": "yes", "event_state": "", "fetch_status": "ok",
+        "gst_pct": "/".join(sorted(gsts)), "tiers_read": "yes", "event_state": "",
+        "tab_type": (re.search(r'"tab_type":"(\w+)"', s) or [None, ""])[1], "is_searchable": (re.search(r'"is_searchable":(true|false)', s) or [None, ""])[1], "fetch_status": "ok",
     }
 
 
@@ -214,32 +235,47 @@ def main():
         return 1
     # the date in the page address is NOT reliable (many pages with a past address date are still upcoming), so every page is read
     try:
-        ended = set()      # ended events are kept in the master like any other, so nothing is skipped as "over"
-    except Exception:
-        ended = set()
+        extra = discover(set(urls))
+        print(f"listing pages: {len(extra)} event pages that the sitemap does not list", flush=True)
+        urls += extra
+    except Blocked as e:
+        print(f"District refused a listing page ({e}); continuing with the sitemap list.")
+    old_act = master.read(ACTIVITIES)
+    done |= master.done_keys(old_act, "event_url", FINAL_OK)
+    old_urls |= {r["event_url"] for r in old_act}
     skipped = [u for u in urls if ROBOTS_SKIP.search(u.split("/events/")[-1])]
-    todo = [u for u in urls if u not in done and u not in ended and u not in set(skipped)]
-    # events seen before only as past/no-data are not re-fetched every day: retry unseen ones first, then earlier placeholders
-    todo.sort(key=lambda u: u in old_urls)
+    sk_set = set(skipped)
+    todo = [u for u in dict.fromkeys(urls) if u not in done and u not in sk_set]
+    todo.sort(key=lambda u: u in old_urls)       # unseen pages first, earlier placeholders after
     if LIMIT:
         todo = todo[:LIMIT]
-    print(f"District sitemap: {len(urls)} event pages | already final in master: {len(done)} | to fetch today: {len(todo)} | skipped by robots.txt: {len(skipped)} | known over: {len(ended)}", flush=True)
-    rows, past, fails = [], 0, 0
+    print(f"District pages: {len(urls)} | already final in master: {len(done)} | to fetch today: {len(todo)} | skipped by robots.txt: {len(skipped)}", flush=True)
+    rows, acts, past, fails = [], [], 0, 0
     try:
         for i, url, r in master.parallel(todo, one, WORKERS, t0 + HOURS * 3600):
             if r["fetch_status"] == "ok":
                 r["event_state"] = state(r, tdate)
-                past += r["event_state"] == "ended"
-            if r["fetch_status"] != "ok":
+                if r["event_url"] not in old_urls and r["is_searchable"] != "true":
+                    past += 1                                        # not listed in the app when first seen (over / hidden): not stored
+                    continue
+                rows.append(r)
+            else:
                 fails += 1
-            rows.append(r)
+                rows.append(r)
             if i % 100 == 0:
-                print(f"  [{i}/{len(todo)}] {len(rows)} kept, {past} already over, {fails} placeholders", flush=True)
+                print(f"  [{i}/{len(todo)}] {len(rows)} kept, {past} not searchable when first seen, {fails} placeholders", flush=True)
     except Blocked as e:
         print(f"District refused a page ({e}); stopping here and keeping what was read so far.")
     a, n, rt, sk = master.merge(MASTER, COLS, rows, "event_url", FINAL_OK)
+    for path in (MASTER,):                                # events that ended since we stored them stay, marked ended
+        cur = master.read(path)
+        for r in cur:
+            if r.get("fetch_status") == "ok":
+                r["event_state"] = state(r, tdate)
+        cur = [r for r in cur if r.get("fetch_status") == "ok"]       # placeholders are not data: they are simply retried next run
+        master.write(path, COLS, cur)
     allrows = master.read(MASTER)
-    print(f"master updated: +{a} rows ({n} new, {rt} retried), {past} stored rows are for events already over | now {len(allrows)} rows | took {time.time() - t0:.0f}s")
+    print(f"master updated: +{a} rows ({n} new, {rt} retried), {past} pages were not searchable when first seen (not stored) | now {len(allrows)} rows | took {time.time() - t0:.0f}s")
     return 0
 
 
