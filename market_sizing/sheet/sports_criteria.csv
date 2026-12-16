@@ -1,0 +1,52 @@
+"Sports criteria — yellow = input, orange = assumption",,,
+,,,
+Venue Tier,Min Capacity (>=),,
+Large,10000,,
+Medium,1000,,
+Small,0,,
+,,,
+TBA venue capacity (blank = GOV NA),,,
+,,,
+Pricing key (Venue Tier|Sport),Price multiplier,,
+Large|Cricket,2.5,,
+Default (everything else),1,,
+,,,
+,,,
+Key (Venue Tier|Sport),Venue Tier,Sport,Sell-through (BMS fill rate)
+Large|Cricket,Large,Cricket,0.547
+Large|Athletics,Large,Athletics,0.1
+Large|Motorsports,Large,Motorsports,0.2
+Large|Horse Riding,Large,Horse Riding,0.1
+Large|Badminton,Large,Badminton,0.1
+Large|Football,Large,Football,0.18
+Large|Rugby,Large,Rugby,0.05
+Large|Other,Large,Other,0.1824285714
+Medium|Chess,Medium,Chess,0.01
+Medium|Cricket,Medium,Cricket,0.01
+Medium|Horse Riding,Medium,Horse Riding,0.1
+Medium|Padel,Medium,Padel,0.1
+Medium|Athletics,Medium,Athletics,0.1
+Medium|Badminton,Medium,Badminton,0.1
+Medium|Boxing,Medium,Boxing,0.1
+Medium|Baseball,Medium,Baseball,0.1
+Medium|MMA,Medium,MMA,0.1
+Medium|Motorsports,Medium,Motorsports,0.1
+Medium|Wrestling,Medium,Wrestling,0.1
+Medium|Table Tennis,Medium,Table Tennis,0.1
+Medium|Football,Medium,Football,0.36
+Medium|Other,Medium,Other,0.1061538462
+Small|Chess,Small,Chess,0.14
+Small|Cricket,Small,Cricket,0.03
+Small|Badminton,Small,Badminton,0.04
+Small|Padel,Small,Padel,0.04
+Small|Athletics,Small,Athletics,0.04
+Small|Boxing,Small,Boxing,0.04
+Small|Table Tennis,Small,Table Tennis,0.04
+Small|Shooting,Small,Shooting,0.04
+Small|Football,Small,Football,0.04
+Small|Horse Riding,Small,Horse Riding,0.04
+Small|Golf,Small,Golf,0.04
+Small|Pickleball,Small,Pickleball,0.04
+Small|Other,Small,Other,0.0475
+,,,
+"ASSUMPTION (orange): sports/venue-size combos not in the image (e.g. Tennis, Sailing, Basketball, blank sport) use the average of that venue tier (""Other""). Overwrite to set a value.",,,

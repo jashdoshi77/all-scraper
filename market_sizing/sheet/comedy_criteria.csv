@@ -1,0 +1,25 @@
+Comedy criteria — yellow cells are inputs; all event sheets read from here,,,,,
+,,,,,
+Venue Tier,Min Capacity (>=),,,,
+Large,500,,,,
+Medium,100,,,,
+Small,0,,,,
+,,,,,
+TBA venue capacity (blank = GOV NA),,,,,
+,,,,,
+,,,,,
+Key,Artist Tier,Venue Tier,Low,High,Sell-through (avg of low/high)
+PremiumSmall,Premium,Small,0.9,1,0.95
+Mid-tierSmall,Mid-tier,Small,0.5,0.75,0.625
+New comicSmall,New comic,Small,0.2,0.4,0.3
+Multiple ArtistsSmall,Multiple Artists,Small,0.2,0.4,0.3
+PremiumMedium,Premium,Medium,0.9,1,0.95
+Mid-tierMedium,Mid-tier,Medium,0.4,0.6,0.5
+New comicMedium,New comic,Medium,0.15,0.35,0.25
+Multiple ArtistsMedium,Multiple Artists,Medium,0.15,0.35,0.25
+PremiumLarge,Premium,Large,0.75,0.95,0.85
+Mid-tierLarge,Mid-tier,Large,0.3,0.6,0.45
+New comicLarge,New comic,Large,0.1,0.25,0.175
+Multiple ArtistsLarge,Multiple Artists,Large,0.1,0.25,0.175
+,,,,,
+Sell-through = average of Low and High (same as old sheet). Change Low/High to move all Comedy events.,,,,,

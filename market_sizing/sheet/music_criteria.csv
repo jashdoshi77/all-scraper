@@ -1,0 +1,35 @@
+"Music criteria — yellow = input, orange = my assumption (image cropped / not given)",,,,,,,
+,,,,,,,
+Venue Tier,Min Capacity (>=),,,,,,
+Large,1000,,,,,,
+Medium,400,,,,,,
+Small,0,,,,,,
+TBA,500,"Venue TBA => capacity 500, tier ""TBA""",,,,,
+,,,,,,,
+,,,,,,,
+Ticketing Inventory: Capacity from (>=),Ticketing Inventory %,,,,,,
+0,1,"ASSUMPTION: below 5,000 capacity = 100% (image only showed 5,000+). Keep rows ascending.",,,,,
+5000,0.8,,,,,,
+10000,0.7,,,,,,
+15000,0.7,,,,,,
+,,,,,,,
+,,,,,,,
+Pricing key (Venue Tier|Artist Tier),Price multiplier,,,,,,
+Large|Premium,2,,,,,,
+Large|Mid-tier,1.5,,,,,,
+Default (everything else),1,,,,,,
+,,,,,,,
+,,,,,,,
+Key,Artist Tier,Domestic/International,Show Type,Large (>=1000),Medium (400-1000),Small (<400),TBA
+Premium|Domestic|Any,Premium,Domestic,Any,0.66,0.4,0.38,0.48
+Premium|International|Single Show,Premium,International,Single Show,0.8,0.52,0.4,0.66
+Premium|International|Tour,Premium,International,Tour,0.7,0.42,0.4,0.41
+Mid-tier|Domestic|Any,Mid-tier,Domestic,Any,0.42,0.39,0.3,0.37
+Mid-tier|International|Any,Mid-tier,International,Any,0.53,0.32,0.3,0.38
+Small scale|Domestic|Any,Small scale,Domestic,Any,0.47,0.22,0.2,0.3
+Small scale|International|Any,Small scale,International,Any,0.2,0.16,0.15,0.17
+New artist|Domestic|Any,New artist,Domestic,Any,0.47,0.22,0.2,0.3
+New artist|International|Any,New artist,International,Any,0.47,0.22,0.2,0.3
+,,,,,,,
+ASSUMPTIONS (orange): Premium-Intl-Single-Show <400 was blank in the image -> 40% (tour value). New artist-International not in the image -> same as New artist-Domestic.,,,,,,,
+"Show type only matters for Premium International (Tour vs Single Show); every other tier uses ""Any"". Events with no Tour/Single flag are treated as Single Show.",,,,,,,
